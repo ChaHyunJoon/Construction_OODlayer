@@ -2,7 +2,7 @@
 
 Hyun Joon Cha, Michelle Ho, Mykel J. Kochenderfer
 
-Code for the paper (CoDIT 2027 draft). A multi-robot assembly plan assumes that every robot, battery and region of the
+A multi-robot assembly plan assumes that every robot, battery and region of the
 floor stays available until the build ends. This repository injects **robot faults, battery depletion and exclusion
 zones** into the execution of such a plan and recovers from them with a policy that improves itself after deployment.
 
