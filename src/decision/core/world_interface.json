@@ -1,0 +1,609 @@
+{
+    "methods": [
+        {
+            "name": "apply!",
+            "missing": [
+            ],
+            "signature": "(env; pre, changes)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`apply!(env; changes)` — commits a list of change records ALL OR NOTHING. Returns `(status, why, resolve, ...)`. `status` is `:applied`; `:rejected` (the reasons are in `why` and the world is exactly as before); `:precondition_failed` (the optional keyword `pre`, a function of `env`, was passed and `pre(env)` was not true – leave `pre` out when you have no such check); or `:rollback_failed` (the undo could not be verified – rare and serious). Changes run in the order given, and each change's own preconditions are checked against the state the earlier ones leave."
+        },
+        {
+            "name": "assemblies",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`assemblies(env)` — one `(id, site, radius, started, done, is_root, movable)` per assembly. `site` is the world `(x, y)` of the place it is built. `started` is true once parts have begun arriving at that site. `movable` is true when the site can still be moved: not the final assembly, not started, and its body and transport unit still empty.",
+            "element_type": "NamedTuple",
+            "returns": "Vector{NamedTuple}"
+        },
+        {
+            "name": "basis_active",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_active(env)` — active schedule vertices. Returns a copy; reads only.",
+            "returns": "Any"
+        },
+        {
+            "name": "basis_add_edge",
+            "missing": [
+            ],
+            "signature": "(source::Integer, destination::Integer)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_add_edge(source, destination)` — add one supplied schedule edge. Returns an atomic change record; does not select vertices or plan a route.",
+            "returns": "BasisChange"
+        },
+        {
+            "name": "basis_append",
+            "missing": [
+            ],
+            "signature": "(store::Symbol, value; path)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_append(store::Symbol, value; path=())` — append one supplied item to a vector. Returns an atomic change record.",
+            "returns": "BasisChange"
+        },
+        {
+            "name": "basis_assign",
+            "missing": [
+            ],
+            "signature": "(rid, slot::Integer)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_assign(rid, slot)` — give one task slot to robot `rid`. `slot` is the destination vertex of an assignment edge (see `basis_assignment_edge`; `basis_owner(env, source)` names the robot that holds it). WHAT MOVES: the slot and everything after it in the old owner's own chain – the transport-team seat that slot leads to, the move after that delivery, and every later slot of the old owner – now belong to `rid`; to hand over ALL of a robot's remaining work, give only its earliest unfinished slot (giving a later one as well would link `rid`'s chain to itself). WHAT STAYS: the old owner keeps everything before the slot (finished work, and work it was doing before reaching the slot), any errand, and its body where it stands. Precedence between tasks and the other members of each team are unchanged; only which robot fills the seat changes. `rid` goes to the slot after finishing its own earlier work; a spare taken from its pool starts from its depot slot. Nothing else is reassigned and no solver runs: the work goes exactly where you put it. REJECTED when: `rid` is faulted, banned or still in a pool (remove it from `:pools` first); the slot is already closed; or linking would make a cycle – `rid`'s own later work already depends on that slot, which happens between two fleet robots that share a later transport team. Returns an atomic change record.",
+            "returns": "BasisChange"
+        },
+        {
+            "name": "basis_assignment_edge",
+            "missing": [
+            ],
+            "signature": "(env, source::Integer, destination::Integer)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_assignment_edge(env, source, destination)` — whether this supplied edge is an assignment edge. Reads only.",
+            "returns": "Bool"
+        },
+        {
+            "name": "basis_closed",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_closed(env)` — completed schedule vertices. Returns a copy; reads only.",
+            "returns": "Any"
+        },
+        {
+            "name": "basis_delete",
+            "missing": [
+            ],
+            "signature": "(store::Symbol, key; path)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_delete(store::Symbol, key; path=())` — delete one dictionary entry at the specified store/path. Returns an atomic change record; a missing key is a no-op.",
+            "returns": "BasisChange"
+        },
+        {
+            "name": "basis_edges",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_edges(env)` — schedule edges as (source, destination) integer pairs. Reads only.",
+            "returns": "Any"
+        },
+        {
+            "name": "basis_exclude",
+            "missing": [
+            ],
+            "signature": "(store::Symbol, value; path)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_exclude(store::Symbol, value; path=())` — remove one supplied member from a set. Returns an atomic change record; absence is a no-op.",
+            "returns": "BasisChange"
+        },
+        {
+            "name": "basis_include",
+            "missing": [
+            ],
+            "signature": "(store::Symbol, value; path)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_include(store::Symbol, value; path=())` — insert one supplied member into a set. Returns an atomic change record; does not choose the member.",
+            "returns": "BasisChange"
+        },
+        {
+            "name": "basis_insert",
+            "missing": [
+            ],
+            "signature": "(store::Symbol, index::Integer, value; path)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_insert(store::Symbol, index::Integer, value; path=())` — insert one supplied item at one vector index. Returns an atomic change record.",
+            "returns": "BasisChange"
+        },
+        {
+            "name": "basis_node",
+            "missing": [
+            ],
+            "signature": "(env, vertex::Integer)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_node(env, vertex)` — schedule node at one supplied vertex. Read its fields; do not mutate it directly.",
+            "returns": "Any"
+        },
+        {
+            "name": "basis_owner",
+            "missing": [
+            ],
+            "signature": "(env, vertex::Integer)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_owner(env, vertex)` — robot id owning one supplied assignment-source vertex, or nothing. Reads only.",
+            "returns": "Any"
+        },
+        {
+            "name": "basis_predecessors",
+            "missing": [
+            ],
+            "signature": "(env, vertex::Integer)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_predecessors(env, vertex)` — incoming schedule neighbors of one supplied vertex. Reads only.",
+            "returns": "Any"
+        },
+        {
+            "name": "basis_put",
+            "missing": [
+            ],
+            "signature": "(store::Symbol, key, value; path)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_put(store::Symbol, key, value; path=())` — one dictionary assignment at the specified store/path. Returns an atomic change record; does not select a key, validate a domain policy or change the world when called.",
+            "returns": "BasisChange"
+        },
+        {
+            "name": "basis_read",
+            "missing": [
+            ],
+            "signature": "(env, store::Symbol; path)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_read(env, store::Symbol; path=())` — read a COPY of a store or a value at a path. Stores: `:bans` (set of banned robot ids), `:cargo_bans` (robot id => heaviest-cargo count), `:batteries` (spare id => stock; absent means one), `:soc` (robot id => charge), `:faulted` (set of failed ids), `:pools` (pool key => vector of spare ids), `:errands` (robot id => Errand), `:errand_results` (vector), `:tows` (courier id => failed id), `:slots` (spare id => depot position). A path is a tuple of dictionary keys, vector indices or object field Symbols. This operation does not select a target or change anything.",
+            "returns": "Any"
+        },
+        {
+            "name": "basis_remove_at",
+            "missing": [
+            ],
+            "signature": "(store::Symbol, index::Integer; path)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_remove_at(store::Symbol, index::Integer; path=())` — remove one vector item at one index. Returns an atomic change record.",
+            "returns": "BasisChange"
+        },
+        {
+            "name": "basis_remove_edge",
+            "missing": [
+            ],
+            "signature": "(source::Integer, destination::Integer)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_remove_edge(source, destination)` — remove one supplied schedule edge. Returns an atomic change record; does not select vertices or release a robot's other work.",
+            "returns": "BasisChange"
+        },
+        {
+            "name": "basis_set_field",
+            "missing": [
+            ],
+            "signature": "(store::Symbol, field::Symbol, value; path)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_set_field(store::Symbol, field::Symbol, value; path=())` — assign one field of a mutable object at the supplied path, such as an Errand status. Returns an atomic change record.",
+            "returns": "BasisChange"
+        },
+        {
+            "name": "basis_set_site",
+            "missing": [
+            ],
+            "signature": "(aid, site)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_set_site(aid, site)` — set where assembly `aid` is built: its site disc moves to world `site = (x, y)` (with the still-empty body and transport units placed there). Only a site that no part has reached yet and that is not the final assembly can move. `apply!` tests ONLY the sites that are moved, each at its new place – sites left where they are are never tested, against each other or against anything. It REJECTS the move when, for a moved site, any of these holds: (a) the site disc is not entirely inside `build_area(env)`; (b) for some zone, the distance from the new site to the zone center is less than `1.5 * zone radius + site radius + c`, where `c` is the largest `radius` among this site's `nav_goals` plus one `robot_radius()`; (c) for some other site, the distance between the two sites is less than `site radius + other radius + robot_radius()` – but an other site whose disc overlapped this one before the move (one designed inside the other) is SKIPPED, with no test at all, when it is the larger of the two (the final assembly's site contains most sites and is always skipped this way) or when both are moved by the SAME offset in the same list; (d) it would sit on a goal of another site that is not moved by the same offset: the distance from the new site to that goal is less than `site radius + that goal's radius`; (e) more goals are blocked afterwards than before. A site's own goals move with it by the same offset and no other goal moves, so (e) holds whenever the moved sites' own goals are free at the new place; that is NOT checked by `apply!`: ask `path_status` about each shifted goal of the moved sites first, and about no other goal. HOW TO SEARCH for a place: visit candidate offsets nearest-first from where the site stands, in steps proportional to the site's radius, inside `build_area`; test (a)-(d) first (plain distances), ask `path_status` only for a candidate that passed them, and STOP at the first candidate that passes everything – that one is the choice. The smallest possible move is not required and nothing has to be proved: when no candidate inside `build_area` passes, there is no place. Returns an atomic change record.",
+            "returns": "BasisChange"
+        },
+        {
+            "name": "basis_successors",
+            "missing": [
+            ],
+            "signature": "(env, vertex::Integer)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_successors(env, vertex)` — outgoing schedule neighbors of one supplied vertex. Reads only.",
+            "returns": "Any"
+        },
+        {
+            "name": "basis_vertices",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`basis_vertices(env)` — schedule vertex numbers. Reads only; selects no task.",
+            "returns": "Any"
+        },
+        {
+            "name": "build_area",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`build_area(env)` — the disc `(center, radius)` every site must stay inside: it is centred on the world origin and reaches out to the ring of spare depots, and it never changes. A site may only be placed where its whole disc lies inside it (`apply!` refuses a place outside), so a search for a place is a search over this disc and nothing beyond it.",
+            "returns": "(center::Vector{Float64}, radius::Float64)"
+        },
+        {
+            "name": "errand_results",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`errand_results(env)` — finished errands: `(id, robot, outcome, why, event, step_index, ended)`. `outcome` is `:done`, `:failed`, `:timed_out` or `:cancelled`.",
+            "element_type": "NamedTuple",
+            "returns": "Vector{NamedTuple}"
+        },
+        {
+            "name": "errands",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`errands(env)` — running errands: `(id, robot, step_index, status)`. `status` is `:running`, `:returning` or `:stranded`.",
+            "returns": "Vector"
+        },
+        {
+            "name": "event_target",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`event_target()` — id of the robot this event points at, or `nothing` if the event names no robot.",
+            "returns": "Union{Nothing, ConstructionBots.BotID{ConstructionBots.DeliveryBot}}"
+        },
+        {
+            "name": "nav_goals",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`nav_goals(env)` — every unfinished goal that something must DRIVE to: `(vtx, kind, from, goal, radius, site)`. `vtx` is its schedule vertex; `kind` is `:robot` or `:transport` (a transport unit carrying cargo); `from` is where that mover is now and `goal` where it must arrive, both world `(x, y)`; `radius` is the mover's body radius; `site` is the assembly whose site the goal belongs to, or `nothing`. A goal that belongs to a site moves with that site by the same offset; `from` does NOT change when a site moves, so to ask about a goal after a move use the reported `from` and the shifted `goal`. Whether a zone blocks a goal is not reported here: ask `path_status(env, from, goal, radius)`.",
+            "element_type": "NamedTuple",
+            "returns": "Vector{NamedTuple}"
+        },
+        {
+            "arg_coercions": [
+                "radius <- Float64(radius)"
+            ],
+            "name": "path_status",
+            "missing": [
+            ],
+            "signature": "(env, from, to, radius)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`path_status(env, from, to, radius)` — can a body of that `radius` drive from `from` to `to` (world `(x, y)` points) with the zones that stand now? One geometric answer: `:clear` (a path exists); `:engulfed` (a body standing at `to` would overlap a zone – nothing can arrive there); `:disconnected` (both ends are free but zones cut every path between them); `:agent_trapped` (the body at `from` stands inside a zone now; it is pushed out, so this alone does not block). A goal is BLOCKED by a zone exactly when its status is `:engulfed` or `:disconnected`. Zones never go away, so a blocked goal cannot close until it is freed, and EVERY blocked goal has to be freed, whichever zone blocks it: which zone it is, and which event brought it, are not reported and are not needed. Only zones are considered – other robots and sites are not obstacles here. It reads only and may be asked about any points, including where a goal would be after a move. Each call is a grid search over the ground, far costlier than a distance test: ask it only about the goals whose position would change, and only after the cheap tests have passed.",
+            "returns": "Symbol"
+        },
+        {
+            "name": "pending_work",
+            "missing": [
+            ],
+            "signature": "(env, rid)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`pending_work(env, rid)` — number of FUTURE assignments the robot holds (finished work and work in progress are not counted). For work in progress see `stage` in `robots(env)` and `teams(env)`.",
+            "returns": "Int64"
+        },
+        {
+            "name": "progress",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`progress(env)` — `(closed, total)`: finished work nodes and all work nodes.",
+            "returns": "NamedTuple{(:closed, :total), <:Tuple{Any, Any}}"
+        },
+        {
+            "name": "robot_body",
+            "missing": [
+            ],
+            "signature": "(env, rid)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`robot_body(env, rid)` — `(center, radius)` of the body robot `rid` is measured by: its own disc, or, while it is attached to a transport unit, that unit's disc. Two robots are WITHIN REACH of each other (the condition for handing over a battery, and for an errand step that goes to a robot) when the gap between their bodies is at most one robot radius: the distance between the two centers is no more than `radius_a + radius_b + robot_radius()`.",
+            "returns": "NamedTuple{(:center, :radius), <:Tuple{Any, Any}}"
+        },
+        {
+            "name": "robot_pos",
+            "missing": [
+            ],
+            "signature": "(env, rid)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`robot_pos(env, rid)` — world `(x, y)` of one robot.",
+            "element_type": "Float64",
+            "returns": "Vector{Float64}"
+        },
+        {
+            "name": "robot_radius",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`robot_radius()` — the body radius of one robot, a constant of this world. Clearances are counted in it.",
+            "returns": "Any"
+        },
+        {
+            "name": "robots",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`robots(env)` — every robot (fleet and pooled spares), ordered by id: `(id, pos, soc, faulted, banned, role, stage, errand)`. `role` is `:fleet`, `:spare` (in a depot pool) or `:courier` (a spare on an errand). `stage` is what the robot is doing now: `:idle` (no work), `:approach` (driving to its team seat), `:waiting` (at its seat, waiting for the team to form – it occupies that seat), `:forming`, `:carrying`, `:depositing`.",
+            "returns": "Vector"
+        },
+        {
+            "name": "spares",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`spares(env)` — one `(pool, ids, slot, batteries)` per depot pool. The three lists are index-aligned: `ids[i]` is a spare robot, `slot[i]` its home position `(x, y)`, `batteries[i]` the number of spare batteries it carries.",
+            "returns": "Vector"
+        },
+        {
+            "name": "teams",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`teams(env)` — one `(cargo, members, open_seats, stage)` per unfinished transport team. `stage` is `:future`, `:forming`, `:carrying` or `:depositing`. `open_seats` is the number of seats no robot is assigned to yet.",
+            "element_type": "NamedTuple",
+            "returns": "Vector{NamedTuple}"
+        },
+        {
+            "name": "zones",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "doc": "`zones(env)` — one `(key, center, radius)` per restricted zone. A zone is an external condition: nothing can change or remove it.",
+            "returns": "Vector"
+        }
+    ],
+    "types": [
+        {
+            "name": "AbstractID",
+            "subtypes": [
+                "ActionID",
+                "AgentID",
+                "AssemblyID",
+                "BotID",
+                "BuildStepID",
+                "GeomID",
+                "LocationID",
+                "ObjectID",
+                "OperationID",
+                "SubFileRefID",
+                "SubModelPlanID",
+                "TemplatedID",
+                "TransformNodeID",
+                "VtxID"
+            ]
+        },
+        {
+            "name": "AssemblyID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "BasisChange",
+            "fields": [
+                {
+                    "name": "kind",
+                    "type": "Symbol"
+                },
+                {
+                    "name": "args",
+                    "type": "NamedTuple"
+                }
+            ]
+        },
+        {
+            "name": "BotID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "DeliveryBot",
+            "fields": [
+            ]
+        },
+        {
+            "name": "Errand",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                },
+                {
+                    "name": "robot",
+                    "type": "ConstructionBots.AbstractID"
+                },
+                {
+                    "name": "steps",
+                    "type": "Vector{ConstructionBots.ErrandStep}"
+                },
+                {
+                    "name": "index",
+                    "type": "Int64"
+                },
+                {
+                    "name": "entered",
+                    "type": "Int64"
+                },
+                {
+                    "name": "started",
+                    "type": "Int64"
+                },
+                {
+                    "name": "deadline",
+                    "type": "Int64"
+                },
+                {
+                    "name": "station",
+                    "type": "Any"
+                },
+                {
+                    "name": "status",
+                    "type": "Symbol"
+                },
+                {
+                    "name": "outcome",
+                    "type": "Symbol"
+                },
+                {
+                    "name": "why",
+                    "type": "String"
+                },
+                {
+                    "name": "event",
+                    "type": "Any"
+                }
+            ],
+            "doc": "`Errand(id, robot, steps, index, entered, started, deadline, station, status, outcome, why, event)` — an errand: a pooled spare `robot` carries out `steps` (a `Vector{ErrandStep}`) over the following simulation steps, then drives back to its depot slot by itself. Start one by committing `basis_put(:errands, robot, Errand(...))` with `apply!`. Only a pooled spare that is not faulted, not banned and has no running errand may run one, and fleet robots never do. Values for a new errand: `id` = an integer no other errand uses (e.g. `length(errand_results(env)) + length(errands(env)) + 1`); `index = 1`; `entered = 0`; `started = 0`; `deadline` = the step budget of the whole errand (e.g. `9000`); `station = nothing`; `status = :running`; `outcome = :pending`; `why = \"\"`; `event = event_target()`. The runner updates `index`, `entered`, `started`, `station`, `status`, `outcome` and `why`; the result appears in `errand_results(env)` (`:done`, `:failed`, `:timed_out`)."
+        },
+        {
+            "name": "ErrandStep",
+            "fields": [
+                {
+                    "name": "kind",
+                    "type": "Symbol"
+                },
+                {
+                    "name": "target",
+                    "type": "Any"
+                },
+                {
+                    "name": "pred",
+                    "type": "Any"
+                },
+                {
+                    "name": "f",
+                    "type": "Any"
+                },
+                {
+                    "name": "max_steps",
+                    "type": "Int64"
+                }
+            ],
+            "doc": "`ErrandStep(kind, target, pred, f, max_steps)` — one step of an errand (work that takes simulation time). The errand runner executes the steps of an errand in order, on later simulation steps. `kind` is one of three symbols: * `:goto` — drive to `target`: a position `(x, y)` or a robot id. For a robot id the step follows that robot and ends when the two are within reach (see `robot_body`). The route goes around zones. Set `pred = nothing`, `f = nothing`. * `:wait_until` — hold position until `pred(e)` returns `true`, where `e` is the world at that later moment. `pred` only reads the world. Set `target = nothing`, `f = nothing`. * `:act` — call `f(e)` with the world at that later moment; `f` returns a list of change records, which are committed through `apply!`. It runs only while the errand robot is within reach of the robot the last `:goto` went to (it re-approaches first if needed). If `apply!` rejects the records, the errand ends as failed. Set `target = nothing`, `pred = nothing`. `max_steps` is how many simulation steps the step may take before the errand ends as timed out (typical: 3000 for `:goto` and `:wait_until`, 600 for `:act`). Capture robot ids, not positions or charges, inside `pred` and `f`: read the current values from `e`."
+        }
+    ],
+    "excluded_composite_tools": [
+        "blocked_assemblies",
+        "zone_facts",
+        "nearest_spare",
+        "in_reach",
+        "cargo_ban",
+        "lift_cargo_ban",
+        "ban_robot",
+        "unban_robot",
+        "release_work",
+        "activate_spare",
+        "move_site",
+        "swap_battery",
+        "start_errand",
+        "cancel_errand",
+        "goto",
+        "wait_until",
+        "act",
+        "tow_robot",
+        "drop_tow",
+        "swap_body",
+        "blocked_goals",
+        "site_clear"
+    ],
+    "executors": [
+        "apply!"
+    ],
+    "basis_kind": "atomic",
+    "access": {
+    },
+    "ambient": [
+    ]
+}

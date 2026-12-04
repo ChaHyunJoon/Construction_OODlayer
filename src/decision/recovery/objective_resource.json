@@ -1,0 +1,20 @@
+{
+  "_doc": [
+    "recovery-v3 전용 목적함수 변형 (opt-in). src/decision/core/objective.json 은 그대로 둔다 — 이 파일은 그 J 위에",
+    "'실제로 파견된 복구가 예비 자원을 소모한 대가'를 더한 것이고, 해시가 다르므로 다른 세대다.",
+    "J_resource(run) = J(run) + c_battery_swap * (파견된 배터리 교체 수) + c_robot_replace * (파견된 로봇 교체 수)",
+    "비용은 완주·미완주 두 분기 모두에 더한다(자원은 판이 어떻게 끝나든 소모됐다).",
+    "단위는 J 와 같다: 완주 분기에서 1.0 = 완주 시간 1초.",
+    "c_battery_swap = 1.0 (2026-10-06 사용자 결정 2차): 'SwapBattery 는 충전량 10% 아래에서 쓰는 행동' 이 규칙이 아니라",
+    "  J 최소화의 결과로 나오게 하는 크기다. day2 tractor 30상태에서 SwapBattery 승이 10% 미만 3/4, 10% 이상 3/26",
+    "  (0.5 는 3/4·9/26, 3.0 은 2/4·2/26). 보고는 언제나 0.5·1.0·2.0 을 나란히 한다. /1 의 값은 3.0 이었다.",
+    "c_robot_replace = 6.0: 로봇 한 대는 배터리 하나보다 귀한 예비 자원이라 c_battery_swap 보다 크게 둔다.",
+    "  고장 상태에서 NOOP 은 미완주(day2 3/3, J 차이 16,000~22,000)라 C_fail=10000 이 압도한다 — 이 값이 수천 미만인 한",
+    "  고장에서 Replace 가 이긴다. 6.0 자체는 /1 에서 물려받은 자리값이고 민감도는 보고서가 0~100 으로 쓸어 적는다.",
+    "c_battery_swap = 1.0 확정 (2026-10-07 사용자 결정). c_robot_replace 와 core objective 반영은 아직 사용자 결정."
+  ],
+  "variant": "recovery-v3-resource-cost/2",
+  "status": "c_battery_swap confirmed 2026-10-07; c_robot_replace provisional",
+  "c_battery_swap": 1.0,
+  "c_robot_replace": 6.0
+}

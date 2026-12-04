@@ -1,0 +1,29 @@
+{
+ "schema": "recovery-tool/1",
+ "name": "replace_robot_reference",
+ "surface": "composite",
+ "doc": "가장 가까운 한가한 예비 로봇이 고장 로봇에게 가서 몸체를 맞바꾼다. 둘째로 가까운 예비가 있으면, 맞바꾼 뒤 남는 죽은 몸체를 자기 창고 자리 1.0 앞까지 끌고 가 내려놓는다. 사람이 쓴 기준 복구(tools/fixtures/b4_ref_fault.jl)를 옮겨 적은 것.",
+ "select": [
+  {"bind": "target", "from": "focus"},
+  {"bind": "courier", "from": "spares", "where": [{"field": "busy", "eq": false}, {"field": "has_slot", "eq": true}],
+   "order": [{"dist_to": "target"}, {"field": "id"}], "nth": 1},
+  {"bind": "tower", "from": "spares", "where": [{"field": "busy", "eq": false}, {"field": "has_slot", "eq": true}],
+   "order": [{"dist_to": "target"}, {"field": "id"}], "nth": 2, "optional": true}
+ ],
+ "requirements": [{"pred": "faulted", "args": ["target"]}],
+ "changes": [],
+ "errands": [
+  {"actor": "courier", "budget_steps": 9000, "steps": [
+   {"kind": "goto", "target": {"robot": "target"}, "max_steps": 3000},
+   {"kind": "act", "guard": null, "ops": [{"op": "swap_body", "args": ["courier", "target"]}], "max_steps": 600}
+  ]},
+  {"actor": "tower", "budget_steps": 9000, "steps": [
+   {"kind": "wait", "until": {"pred": "faulted", "args": ["courier"]}, "max_steps": 3000},
+   {"kind": "goto", "target": {"robot": "courier"}, "max_steps": 3000},
+   {"kind": "act", "guard": null, "ops": [{"op": "tow_robot", "args": ["tower", "courier"]}], "max_steps": 600},
+   {"kind": "goto", "target": {"point": {"toward": [{"slot": "tower"}, {"pos": "target"}, 1.0]}}, "max_steps": 3000},
+   {"kind": "act", "guard": null, "ops": [{"op": "drop_tow", "args": ["tower"]}], "max_steps": 600}
+  ]}
+ ],
+ "capability": {"ops": "1", "predicates": "1", "points": "1", "select": "1"}
+}

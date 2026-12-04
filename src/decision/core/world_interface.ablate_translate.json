@@ -1,0 +1,2755 @@
+{
+    "methods": [
+        {
+            "name": "active_restriction_zones",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Pair{Symbol, LazySets.Ball2Module.Ball2{N, VN}} where {N<:AbstractFloat, VN<:AbstractVector{N}}",
+            "returns": "Base.Generator{Dict{Symbol, LazySets.Ball2Module.Ball2}, ConstructionBots.var\"#836#837\"}"
+        },
+        {
+            "name": "active_spares",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "ConstructionBots.BotID{ConstructionBots.DeliveryBot}",
+            "returns": "Vector{ConstructionBots.BotID{ConstructionBots.DeliveryBot}}"
+        },
+        {
+            "name": "add_directional_spare_pools!",
+            "missing": [
+            ],
+            "signature": "(scene_tree; n_spare::Int64, distance::Real, bbox, margin::Real, geom, spacing::Real)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Pair{Symbol, Vector{ConstructionBots.BotID{ConstructionBots.DeliveryBot}}}",
+            "returns": "Dict{Symbol, Vector{ConstructionBots.BotID{ConstructionBots.DeliveryBot}}}"
+        },
+        {
+            "name": "add_restriction_zone!",
+            "missing": [
+                "AbstractArray"
+            ],
+            "signature": "(key::Symbol, center::AbstractVector, radius::Real)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "element_type": "Float64",
+            "returns": "LazySets.Ball2Module.Ball2{Float64, Vector{Float64}}"
+        },
+        {
+            "name": "agent_disc_radius",
+            "missing": [
+            ],
+            "signature": "(agent)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "assert_respec_verdict",
+            "missing": [
+            ],
+            "signature": "(verdict::Symbol)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Symbol"
+        },
+        {
+            "name": "assert_respec_verdict",
+            "missing": [
+            ],
+            "signature": "(verdict::Symbol, where::AbstractString)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Symbol"
+        },
+        {
+            "name": "asset_generation",
+            "missing": [
+            ],
+            "signature": "(role::ConstructionBots.AbstractID)",
+            "argpaths": [
+                "role <- env.scene_tree.vtx_ids[i]",
+                "role <- env.sched.vtx_ids[i]",
+                "role <- for x in env.active_build_steps",
+                "role <- keys(env.agent_parent_build_step_active)",
+                "role <- keys(env.agent_policies)",
+                "role <- keys(env.scene_tree.vtx_map)",
+                "role <- keys(env.sched.vtx_map)",
+                "role <- keys(env.staging_buffers)",
+                "role <- keys(env.staging_circles)"
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "asset_history",
+            "missing": [
+            ],
+            "signature": "(role::ConstructionBots.AbstractID)",
+            "argpaths": [
+                "role <- env.scene_tree.vtx_ids[i]",
+                "role <- env.sched.vtx_ids[i]",
+                "role <- for x in env.active_build_steps",
+                "role <- keys(env.agent_parent_build_step_active)",
+                "role <- keys(env.agent_policies)",
+                "role <- keys(env.scene_tree.vtx_map)",
+                "role <- keys(env.sched.vtx_map)",
+                "role <- keys(env.staging_buffers)",
+                "role <- keys(env.staging_circles)"
+            ],
+            "callable": true,
+            "returns": "Vector"
+        },
+        {
+            "name": "asset_ledger",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "AssetAssignment",
+            "returns": "Vector{AssetAssignment}"
+        },
+        {
+            "name": "asset_ledger_summary",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "asset_of",
+            "missing": [
+            ],
+            "signature": "(role::ConstructionBots.AbstractID)",
+            "argpaths": [
+                "role <- env.scene_tree.vtx_ids[i]",
+                "role <- env.sched.vtx_ids[i]",
+                "role <- for x in env.active_build_steps",
+                "role <- keys(env.agent_parent_build_step_active)",
+                "role <- keys(env.agent_policies)",
+                "role <- keys(env.scene_tree.vtx_map)",
+                "role <- keys(env.sched.vtx_map)",
+                "role <- keys(env.staging_buffers)",
+                "role <- keys(env.staging_circles)"
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.AbstractID"
+        },
+        {
+            "name": "avoid_staging_areas",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "battery_report",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "(total_energy_J::Float64, min_soc::Float64, mean_soc::Float64, soc_spread::Float64, n_depleted::Int64, soc::Dict{ConstructionBots.BotID{ConstructionBots.DeliveryBot}, Float64})"
+        },
+        {
+            "name": "battery_report",
+            "missing": [
+                "BatteryFleet"
+            ],
+            "signature": "(fleet::ConstructionBots.BatteryFleet)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "(total_energy_J::Float64, min_soc::Float64, mean_soc::Float64, soc_spread::Float64, n_depleted::Int64, soc::Dict{ConstructionBots.BotID{ConstructionBots.DeliveryBot}, Float64})"
+        },
+        {
+            "name": "build_invariant",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.InvariantSpec"
+        },
+        {
+            "name": "cargo_deployed_config",
+            "missing": [
+                "CustomNode"
+            ],
+            "signature": "(n::ConstructionBots.CustomNode)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Any"
+        },
+        {
+            "name": "cargo_deployed_config",
+            "missing": [
+            ],
+            "signature": "(n::ConstructionBots.ScheduleNode)",
+            "argpaths": [
+                "n <- env.sched.nodes[i]"
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "cargo_deployed_config",
+            "missing": [
+                "DepositCargo"
+            ],
+            "signature": "(n::DepositCargo)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.TransformNode"
+        },
+        {
+            "name": "cargo_deployed_config",
+            "missing": [
+                "FormTransportUnit"
+            ],
+            "signature": "(n::FormTransportUnit)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.TransformNode"
+        },
+        {
+            "name": "cargo_goal_config",
+            "missing": [
+                "CustomNode"
+            ],
+            "signature": "(n::ConstructionBots.CustomNode)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "ConstructionBots.TransformNode"
+        },
+        {
+            "name": "cargo_goal_config",
+            "missing": [
+            ],
+            "signature": "(n::ConstructionBots.ScheduleNode)",
+            "argpaths": [
+                "n <- env.sched.nodes[i]"
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.TransformNode"
+        },
+        {
+            "name": "cargo_goal_config",
+            "missing": [
+                "Union{DepositCargo, FormTransportUnit}"
+            ],
+            "signature": "(n::Union{DepositCargo, FormTransportUnit})",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.TransformNode"
+        },
+        {
+            "name": "cargo_loaded_config",
+            "missing": [
+                "CustomNode"
+            ],
+            "signature": "(n::ConstructionBots.CustomNode)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Any"
+        },
+        {
+            "name": "cargo_loaded_config",
+            "missing": [
+            ],
+            "signature": "(n::ConstructionBots.ScheduleNode)",
+            "argpaths": [
+                "n <- env.sched.nodes[i]"
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "cargo_loaded_config",
+            "missing": [
+                "DepositCargo"
+            ],
+            "signature": "(n::DepositCargo)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.TransformNode"
+        },
+        {
+            "name": "cargo_loaded_config",
+            "missing": [
+                "FormTransportUnit"
+            ],
+            "signature": "(n::FormTransportUnit)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.TransformNode"
+        },
+        {
+            "name": "cargo_start_config",
+            "missing": [
+                "CustomNode"
+            ],
+            "signature": "(n::ConstructionBots.CustomNode)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "ConstructionBots.TransformNode"
+        },
+        {
+            "name": "cargo_start_config",
+            "missing": [
+            ],
+            "signature": "(n::ConstructionBots.ScheduleNode)",
+            "argpaths": [
+                "n <- env.sched.nodes[i]"
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.TransformNode"
+        },
+        {
+            "name": "cargo_start_config",
+            "missing": [
+                "Union{DepositCargo, FormTransportUnit}"
+            ],
+            "signature": "(n::Union{DepositCargo, FormTransportUnit})",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.TransformNode"
+        },
+        {
+            "name": "clear_all_cargo_bans!",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Nothing"
+        },
+        {
+            "name": "clear_cargo_ban!",
+            "missing": [
+            ],
+            "signature": "(agent::ConstructionBots.AbstractID)",
+            "argpaths": [
+                "agent <- env.scene_tree.vtx_ids[i]",
+                "agent <- env.sched.vtx_ids[i]",
+                "agent <- for x in env.active_build_steps",
+                "agent <- keys(env.agent_parent_build_step_active)",
+                "agent <- keys(env.agent_policies)",
+                "agent <- keys(env.scene_tree.vtx_map)",
+                "agent <- keys(env.sched.vtx_map)",
+                "agent <- keys(env.staging_buffers)",
+                "agent <- keys(env.staging_circles)"
+            ],
+            "callable": true,
+            "returns": "Bool"
+        },
+        {
+            "name": "clear_depot_markers!",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Nothing"
+        },
+        {
+            "name": "clear_restriction_zones!",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Nothing"
+        },
+        {
+            "name": "clear_spare_pools!",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Nothing"
+        },
+        {
+            "name": "clear_zone_markers!",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Nothing"
+        },
+        {
+            "name": "commit_respec!",
+            "missing": [
+                "RespecProposal"
+            ],
+            "signature": "(env, milp, proposal::RespecProposal; resume::Bool)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Bool"
+        },
+        {
+            "name": "conformal_pvalue",
+            "missing": [
+                "NoveltyDetector"
+            ],
+            "signature": "(det::NoveltyDetector, score::Real)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Float64"
+        },
+        {
+            "name": "construct_partial_construction_schedule",
+            "missing": [
+            ],
+            "signature": "(mpd_model, model_spec, scene_tree)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Int64",
+            "returns": "ConstructionBots.CustomNGraph{Graphs.SimpleGraphs.SimpleDiGraph, ConstructionBots.CustomNode{ConstructionPredicate, ConstructionBots.AbstractID}, ConstructionBots.AbstractID}"
+        },
+        {
+            "name": "construct_partial_construction_schedule",
+            "missing": [
+            ],
+            "signature": "(mpd_model, model_spec, scene_tree, id_map)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Int64",
+            "returns": "ConstructionBots.CustomNGraph{Graphs.SimpleGraphs.SimpleDiGraph, ConstructionBots.CustomNode{ConstructionPredicate, ConstructionBots.AbstractID}, ConstructionBots.AbstractID}"
+        },
+        {
+            "name": "decision_margin",
+            "missing": [
+                "AbstractArray"
+            ],
+            "signature": "(values::AbstractVector{<:Real})",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Any"
+        },
+        {
+            "name": "depot_available",
+            "missing": [
+            ],
+            "signature": "(key::Symbol)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Int64"
+        },
+        {
+            "name": "depot_centers_fixed",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Pair{Symbol, Vector{Float64}}",
+            "returns": "Dict{Symbol, Vector{Float64}}"
+        },
+        {
+            "name": "depot_centers_fixed",
+            "missing": [
+            ],
+            "signature": "(d::Real)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Dict"
+        },
+        {
+            "name": "depot_info",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Pair{Symbol, NamedTuple}",
+            "returns": "Dict{Symbol, NamedTuple}"
+        },
+        {
+            "name": "draw_restriction_zones!",
+            "missing": [
+            ],
+            "signature": "(vis)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Nothing"
+        },
+        {
+            "name": "draw_spare_depots!",
+            "missing": [
+            ],
+            "signature": "(vis)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Nothing"
+        },
+        {
+            "name": "entity",
+            "missing": [
+            ],
+            "signature": "(n)",
+            "argpaths": [
+            ],
+            "callable": true
+        },
+        {
+            "name": "entity",
+            "missing": [
+                "CustomNode"
+            ],
+            "signature": "(n::ConstructionBots.CustomNode)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Any"
+        },
+        {
+            "name": "entity",
+            "missing": [
+            ],
+            "signature": "(n::ConstructionBots.ScheduleNode)",
+            "argpaths": [
+                "n <- env.sched.nodes[i]"
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "errand_step!",
+            "missing": [
+            ],
+            "signature": "(env, k::Int64)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Nothing"
+        },
+        {
+            "name": "escalation_verdict",
+            "missing": [
+            ],
+            "signature": "(; descriptors::Union{Nothing, AbstractVector{<:Real}}, values::Union{Nothing, AbstractVector{<:Real}}, member_values::Union{Nothing, AbstractVector}, eps::Union{Nothing, Real}, margin_thresh::Real, disagree_thresh::Real)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "(escalate::Bool, reason::Symbol, p::Float64, margin::Float64, disagreement::Float64)"
+        },
+        {
+            "name": "event_descriptors",
+            "missing": [
+            ],
+            "signature": "(; soc::Real, agent_pending::Real, zone_overlap::Real, severity::Real, n_active::Real, spare_count::Real, closed_at_fire::Real, total_nodes::Real, progress::Real, nav_blocked::Real, nav_downstream::Real)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Float64",
+            "returns": "Vector{Float64}"
+        },
+        {
+            "name": "faulted_robots",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "ConstructionBots.BotID{ConstructionBots.DeliveryBot}",
+            "returns": "Set{ConstructionBots.BotID{ConstructionBots.DeliveryBot}}"
+        },
+        {
+            "name": "find_clear_staging_center",
+            "missing": [
+            ],
+            "signature": "(env, assembly_id::ConstructionBots.AbstractID, R::Float64; zone_keys, margin::Float64, zone_margin_frac::Float64, ring_step::Float64, n_angles::Int64, max_rings::Int64, zones_override, placed, goals)",
+            "argpaths": [
+                "assembly_id <- env.scene_tree.vtx_ids[i]",
+                "assembly_id <- env.sched.vtx_ids[i]",
+                "assembly_id <- for x in env.active_build_steps",
+                "assembly_id <- keys(env.agent_parent_build_step_active)",
+                "assembly_id <- keys(env.agent_policies)",
+                "assembly_id <- keys(env.scene_tree.vtx_map)",
+                "assembly_id <- keys(env.sched.vtx_map)",
+                "assembly_id <- keys(env.staging_buffers)",
+                "assembly_id <- keys(env.staging_circles)"
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "forbid_heavy_cargo!",
+            "missing": [
+            ],
+            "signature": "(env; agent::AbstractString, n::Real)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "status_symbols": [
+                "banned",
+                "invalid_n",
+                "missing_agent",
+                "no_schedule",
+                "unknown_agent"
+            ],
+            "returns": "Union{@NamedTuple{status::Symbol, agent::String, n::Float64}, @NamedTuple{status::Symbol, agent::String, n::Int64}}"
+        },
+        {
+            "arg_coercions": [
+                "goal <- (Vector{Float64}(goal))[1:2]",
+                "start <- (Vector{Float64}(start))[1:2]"
+            ],
+            "name": "free_space_status",
+            "missing": [
+            ],
+            "signature": "(start, goal, zones, agent_radius::Real; cell::Float64, margin::Float64)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Symbol"
+        },
+        {
+            "name": "get_center",
+            "missing": [
+                "HyperSphere"
+            ],
+            "signature": "(s::GeometryBasics.HyperSphere)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "GeometryBasics.Point"
+        },
+        {
+            "name": "get_center",
+            "missing": [
+                "Ball2"
+            ],
+            "signature": "(s::LazySets.Ball2Module.Ball2)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "AbstractVector{N} where N<:AbstractFloat"
+        },
+        {
+            "name": "get_center",
+            "missing": [
+                "Hyperrectangle"
+            ],
+            "signature": "(s::LazySets.HyperrectangleModule.Hyperrectangle)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "AbstractVector"
+        },
+        {
+            "name": "get_cmd",
+            "missing": [
+                "Union{BuildPhasePredicate, ProjectComplete, EntityConfigPredicate}"
+            ],
+            "signature": "(_::Union{BuildPhasePredicate, ProjectComplete, EntityConfigPredicate}, env::PlannerEnv)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Nothing"
+        },
+        {
+            "name": "get_cmd",
+            "missing": [
+                "LiftIntoPlace"
+            ],
+            "signature": "(node::LiftIntoPlace, env::PlannerEnv)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Twist"
+        },
+        {
+            "name": "get_cmd",
+            "missing": [
+                "Union{DepositCargo, FormTransportUnit}"
+            ],
+            "signature": "(node::Union{DepositCargo, FormTransportUnit}, env::PlannerEnv)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Twist"
+        },
+        {
+            "name": "get_cmd",
+            "missing": [
+                "Union{TransportUnitGo, RobotGo}"
+            ],
+            "signature": "(node::Union{TransportUnitGo, RobotGo}, env::PlannerEnv)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Twist"
+        },
+        {
+            "name": "get_project_params",
+            "missing": [
+            ],
+            "signature": "(file_name::AbstractString)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "get_project_params",
+            "missing": [
+            ],
+            "signature": "(project::Int64)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "get_project_params",
+            "missing": [
+            ],
+            "signature": "(project::Symbol)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "global_transform",
+            "missing": [
+                "GeomNode"
+            ],
+            "signature": "(g::ConstructionBots.GeomNode, args::Vararg{Any})",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "CoordinateTransformations.Transformation"
+        },
+        {
+            "name": "global_transform",
+            "missing": [
+                "CustomNode"
+            ],
+            "signature": "(n::ConstructionBots.CustomNode)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Any"
+        },
+        {
+            "name": "global_transform",
+            "missing": [
+            ],
+            "signature": "(n::ConstructionBots.SceneNode)",
+            "argpaths": [
+                "n <- env.scene_tree.nodes[i]"
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "global_transform",
+            "missing": [
+                "TransformNode"
+            ],
+            "signature": "(n::ConstructionBots.TransformNode)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "CoordinateTransformations.Transformation"
+        },
+        {
+            "name": "global_transform",
+            "missing": [
+                "TransformNode",
+                "Union{ConstructionBots.AbstractCustomNETree, ConstructionBots.AbstractCustomNTree}"
+            ],
+            "signature": "(tree::Union{ConstructionBots.AbstractCustomNETree, ConstructionBots.AbstractCustomNTree}, n::ConstructionBots.TransformNode)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "CoordinateTransformations.Transformation"
+        },
+        {
+            "name": "global_transform",
+            "missing": [
+                "Union{ConstructionBots.AbstractCustomNETree, ConstructionBots.AbstractCustomNTree}"
+            ],
+            "signature": "(tree::Union{ConstructionBots.AbstractCustomNETree, ConstructionBots.AbstractCustomNTree}, v)",
+            "argpaths": [
+            ],
+            "callable": false
+        },
+        {
+            "name": "goal_config",
+            "missing": [
+            ],
+            "signature": "(n)",
+            "argpaths": [
+            ],
+            "callable": true
+        },
+        {
+            "name": "goal_config",
+            "missing": [
+                "CustomNode"
+            ],
+            "signature": "(n::ConstructionBots.CustomNode)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Any"
+        },
+        {
+            "name": "goal_config",
+            "missing": [
+            ],
+            "signature": "(n::ConstructionBots.ScheduleNode)",
+            "argpaths": [
+                "n <- env.sched.nodes[i]"
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "goal_config",
+            "missing": [
+                "EntityConfigPredicate"
+            ],
+            "signature": "(n::EntityConfigPredicate)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "goal_config",
+            "missing": [
+                "Union{DepositCargo, FormTransportUnit}"
+            ],
+            "signature": "(n::Union{DepositCargo, FormTransportUnit})",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.TransformNode"
+        },
+        {
+            "arg_coercions": [
+                "goal <- (Vector{Float64}(goal))[1:2]"
+            ],
+            "name": "goal_engulfed",
+            "missing": [
+            ],
+            "signature": "(goal, agent_radius::Real, zones; ttol::Float64, margin::Float64)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Bool"
+        },
+        {
+            "name": "identity_summary",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Pair{Symbol, Int64}",
+            "returns": "Dict{Symbol, Int64}"
+        },
+        {
+            "name": "identity_violations",
+            "missing": [
+            ],
+            "signature": "(env; tol::Float64)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "NamedTuple",
+            "returns": "Vector{NamedTuple}"
+        },
+        {
+            "name": "integrate_twist",
+            "missing": [
+            ],
+            "signature": "(twist, dt)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "CoordinateTransformations.AffineMap"
+        },
+        {
+            "name": "is_within_capture_distance",
+            "missing": [
+            ],
+            "signature": "(parent::ConstructionBots.SceneNode, child::ConstructionBots.SceneNode, args::Vararg{Any})",
+            "argpaths": [
+                "parent <- env.scene_tree.nodes[i]",
+                "child <- env.scene_tree.nodes[i]"
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "is_within_capture_distance",
+            "missing": [
+            ],
+            "signature": "(t, t_des)",
+            "argpaths": [
+            ],
+            "callable": true
+        },
+        {
+            "name": "is_within_capture_distance",
+            "missing": [
+            ],
+            "signature": "(t, t_des, ttol)",
+            "argpaths": [
+            ],
+            "callable": true
+        },
+        {
+            "name": "is_within_capture_distance",
+            "missing": [
+            ],
+            "signature": "(t, t_des, ttol, rtol)",
+            "argpaths": [
+            ],
+            "callable": true
+        },
+        {
+            "name": "list_projects",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Nothing"
+        },
+        {
+            "name": "load_novelty_detector",
+            "missing": [
+            ],
+            "signature": "(path::AbstractString)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "NoveltyDetector"
+        },
+        {
+            "name": "nav_goals",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "NamedTuple",
+            "returns": "Vector{NamedTuple}"
+        },
+        {
+            "name": "nearest_pool",
+            "missing": [
+            ],
+            "signature": "(pos; nonempty::Bool)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Union{Nothing, Symbol}"
+        },
+        {
+            "name": "novelty_report",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Char",
+            "returns": "String"
+        },
+        {
+            "name": "novelty_score",
+            "missing": [
+                "AbstractArray",
+                "NoveltyDetector"
+            ],
+            "signature": "(det::NoveltyDetector, x::AbstractVector{<:Real})",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Any"
+        },
+        {
+            "name": "novelty_verdict",
+            "missing": [
+                "AbstractArray"
+            ],
+            "signature": "(x::AbstractVector{<:Real}; eps::Union{Nothing, Real})",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "NamedTuple{(:decision, :p, :score, :novel), <:Tuple{Symbol, Float64, Any, Bool}}"
+        },
+        {
+            "name": "ood_event_target",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Union{Nothing, ConstructionBots.BotID{ConstructionBots.DeliveryBot}}"
+        },
+        {
+            "name": "optimal_twist",
+            "missing": [
+            ],
+            "signature": "(tf_error, v_max, ω_max, dt)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Twist"
+        },
+        {
+            "name": "optimal_twist",
+            "missing": [
+            ],
+            "signature": "(tf_error, v_max, ω_max, dt, ϵ_x)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Twist"
+        },
+        {
+            "name": "optimal_twist",
+            "missing": [
+            ],
+            "signature": "(tf_error, v_max, ω_max, dt, ϵ_x, ϵ_θ)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Twist"
+        },
+        {
+            "name": "parent_build_step_is_active",
+            "missing": [
+            ],
+            "signature": "(id::ConstructionBots.AbstractID, env::PlannerEnv)",
+            "argpaths": [
+                "id <- env.scene_tree.vtx_ids[i]",
+                "id <- env.sched.vtx_ids[i]",
+                "id <- for x in env.active_build_steps",
+                "id <- keys(env.agent_parent_build_step_active)",
+                "id <- keys(env.agent_policies)",
+                "id <- keys(env.scene_tree.vtx_map)",
+                "id <- keys(env.sched.vtx_map)",
+                "id <- keys(env.staging_buffers)",
+                "id <- keys(env.staging_circles)"
+            ],
+            "callable": true,
+            "returns": "Bool"
+        },
+        {
+            "name": "parent_build_step_is_active",
+            "missing": [
+            ],
+            "signature": "(node, env::PlannerEnv)",
+            "argpaths": [
+            ],
+            "callable": true
+        },
+        {
+            "arg_coercions": [
+                "radius <- Float64(radius)"
+            ],
+            "name": "path_status",
+            "missing": [
+            ],
+            "signature": "(env, from, to, radius)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Symbol"
+        },
+        {
+            "name": "pool_centers",
+            "missing": [
+            ],
+            "signature": "(_; margin::Real)",
+            "argpaths": [
+            ],
+            "callable": true
+        },
+        {
+            "name": "pop_spare!",
+            "missing": [
+            ],
+            "signature": "(key::Symbol)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Union{Nothing, ConstructionBots.BotID{ConstructionBots.DeliveryBot}}"
+        },
+        {
+            "name": "project_complete",
+            "missing": [
+            ],
+            "signature": "(env::PlannerEnv)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Bool"
+        },
+        {
+            "name": "project_to_2d",
+            "missing": [
+            ],
+            "signature": "(geom)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "project_to_2d",
+            "missing": [
+            ],
+            "signature": "(geom, t)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "recurse_child_geometry",
+            "missing": [
+                "Dict"
+            ],
+            "signature": "(dict::Dict{T, CoordinateTransformations.Transformation} where T, tree)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Union{Nothing, Base.Iterators.Flatten{Vector{Any}}}"
+        },
+        {
+            "name": "recurse_child_geometry",
+            "missing": [
+                "Dict"
+            ],
+            "signature": "(dict::Dict{T, CoordinateTransformations.Transformation} where T, tree, key)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Union{Nothing, Base.Iterators.Flatten{Vector{Any}}}"
+        },
+        {
+            "name": "recurse_child_geometry",
+            "missing": [
+                "Dict"
+            ],
+            "signature": "(dict::Dict{T, CoordinateTransformations.Transformation} where T, tree, key, depth)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Union{Nothing, Base.Iterators.Flatten{Vector{Any}}}"
+        },
+        {
+            "name": "recurse_child_geometry",
+            "missing": [
+            ],
+            "signature": "(node::ConstructionBots.SceneNode, tree)",
+            "argpaths": [
+                "node <- env.scene_tree.nodes[i]"
+            ],
+            "callable": true
+        },
+        {
+            "name": "recurse_child_geometry",
+            "missing": [
+            ],
+            "signature": "(node::ConstructionBots.SceneNode, tree, key)",
+            "argpaths": [
+                "node <- env.scene_tree.nodes[i]"
+            ],
+            "callable": true
+        },
+        {
+            "name": "recurse_child_geometry",
+            "missing": [
+            ],
+            "signature": "(node::ConstructionBots.SceneNode, tree, key, depth)",
+            "argpaths": [
+                "node <- env.scene_tree.nodes[i]"
+            ],
+            "callable": true
+        },
+        {
+            "name": "recurse_child_geometry",
+            "missing": [
+                "Union{ConstructionBots.AssemblyNode, ConstructionBots.TransportUnitNode}"
+            ],
+            "signature": "(node::Union{ConstructionBots.AssemblyNode, ConstructionBots.TransportUnitNode}, tree)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "recurse_child_geometry",
+            "missing": [
+                "Union{ConstructionBots.AssemblyNode, ConstructionBots.TransportUnitNode}"
+            ],
+            "signature": "(node::Union{ConstructionBots.AssemblyNode, ConstructionBots.TransportUnitNode}, tree, key)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "recurse_child_geometry",
+            "missing": [
+                "Union{ConstructionBots.AssemblyNode, ConstructionBots.TransportUnitNode}"
+            ],
+            "signature": "(node::Union{ConstructionBots.AssemblyNode, ConstructionBots.TransportUnitNode}, tree, key, depth)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "reform_stuck_teams!",
+            "missing": [
+            ],
+            "signature": "(env; min_ready::Int64, snap_all::Bool)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Int64"
+        },
+        {
+            "name": "register_spare!",
+            "missing": [
+                "BotID"
+            ],
+            "signature": "(key::Symbol, rid::ConstructionBots.BotID{ConstructionBots.DeliveryBot})",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.BotID{ConstructionBots.DeliveryBot}"
+        },
+        {
+            "name": "release_fallback!",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Nothing"
+        },
+        {
+            "name": "release_pending_assignments!",
+            "missing": [
+                "InvariantSpec"
+            ],
+            "signature": "(env, invariant::ConstructionBots.InvariantSpec; faulted, agent::Union{Nothing, AbstractString})",
+            "argpaths": [
+            ],
+            "callable": true,
+            "status_symbols": [
+                "both_scopes",
+                "unknown_agent"
+            ],
+            "element_type": "Tuple{Int64, Int64}",
+            "returns": "Vector{Tuple{Int64, Int64}}"
+        },
+        {
+            "name": "remove_restriction_zone!",
+            "missing": [
+            ],
+            "signature": "(key::Symbol)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Nothing"
+        },
+        {
+            "name": "report_identity_delta",
+            "missing": [
+            ],
+            "signature": "(env, before::Int64, tag::AbstractString)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Int64"
+        },
+        {
+            "name": "restriction_zones",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Pair{Symbol, LazySets.Ball2Module.Ball2}",
+            "returns": "Dict{Symbol, LazySets.Ball2Module.Ball2}"
+        },
+        {
+            "name": "robot_body",
+            "missing": [
+            ],
+            "signature": "(env, rid)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "NamedTuple{(:center, :radius), <:Tuple{Any, Any}}"
+        },
+        {
+            "name": "robot_pos2d",
+            "missing": [
+            ],
+            "signature": "(env, rid::ConstructionBots.AbstractID)",
+            "argpaths": [
+                "rid <- env.scene_tree.vtx_ids[i]",
+                "rid <- env.sched.vtx_ids[i]",
+                "rid <- for x in env.active_build_steps",
+                "rid <- keys(env.agent_parent_build_step_active)",
+                "rid <- keys(env.agent_policies)",
+                "rid <- keys(env.scene_tree.vtx_map)",
+                "rid <- keys(env.sched.vtx_map)",
+                "rid <- keys(env.staging_buffers)",
+                "rid <- keys(env.staging_circles)"
+            ],
+            "callable": true,
+            "element_type": "Float64",
+            "returns": "Vector{Float64}"
+        },
+        {
+            "name": "robot_radius",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "root_assembly",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.AssemblyID"
+        },
+        {
+            "name": "root_deposit_goals",
+            "missing": [
+            ],
+            "signature": "(env; root)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Vector{Float64}",
+            "returns": "Vector{Vector{Float64}}"
+        },
+        {
+            "arg_coercions": [
+                "center <- (Vector{Float64}(center))[1:2]"
+            ],
+            "name": "root_goal_coverage",
+            "missing": [
+            ],
+            "signature": "(center, r, env; margin::Float64)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "NamedTuple{(:covered, :total, :frac), <:Tuple{Any, Int64, Any}}"
+        },
+        {
+            "name": "run_lego_demo",
+            "missing": [
+            ],
+            "signature": "(; kwargs...)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Union{PlannerEnv, Tuple{PlannerEnv, Dict{Any, Any}}, Tuple{Nothing, Dict{Any, Any}}}"
+        },
+        {
+            "name": "set_cargo_ban!",
+            "missing": [
+            ],
+            "signature": "(agent::ConstructionBots.AbstractID, n::Integer)",
+            "argpaths": [
+                "agent <- env.scene_tree.vtx_ids[i]",
+                "agent <- env.sched.vtx_ids[i]",
+                "agent <- for x in env.active_build_steps",
+                "agent <- keys(env.agent_parent_build_step_active)",
+                "agent <- keys(env.agent_policies)",
+                "agent <- keys(env.scene_tree.vtx_map)",
+                "agent <- keys(env.sched.vtx_map)",
+                "agent <- keys(env.staging_buffers)",
+                "agent <- keys(env.staging_circles)"
+            ],
+            "callable": true,
+            "returns": "Nothing"
+        },
+        {
+            "name": "spare_depot_distance",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Float64"
+        },
+        {
+            "name": "spare_pool_centers",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Pair{Symbol, Vector{Float64}}",
+            "returns": "Dict{Symbol, Vector{Float64}}"
+        },
+        {
+            "name": "spare_pools",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Pair{Symbol, Vector{ConstructionBots.BotID{ConstructionBots.DeliveryBot}}}",
+            "returns": "Dict{Symbol, Vector{ConstructionBots.BotID{ConstructionBots.DeliveryBot}}}"
+        },
+        {
+            "name": "spare_slots",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Pair{ConstructionBots.AbstractID, Vector{Float64}}",
+            "returns": "Dict{ConstructionBots.AbstractID, Vector{Float64}}"
+        },
+        {
+            "name": "start_config",
+            "missing": [
+            ],
+            "signature": "(n)",
+            "argpaths": [
+            ],
+            "callable": true
+        },
+        {
+            "name": "start_config",
+            "missing": [
+                "CustomNode"
+            ],
+            "signature": "(n::ConstructionBots.CustomNode)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Any"
+        },
+        {
+            "name": "start_config",
+            "missing": [
+            ],
+            "signature": "(n::ConstructionBots.ScheduleNode)",
+            "argpaths": [
+                "n <- env.sched.nodes[i]"
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "start_config",
+            "missing": [
+                "EntityConfigPredicate"
+            ],
+            "signature": "(n::EntityConfigPredicate)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "start_config",
+            "missing": [
+                "Union{DepositCargo, FormTransportUnit}"
+            ],
+            "signature": "(n::Union{DepositCargo, FormTransportUnit})",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "ConstructionBots.TransformNode"
+        },
+        {
+            "name": "station_keeping_goal",
+            "missing": [
+            ],
+            "signature": "(rid)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Union{Nothing, Vector{Float64}}"
+        },
+        {
+            "name": "swap_event_kind",
+            "missing": [
+            ],
+            "signature": "(; cause::Symbol, captured::Bool)",
+            "argpaths": [
+            ],
+            "callable": true
+        },
+        {
+            "name": "use_rvo",
+            "missing": [
+            ],
+            "signature": "()",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "validate_schedule_transform_tree",
+            "missing": [
+            ],
+            "signature": "(sched::ConstructionBots.OperatingSchedule; post_staging)",
+            "argpaths": [
+                "sched <- env.sched"
+            ],
+            "callable": true,
+            "returns": "Bool"
+        },
+        {
+            "name": "validate_schedule_transform_tree",
+            "missing": [
+            ],
+            "signature": "(sched; post_staging)",
+            "argpaths": [
+            ],
+            "callable": true
+        },
+        {
+            "name": "verify",
+            "missing": [
+                "InvariantSpec",
+                "RespecProposal"
+            ],
+            "signature": "(proposal::RespecProposal, env, invariant::ConstructionBots.InvariantSpec; optimizer, warm_start)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Union{ConstructionBots.Admit, ConstructionBots.Reject}"
+        },
+        {
+            "name": "verify_swap_battery",
+            "missing": [
+                "RespecProposal"
+            ],
+            "signature": "(proposal::RespecProposal, env)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Union{ConstructionBots.Admit, ConstructionBots.Reject}"
+        },
+        {
+            "name": "vote_disagreement",
+            "missing": [
+                "AbstractArray"
+            ],
+            "signature": "(member_values::AbstractVector)",
+            "argpaths": [
+            ],
+            "callable": false,
+            "returns": "Float64"
+        },
+        {
+            "name": "warn_depot_clearance",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "world_staging_disc",
+            "missing": [
+            ],
+            "signature": "(env, aid::ConstructionBots.AbstractID)",
+            "argpaths": [
+                "aid <- env.scene_tree.vtx_ids[i]",
+                "aid <- env.sched.vtx_ids[i]",
+                "aid <- for x in env.active_build_steps",
+                "aid <- keys(env.agent_parent_build_step_active)",
+                "aid <- keys(env.agent_policies)",
+                "aid <- keys(env.scene_tree.vtx_map)",
+                "aid <- keys(env.sched.vtx_map)",
+                "aid <- keys(env.staging_buffers)",
+                "aid <- keys(env.staging_circles)"
+            ],
+            "callable": true,
+            "returns": "LazySets.Ball2Module.Ball2"
+        },
+        {
+            "name": "zone_blockage",
+            "missing": [
+            ],
+            "signature": "(env; zone_keys, cell::Union{Nothing, Float64}, check_paths::Bool, margin::Float64, zones, navs)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returned_fields_complete": true,
+            "returned_fields": [
+                "blocked",
+                "cell",
+                "checked_paths",
+                "n_agent_trapped",
+                "n_blocked",
+                "n_completion_blocked",
+                "n_completion_open",
+                "n_disconnected",
+                "n_downstream",
+                "n_engulfed",
+                "n_kinematic_covered",
+                "n_kinematic_goals",
+                "n_nav_goals",
+                "project_blocked"
+            ],
+            "status_symbols": [
+                "disconnected",
+                "engulfed"
+            ],
+            "field_element_fields": [
+                "blocked[] :: (id, kind, status, vtx)"
+            ],
+            "returns": "NamedTuple"
+        },
+        {
+            "name": "zone_blocked_assemblies",
+            "missing": [
+            ],
+            "signature": "(env; zone_keys, margin::Float64)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "ConstructionBots.AbstractID",
+            "returns": "Vector{ConstructionBots.AbstractID}"
+        },
+        {
+            "name": "zone_clearance",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "NamedTuple{(:min_clearance, :n_violations, :n_agents, :n_zones), <:Tuple{Any, Int64, Int64, Int64}}"
+        },
+        {
+            "arg_coercions": [
+                "center <- (Vector{Float64}(center))[1:2]"
+            ],
+            "name": "zone_clears_root_goals",
+            "missing": [
+            ],
+            "signature": "(center, r, env; margin::Float64)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Union{Missing, Bool}"
+        },
+        {
+            "name": "zone_facts",
+            "missing": [
+            ],
+            "signature": "(env, zone::Symbol; margin::Float64, check_teams::Bool, check_blockage::Bool, check_paths::Bool)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "NamedTuple{(:zone, :exists, :center, :radius, :blocked, :n_blocked, :root_covered, :root_total, :root_frac, :n_work_overlap, :teams, :n_teams_forming, :n_teams_covered, :n_nav_goals, :n_nav_blocked, :n_nav_engulfed, :n_nav_disconnected, :n_agent_trapped, :n_nav_downstream, :n_completion_blocked, :n_completion_open, :project_blocked), <:Tuple{Symbol, Bool, Any, Any, Vector{ConstructionBots.AbstractID}, Int64, Any, Int64, Any, Any, Vector{NamedTuple}, Int64, Int64, Vararg{Any, 9}}}"
+        },
+        {
+            "arg_coercions": [
+                "center <- (Vector{Float64}(center))[1:2]",
+                "r <- Float64(r)"
+            ],
+            "name": "zone_restageable",
+            "missing": [
+            ],
+            "signature": "(center, r, env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "returns": "Any"
+        },
+        {
+            "name": "zone_safety_report",
+            "missing": [
+            ],
+            "signature": "(env)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "Char",
+            "returns": "String"
+        },
+        {
+            "name": "zone_team_coverage",
+            "missing": [
+            ],
+            "signature": "(env, center, radius::Real; margin::Float64)",
+            "argpaths": [
+            ],
+            "callable": true,
+            "element_type": "NamedTuple",
+            "returns": "Vector{NamedTuple}"
+        }
+    ],
+    "types": [
+        {
+            "name": "AbstractID",
+            "subtypes": [
+                "ActionID",
+                "AgentID",
+                "AssemblyID",
+                "BotID",
+                "BuildStepID",
+                "GeomID",
+                "LocationID",
+                "ObjectID",
+                "OperationID",
+                "SubFileRefID",
+                "SubModelPlanID",
+                "TemplatedID",
+                "TransformNodeID",
+                "VtxID"
+            ]
+        },
+        {
+            "name": "AbstractRobotType",
+            "subtypes": [
+                "DeliveryBot"
+            ]
+        },
+        {
+            "name": "ActionID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "AgentID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "AssemblyComplete",
+            "fields": [
+                {
+                    "name": "entity",
+                    "type": "ConstructionBots.AssemblyNode"
+                },
+                {
+                    "name": "config",
+                    "type": "ConstructionBots.TransformNode"
+                },
+                {
+                    "name": "inner_staging_circle",
+                    "type": "ConstructionBots.GeomNode"
+                },
+                {
+                    "name": "outer_staging_circle",
+                    "type": "ConstructionBots.GeomNode"
+                }
+            ]
+        },
+        {
+            "name": "AssemblyID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "AssemblyNode",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "ConstructionBots.AssemblyID"
+                },
+                {
+                    "name": "geom",
+                    "type": "ConstructionBots.GeomNode"
+                },
+                {
+                    "name": "components",
+                    "type": "Dict{Union{ConstructionBots.AssemblyID, ConstructionBots.ObjectID}, CoordinateTransformations.Transformation}"
+                },
+                {
+                    "name": "geom_hierarchy",
+                    "type": "ConstructionBots.GeometryHierarchy"
+                }
+            ]
+        },
+        {
+            "name": "AssemblyStart",
+            "fields": [
+                {
+                    "name": "entity",
+                    "type": "ConstructionBots.AssemblyNode"
+                },
+                {
+                    "name": "config",
+                    "type": "ConstructionBots.TransformNode"
+                }
+            ]
+        },
+        {
+            "name": "BaseGeomKey",
+            "fields": [
+            ]
+        },
+        {
+            "name": "BotID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "BuildPhasePredicate",
+            "subtypes": [
+                "CloseBuildStep",
+                "OpenBuildStep"
+            ]
+        },
+        {
+            "name": "BuildStepID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "CachedElement",
+            "fields": [
+                {
+                    "name": "element",
+                    "type": "E"
+                },
+                {
+                    "name": "is_up_to_date",
+                    "type": "Bool"
+                },
+                {
+                    "name": "timestamp",
+                    "type": "Float64"
+                }
+            ]
+        },
+        {
+            "name": "CachedTreeNode",
+            "subtypes": [
+                "GeomNode",
+                "TransformNode",
+                "TreeNode"
+            ]
+        },
+        {
+            "name": "CircleKey",
+            "fields": [
+            ]
+        },
+        {
+            "name": "CloseBuildStep",
+            "fields": [
+                {
+                    "name": "assembly",
+                    "type": "ConstructionBots.AssemblyNode"
+                },
+                {
+                    "name": "components",
+                    "type": "Dict{Union{ConstructionBots.AssemblyID, ConstructionBots.ObjectID}, CoordinateTransformations.Transformation}"
+                },
+                {
+                    "name": "staging_circle",
+                    "type": "ConstructionBots.GeomNode"
+                },
+                {
+                    "name": "bounding_circle",
+                    "type": "ConstructionBots.GeomNode"
+                },
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "ConstructionPredicate",
+            "subtypes": [
+                "BuildPhasePredicate",
+                "DepositCargo",
+                "EntityConfigPredicate",
+                "EntityGo",
+                "FormTransportUnit",
+                "ProjectComplete"
+            ]
+        },
+        {
+            "name": "ConvexHullKey",
+            "fields": [
+            ]
+        },
+        {
+            "name": "CylinderKey",
+            "fields": [
+            ]
+        },
+        {
+            "name": "DeliveryBot",
+            "fields": [
+            ]
+        },
+        {
+            "name": "DepositCargo",
+            "fields": [
+                {
+                    "name": "entity",
+                    "type": "ConstructionBots.TransportUnitNode"
+                },
+                {
+                    "name": "config",
+                    "type": "ConstructionBots.TransformNode"
+                },
+                {
+                    "name": "cargo_start_config",
+                    "type": "ConstructionBots.TransformNode"
+                },
+                {
+                    "name": "cargo_goal_config",
+                    "type": "ConstructionBots.TransformNode"
+                }
+            ]
+        },
+        {
+            "name": "EntityConfigPredicate",
+            "subtypes": [
+                "AssemblyComplete",
+                "AssemblyStart",
+                "ObjectStart",
+                "RobotStart"
+            ]
+        },
+        {
+            "name": "EntityGo",
+            "subtypes": [
+                "LiftIntoPlace",
+                "RobotGo",
+                "TransportUnitGo"
+            ]
+        },
+        {
+            "name": "FormTransportUnit",
+            "fields": [
+                {
+                    "name": "entity",
+                    "type": "ConstructionBots.TransportUnitNode"
+                },
+                {
+                    "name": "config",
+                    "type": "ConstructionBots.TransformNode"
+                },
+                {
+                    "name": "cargo_start_config",
+                    "type": "ConstructionBots.TransformNode"
+                },
+                {
+                    "name": "cargo_goal_config",
+                    "type": "ConstructionBots.TransformNode"
+                }
+            ]
+        },
+        {
+            "name": "GeomID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "GeomNode",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "ConstructionBots.GeomID"
+                },
+                {
+                    "name": "base_geom",
+                    "type": "G"
+                },
+                {
+                    "name": "parent",
+                    "type": "ConstructionBots.TransformNode"
+                },
+                {
+                    "name": "cached_geom",
+                    "type": "ConstructionBots.CachedElement{G}"
+                }
+            ]
+        },
+        {
+            "name": "GeometryHierarchy",
+            "fields": [
+                {
+                    "name": "graph",
+                    "type": "Graphs.SimpleGraphs.SimpleDiGraph"
+                },
+                {
+                    "name": "nodes",
+                    "type": "Vector{ConstructionBots.GeomNode}"
+                },
+                {
+                    "name": "vtx_map",
+                    "type": "Dict{ConstructionBots.GeometryKey, Int64}"
+                },
+                {
+                    "name": "vtx_ids",
+                    "type": "Vector{ConstructionBots.GeometryKey}"
+                }
+            ]
+        },
+        {
+            "name": "GeometryKey",
+            "subtypes": [
+                "BaseGeomKey",
+                "CircleKey",
+                "ConvexHullKey",
+                "CylinderKey",
+                "HyperrectangleKey",
+                "HypersphereKey",
+                "OctagonalPrismKey",
+                "PolygonKey",
+                "PolyhedronKey",
+                "ZonotopeKey"
+            ]
+        },
+        {
+            "name": "HyperrectangleKey",
+            "fields": [
+            ]
+        },
+        {
+            "name": "HypersphereKey",
+            "fields": [
+            ]
+        },
+        {
+            "name": "InvariantSpec",
+            "fields": [
+                {
+                    "name": "closed_nodes",
+                    "type": "Set{ConstructionBots.AbstractID}"
+                },
+                {
+                    "name": "frozen_t0",
+                    "type": "Dict{ConstructionBots.AbstractID, Float64}"
+                },
+                {
+                    "name": "frozen_tF",
+                    "type": "Dict{ConstructionBots.AbstractID, Float64}"
+                }
+            ]
+        },
+        {
+            "name": "LiftIntoPlace",
+            "fields": [
+                {
+                    "name": "entity",
+                    "type": "C"
+                },
+                {
+                    "name": "start_config",
+                    "type": "ConstructionBots.TransformNode"
+                },
+                {
+                    "name": "goal_config",
+                    "type": "ConstructionBots.TransformNode"
+                }
+            ]
+        },
+        {
+            "name": "LocationID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "ObjectID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "ObjectNode",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "ConstructionBots.ObjectID"
+                },
+                {
+                    "name": "geom",
+                    "type": "ConstructionBots.GeomNode"
+                },
+                {
+                    "name": "geom_hierarchy",
+                    "type": "ConstructionBots.GeometryHierarchy"
+                }
+            ]
+        },
+        {
+            "name": "ObjectStart",
+            "fields": [
+                {
+                    "name": "entity",
+                    "type": "ConstructionBots.ObjectNode"
+                },
+                {
+                    "name": "config",
+                    "type": "ConstructionBots.TransformNode"
+                }
+            ]
+        },
+        {
+            "name": "OctagonalPrismKey",
+            "fields": [
+            ]
+        },
+        {
+            "name": "OpenBuildStep",
+            "fields": [
+                {
+                    "name": "assembly",
+                    "type": "ConstructionBots.AssemblyNode"
+                },
+                {
+                    "name": "components",
+                    "type": "Dict{Union{ConstructionBots.AssemblyID, ConstructionBots.ObjectID}, CoordinateTransformations.Transformation}"
+                },
+                {
+                    "name": "staging_circle",
+                    "type": "ConstructionBots.GeomNode"
+                },
+                {
+                    "name": "bounding_circle",
+                    "type": "ConstructionBots.GeomNode"
+                },
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "OperatingSchedule",
+            "fields": [
+                {
+                    "name": "graph",
+                    "type": "Graphs.SimpleGraphs.SimpleDiGraph"
+                },
+                {
+                    "name": "nodes",
+                    "type": "Vector{ConstructionBots.ScheduleNode}"
+                },
+                {
+                    "name": "vtx_map",
+                    "type": "Dict{ConstructionBots.AbstractID, Int64}"
+                },
+                {
+                    "name": "vtx_ids",
+                    "type": "Vector{ConstructionBots.AbstractID}"
+                },
+                {
+                    "name": "terminal_vtxs",
+                    "type": "Vector{Int64}"
+                },
+                {
+                    "name": "weights",
+                    "type": "Dict{Int64, Float64}"
+                }
+            ]
+        },
+        {
+            "name": "OperationID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "PathSpec",
+            "fields": [
+                {
+                    "name": "t0",
+                    "type": "Float64"
+                },
+                {
+                    "name": "min_duration",
+                    "type": "Float64"
+                },
+                {
+                    "name": "tF",
+                    "type": "Float64"
+                },
+                {
+                    "name": "slack",
+                    "type": "Vector{Float64}"
+                },
+                {
+                    "name": "local_slack",
+                    "type": "Vector{Float64}"
+                },
+                {
+                    "name": "plan_path",
+                    "type": "Bool"
+                },
+                {
+                    "name": "tight",
+                    "type": "Bool"
+                },
+                {
+                    "name": "static",
+                    "type": "Bool"
+                },
+                {
+                    "name": "free",
+                    "type": "Bool"
+                },
+                {
+                    "name": "fixed",
+                    "type": "Bool"
+                }
+            ]
+        },
+        {
+            "name": "PermanentEdge",
+            "fields": [
+            ]
+        },
+        {
+            "name": "PlannerEnv",
+            "fields": [
+                {
+                    "name": "sched",
+                    "type": "ConstructionBots.OperatingSchedule"
+                },
+                {
+                    "name": "scene_tree",
+                    "type": "ConstructionBots.SceneTree"
+                },
+                {
+                    "name": "cache",
+                    "type": "ConstructionBots.PlanningCache"
+                },
+                {
+                    "name": "staging_circles",
+                    "type": "Dict{ConstructionBots.AbstractID, LazySets.Ball2Module.Ball2}"
+                },
+                {
+                    "name": "active_build_steps",
+                    "type": "Set{ConstructionBots.AbstractID}"
+                },
+                {
+                    "name": "dt",
+                    "type": "Float64"
+                },
+                {
+                    "name": "agent_policies",
+                    "type": "Dict{ConstructionBots.AbstractID, ConstructionBots.VelocityController}"
+                },
+                {
+                    "name": "agent_parent_build_step_active",
+                    "type": "Dict{ConstructionBots.AbstractID, Bool}"
+                },
+                {
+                    "name": "staging_buffers",
+                    "type": "Dict{ConstructionBots.AbstractID, Float64}"
+                },
+                {
+                    "name": "max_robot_go_id",
+                    "type": "Int64"
+                },
+                {
+                    "name": "max_cargo_id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "PlanningCache",
+            "fields": [
+                {
+                    "name": "closed_set",
+                    "type": "Set{Int64}"
+                },
+                {
+                    "name": "active_set",
+                    "type": "Set{Int64}"
+                },
+                {
+                    "name": "node_queue",
+                    "type": "DataStructures.PriorityQueue{Int64, Tuple{Int64, Float64}}"
+                }
+            ]
+        },
+        {
+            "name": "PolygonKey",
+            "fields": [
+            ]
+        },
+        {
+            "name": "PolyhedronKey",
+            "fields": [
+            ]
+        },
+        {
+            "name": "ProjectComplete",
+            "fields": [
+                {
+                    "name": "project_id",
+                    "type": "Int64"
+                },
+                {
+                    "name": "config",
+                    "type": "ConstructionBots.TransformNode"
+                }
+            ]
+        },
+        {
+            "name": "RobotGo",
+            "fields": [
+                {
+                    "name": "entity",
+                    "type": "R"
+                },
+                {
+                    "name": "start_config",
+                    "type": "ConstructionBots.TransformNode"
+                },
+                {
+                    "name": "goal_config",
+                    "type": "ConstructionBots.TransformNode"
+                },
+                {
+                    "name": "id",
+                    "type": "ConstructionBots.ActionID"
+                }
+            ]
+        },
+        {
+            "name": "RobotNode",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "ConstructionBots.BotID{R}"
+                },
+                {
+                    "name": "geom",
+                    "type": "ConstructionBots.GeomNode"
+                },
+                {
+                    "name": "geom_hierarchy",
+                    "type": "ConstructionBots.GeometryHierarchy"
+                }
+            ]
+        },
+        {
+            "name": "RobotStart",
+            "fields": [
+                {
+                    "name": "entity",
+                    "type": "ConstructionBots.RobotNode"
+                },
+                {
+                    "name": "config",
+                    "type": "ConstructionBots.TransformNode"
+                }
+            ]
+        },
+        {
+            "name": "SceneAssemblyNode",
+            "subtypes": [
+            ]
+        },
+        {
+            "name": "SceneNode",
+            "subtypes": [
+                "AssemblyNode",
+                "ObjectNode",
+                "RobotNode",
+                "SceneAssemblyNode",
+                "TransportUnitNode"
+            ]
+        },
+        {
+            "name": "SceneTree",
+            "fields": [
+                {
+                    "name": "graph",
+                    "type": "Graphs.SimpleGraphs.SimpleDiGraph"
+                },
+                {
+                    "name": "nodes",
+                    "type": "Vector{ConstructionBots.SceneNode}"
+                },
+                {
+                    "name": "vtx_map",
+                    "type": "Dict{ConstructionBots.AbstractID, Int64}"
+                },
+                {
+                    "name": "vtx_ids",
+                    "type": "Vector{ConstructionBots.AbstractID}"
+                },
+                {
+                    "name": "inedges",
+                    "type": "Vector{Dict{Int64, ConstructionBots.SceneTreeEdge}}"
+                },
+                {
+                    "name": "outedges",
+                    "type": "Vector{Dict{Int64, ConstructionBots.SceneTreeEdge}}"
+                }
+            ]
+        },
+        {
+            "name": "SceneTreeEdge",
+            "subtypes": [
+                "PermanentEdge",
+                "TemporaryEdge"
+            ]
+        },
+        {
+            "name": "ScheduleNode",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "I<:ConstructionBots.AbstractID"
+                },
+                {
+                    "name": "node",
+                    "type": "V"
+                },
+                {
+                    "name": "spec",
+                    "type": "ConstructionBots.PathSpec"
+                }
+            ]
+        },
+        {
+            "name": "SubFileRefID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "SubModelPlanID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "TemplatedID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "TemporaryEdge",
+            "fields": [
+            ]
+        },
+        {
+            "name": "TransformNode",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "ConstructionBots.TransformNodeID"
+                },
+                {
+                    "name": "local_transform",
+                    "type": "CoordinateTransformations.Transformation"
+                },
+                {
+                    "name": "global_transform",
+                    "type": "ConstructionBots.CachedElement{CoordinateTransformations.Transformation}"
+                },
+                {
+                    "name": "parent",
+                    "type": "ConstructionBots.TransformNode"
+                },
+                {
+                    "name": "children",
+                    "type": "Dict{ConstructionBots.AbstractID, ConstructionBots.CachedTreeNode}"
+                }
+            ]
+        },
+        {
+            "name": "TransformNodeID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "TransportUnitGo",
+            "fields": [
+                {
+                    "name": "entity",
+                    "type": "ConstructionBots.TransportUnitNode"
+                },
+                {
+                    "name": "start_config",
+                    "type": "ConstructionBots.TransformNode"
+                },
+                {
+                    "name": "goal_config",
+                    "type": "ConstructionBots.TransformNode"
+                }
+            ]
+        },
+        {
+            "name": "TransportUnitNode",
+            "fields": [
+                {
+                    "name": "geom",
+                    "type": "ConstructionBots.GeomNode"
+                },
+                {
+                    "name": "cargo",
+                    "type": "Pair{C<:Union{ConstructionBots.AssemblyID, ConstructionBots.ObjectID}, T}"
+                },
+                {
+                    "name": "robots",
+                    "type": "Dict{ConstructionBots.BotID, CoordinateTransformations.Transformation}"
+                },
+                {
+                    "name": "geom_hierarchy",
+                    "type": "ConstructionBots.GeometryHierarchy"
+                }
+            ]
+        },
+        {
+            "name": "TreeNode",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "ID"
+                },
+                {
+                    "name": "element",
+                    "type": "ConstructionBots.CachedElement{E}"
+                },
+                {
+                    "name": "parent",
+                    "type": "ConstructionBots.TreeNode"
+                },
+                {
+                    "name": "children",
+                    "type": "Dict{ID, ConstructionBots.TreeNode{E, ID}}"
+                }
+            ]
+        },
+        {
+            "name": "Twist",
+            "fields": [
+                {
+                    "name": "vel",
+                    "type": "StaticArraysCore.SVector{3, Float64}"
+                },
+                {
+                    "name": "ω",
+                    "type": "StaticArraysCore.SVector{3, Float64}"
+                }
+            ]
+        },
+        {
+            "name": "VelocityController",
+            "fields": [
+                {
+                    "name": "nominal_policy",
+                    "type": "Any"
+                },
+                {
+                    "name": "dispersion_policy",
+                    "type": "Any"
+                }
+            ]
+        },
+        {
+            "name": "VtxID",
+            "fields": [
+                {
+                    "name": "id",
+                    "type": "Int64"
+                }
+            ]
+        },
+        {
+            "name": "ZonotopeKey",
+            "fields": [
+            ]
+        }
+    ],
+    "access": {
+        "SceneTree": [
+            "env.scene_tree"
+        ],
+        "PathSpec": [
+            "env.sched.nodes[i].spec"
+        ],
+        "OperatingSchedule": [
+            "env.sched"
+        ],
+        "PlanningCache": [
+            "env.cache"
+        ],
+        "SceneNode": [
+            "env.scene_tree.nodes[i]"
+        ],
+        "SceneTreeEdge": [
+            "values(env.scene_tree.inedges[i])",
+            "values(env.scene_tree.outedges[i])"
+        ],
+        "ScheduleNode": [
+            "env.sched.nodes[i]"
+        ],
+        "AbstractID": [
+            "env.scene_tree.vtx_ids[i]",
+            "env.sched.vtx_ids[i]",
+            "for x in env.active_build_steps",
+            "keys(env.agent_parent_build_step_active)",
+            "keys(env.agent_policies)",
+            "keys(env.scene_tree.vtx_map)",
+            "keys(env.sched.vtx_map)",
+            "keys(env.staging_buffers)",
+            "keys(env.staging_circles)"
+        ],
+        "VelocityController": [
+            "values(env.agent_policies)"
+        ]
+    },
+    "ambient": [
+        {
+            "name": "battery fleet",
+            "precondition": "only when ConstructionBots.BATTERY_FLEET[] !== nothing. Battery accounting is opt-in and OFF by default; calling the accessor with no fleet throws MethodError. Check it first and report `nothing` for the unmeasured case instead of letting the call throw.",
+            "returns": "(total_energy_J::Float64, min_soc::Float64, mean_soc::Float64, soc_spread::Float64, n_depleted::Int64, soc::Dict{ConstructionBots.BotID{ConstructionBots.DeliveryBot}, Float64})",
+            "accessor": "battery_report()"
+        },
+        {
+            "name": "current OOD event target",
+            "precondition": "always callable (no fleet, no accounting flag, no argument). It returns `nothing` when no OOD event has been injected yet, or when the injection found no eligible robot -- `nothing` means NOT RECORDED and is never a valid robot. Check for `nothing` first; otherwise the value IS the robot id object the current event hit, ready to pass straight to verbs that want an AbstractID (e.g. fault_robot_and_reassign!(env, ood_event_target())). Never construct a robot id from the event text -- \"Robot R7\" is a rendering, not an id.",
+            "returns": "Union{Nothing, ConstructionBots.BotID{ConstructionBots.DeliveryBot}}",
+            "accessor": "ood_event_target()"
+        }
+    ]
+}

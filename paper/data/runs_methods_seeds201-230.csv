@@ -1,0 +1,961 @@
+method,event,board,seed,complete,cost_usd,source,makespan,energy_kJ
+Rule-based,all3,X-wing mini,201,True,,rule,203.875,726.251232596162
+Rule-based,all3,Tractor,202,False,,rule,,
+Rule-based,all3,X-wing mini,204,True,,rule,196.95000000000002,678.1751881893558
+Rule-based,all3,Tractor,205,False,,rule,,
+Rule-based,all3,X-wing mini,207,True,,rule,204.0,778.0570512678356
+Rule-based,all3,Tractor,208,False,,rule,,
+Rule-based,all3,X-wing mini,210,False,,rule,,
+Rule-based,all3,Tractor,211,False,,rule,,
+Rule-based,all3,X-wing mini,213,True,,rule,204.125,737.346721917478
+Rule-based,all3,Tractor,214,False,,rule,,
+Rule-based,all3,X-wing mini,216,False,,rule,,
+Rule-based,all3,Tractor,217,False,,rule,,
+Rule-based,all3,X-wing mini,219,False,,rule,,
+Rule-based,all3,Tractor,220,False,,rule,,
+Rule-based,all3,X-wing mini,222,True,,rule,204.75,721.4902775111505
+Rule-based,all3,Tractor,223,False,,rule,,
+Rule-based,all3,X-wing mini,225,True,,rule,207.55,829.033077364738
+Rule-based,all3,Tractor,226,False,,rule,,
+Rule-based,all3,X-wing mini,228,False,,rule,,
+Rule-based,all3,Tractor,229,False,,rule,,
+Rule-based,battery,X-wing mini,201,True,,rule,45.1,326.81250049988574
+Rule-based,battery,Tractor,202,True,,rule,22.05,85.35408587279964
+Rule-based,battery,X-wing mini,204,True,,rule,41.25,306.99546390956425
+Rule-based,battery,Tractor,205,True,,rule,20.475,82.16148595314405
+Rule-based,battery,X-wing mini,207,True,,rule,42.650000000000006,316.4315767680742
+Rule-based,battery,Tractor,208,True,,rule,22.375,84.40360107817997
+Rule-based,battery,X-wing mini,210,True,,rule,44.35,317.07414895318465
+Rule-based,battery,Tractor,211,True,,rule,22.1,82.24321228290427
+Rule-based,battery,X-wing mini,213,True,,rule,41.0,310.5595359854493
+Rule-based,battery,Tractor,214,True,,rule,22.650000000000002,83.20450985670931
+Rule-based,battery,X-wing mini,216,True,,rule,44.475,323.14693281504
+Rule-based,battery,Tractor,217,True,,rule,21.975,82.45766179823768
+Rule-based,battery,X-wing mini,219,True,,rule,40.175000000000004,303.0855873625667
+Rule-based,battery,Tractor,220,True,,rule,23.825000000000003,87.45058342835269
+Rule-based,battery,X-wing mini,222,True,,rule,41.35,309.69972099174873
+Rule-based,battery,Tractor,223,True,,rule,25.125,86.68890013552219
+Rule-based,battery,X-wing mini,225,True,,rule,43.425000000000004,318.8093941816356
+Rule-based,battery,Tractor,226,True,,rule,20.875,82.85435794126006
+Rule-based,battery,X-wing mini,228,True,,rule,45.525000000000006,326.145352815637
+Rule-based,battery,Tractor,229,True,,rule,23.125,85.36186642798252
+Rule-based,fault,X-wing mini,202,True,,rule,43.35,320.00503705960244
+Rule-based,fault,Tractor,203,True,,rule,20.85,84.47908008202286
+Rule-based,fault,X-wing mini,205,True,,rule,43.825,324.0626546535369
+Rule-based,fault,Tractor,206,True,,rule,22.950000000000003,86.00637811817259
+Rule-based,fault,X-wing mini,208,True,,rule,43.575,322.57631437103083
+Rule-based,fault,Tractor,209,True,,rule,24.5,90.98984937062735
+Rule-based,fault,X-wing mini,211,True,,rule,41.975,317.3560273319317
+Rule-based,fault,Tractor,212,True,,rule,24.650000000000002,89.36810434445006
+Rule-based,fault,X-wing mini,214,True,,rule,42.800000000000004,320.15064301517117
+Rule-based,fault,Tractor,215,True,,rule,23.150000000000002,87.15789838745783
+Rule-based,fault,X-wing mini,217,True,,rule,46.575,333.10379646475224
+Rule-based,fault,Tractor,218,True,,rule,23.0,86.65877137062081
+Rule-based,fault,X-wing mini,220,True,,rule,44.550000000000004,321.6093320665322
+Rule-based,fault,Tractor,221,True,,rule,23.3,88.23484232770215
+Rule-based,fault,X-wing mini,223,True,,rule,41.550000000000004,310.81827588300104
+Rule-based,fault,Tractor,224,True,,rule,24.650000000000002,89.36810434445006
+Rule-based,fault,X-wing mini,226,True,,rule,42.325,318.7412130117264
+Rule-based,fault,Tractor,227,True,,rule,21.650000000000002,83.41304454118796
+Rule-based,fault,X-wing mini,229,True,,rule,46.6,327.5986243027223
+Rule-based,fault,Tractor,230,True,,rule,21.75,83.95984200561563
+Rule-based,zone,X-wing mini,202,False,,rule,,
+Rule-based,zone,Tractor,203,False,,rule,,
+Rule-based,zone,X-wing mini,205,True,,rule,203.15,665.5720123681298
+Rule-based,zone,Tractor,206,False,,rule,,
+Rule-based,zone,X-wing mini,208,False,,rule,,
+Rule-based,zone,Tractor,209,True,,rule,128.85,312.1897315934433
+Rule-based,zone,X-wing mini,211,False,,rule,,
+Rule-based,zone,Tractor,212,False,,rule,,
+Rule-based,zone,X-wing mini,214,True,,rule,206.22500000000002,722.2403071727159
+Rule-based,zone,Tractor,215,False,,rule,,
+Rule-based,zone,X-wing mini,217,True,,rule,202.45000000000002,749.2010244619532
+Rule-based,zone,Tractor,218,False,,rule,,
+Rule-based,zone,X-wing mini,220,False,,rule,,
+Rule-based,zone,Tractor,221,False,,rule,,
+Rule-based,zone,X-wing mini,223,False,,rule,,
+Rule-based,zone,Tractor,224,False,,rule,,
+Rule-based,zone,X-wing mini,226,True,,rule,205.95000000000002,645.6190671815706
+Rule-based,zone,Tractor,227,True,,rule,183.10000000000002,237.8335234014436
+Rule-based,zone,X-wing mini,229,False,,rule,,
+Rule-based,zone,Tractor,230,True,,rule,183.15,243.00497765027603
+Rule-based,fault,X-wing mini,201,True,,rule,43.1,319.2741528624022
+Rule-based,fault,Tractor,202,True,,rule,24.650000000000002,89.36810434445006
+Rule-based,fault,X-wing mini,204,True,,rule,45.075,322.4775225286337
+Rule-based,fault,Tractor,205,True,,rule,22.35,87.10873406095185
+Rule-based,fault,X-wing mini,207,True,,rule,42.2,317.2644004069613
+Rule-based,fault,Tractor,208,True,,rule,21.075000000000003,85.40623768638079
+Rule-based,fault,X-wing mini,210,True,,rule,42.85,316.8552466568091
+Rule-based,fault,Tractor,211,True,,rule,20.725,83.49623052046168
+Rule-based,fault,X-wing mini,213,True,,rule,42.025000000000006,311.9304978207764
+Rule-based,fault,Tractor,214,True,,rule,22.150000000000002,84.57557346867539
+Rule-based,fault,X-wing mini,216,True,,rule,43.425000000000004,320.5236231155952
+Rule-based,fault,Tractor,217,True,,rule,22.025000000000002,84.17371380450207
+Rule-based,fault,X-wing mini,219,True,,rule,41.025000000000006,311.70994906390644
+Rule-based,fault,Tractor,220,True,,rule,23.025000000000002,86.21913341684626
+Rule-based,fault,X-wing mini,222,True,,rule,42.725,317.18523794977824
+Rule-based,fault,Tractor,223,True,,rule,23.375,85.76851268405714
+Rule-based,fault,X-wing mini,225,True,,rule,44.025000000000006,321.9950776753672
+Rule-based,fault,Tractor,226,True,,rule,23.3,86.18588455970591
+Rule-based,fault,X-wing mini,228,True,,rule,44.375,323.0904285012001
+Rule-based,fault,Tractor,229,True,,rule,21.1,84.7603386757438
+Rule-based,zone,X-wing mini,201,True,,rule,202.55,704.0857411095909
+Rule-based,zone,Tractor,202,False,,rule,,
+Rule-based,zone,X-wing mini,204,True,,rule,198.57500000000002,660.0152573439103
+Rule-based,zone,Tractor,205,False,,rule,,
+Rule-based,zone,X-wing mini,207,True,,rule,200.3,737.9227503040386
+Rule-based,zone,Tractor,208,False,,rule,,
+Rule-based,zone,X-wing mini,210,False,,rule,,
+Rule-based,zone,Tractor,211,False,,rule,,
+Rule-based,zone,X-wing mini,213,True,,rule,205.75,715.8504052693984
+Rule-based,zone,Tractor,214,False,,rule,,
+Rule-based,zone,X-wing mini,216,False,,rule,,
+Rule-based,zone,Tractor,217,False,,rule,,
+Rule-based,zone,X-wing mini,219,True,,rule,205.55,642.6399973101163
+Rule-based,zone,Tractor,220,False,,rule,,
+Rule-based,zone,X-wing mini,222,True,,rule,205.70000000000002,716.9944956539471
+Rule-based,zone,Tractor,223,False,,rule,,
+Rule-based,zone,X-wing mini,225,True,,rule,206.32500000000002,797.6455672392042
+Rule-based,zone,Tractor,226,False,,rule,,
+Rule-based,zone,X-wing mini,228,True,,rule,203.32500000000002,672.7001696197296
+Rule-based,zone,Tractor,229,False,,rule,,
+Rule-based,all3,Tractor,201,False,,rule,,
+Rule-based,all3,X-wing mini,203,False,,rule,,
+Rule-based,all3,Tractor,204,False,,rule,,
+Rule-based,all3,X-wing mini,206,False,,rule,,
+Rule-based,all3,Tractor,207,False,,rule,,
+Rule-based,all3,X-wing mini,209,True,,rule,198.25,677.3083916943266
+Rule-based,all3,Tractor,210,False,,rule,,
+Rule-based,all3,X-wing mini,212,False,,rule,,
+Rule-based,all3,Tractor,213,False,,rule,,
+Rule-based,all3,X-wing mini,215,True,,rule,146.975,630.0013454567409
+Rule-based,all3,Tractor,216,False,,rule,,
+Rule-based,all3,X-wing mini,218,False,,rule,,
+Rule-based,all3,Tractor,219,False,,rule,,
+Rule-based,all3,X-wing mini,221,False,,rule,,
+Rule-based,all3,Tractor,222,False,,rule,,
+Rule-based,all3,X-wing mini,224,False,,rule,,
+Rule-based,all3,Tractor,225,False,,rule,,
+Rule-based,all3,X-wing mini,227,False,,rule,,
+Rule-based,all3,Tractor,228,False,,rule,,
+Rule-based,all3,X-wing mini,230,False,,rule,,
+Rule-based,battery,Tractor,201,True,,rule,22.875,81.9408791695712
+Rule-based,battery,X-wing mini,203,True,,rule,42.650000000000006,322.3273192881323
+Rule-based,battery,Tractor,204,True,,rule,20.450000000000003,81.42747115605383
+Rule-based,battery,X-wing mini,206,True,,rule,42.325,313.9786763099601
+Rule-based,battery,Tractor,207,True,,rule,20.650000000000002,82.72757988123999
+Rule-based,battery,X-wing mini,209,True,,rule,43.275000000000006,318.7368695076053
+Rule-based,battery,Tractor,210,True,,rule,21.425,82.86729887418059
+Rule-based,battery,X-wing mini,212,True,,rule,41.550000000000004,308.8123371263932
+Rule-based,battery,Tractor,213,True,,rule,23.400000000000002,88.78617527669729
+Rule-based,battery,X-wing mini,215,True,,rule,45.975,320.3404705129613
+Rule-based,battery,Tractor,216,True,,rule,23.575000000000003,84.02649106217349
+Rule-based,battery,X-wing mini,218,True,,rule,43.525000000000006,318.78296154629066
+Rule-based,battery,Tractor,219,True,,rule,19.725,81.2634309361895
+Rule-based,battery,X-wing mini,221,True,,rule,44.725,323.1043779303077
+Rule-based,battery,Tractor,222,True,,rule,21.225,84.56686385882182
+Rule-based,battery,X-wing mini,224,True,,rule,45.175000000000004,317.71625034606967
+Rule-based,battery,Tractor,225,True,,rule,20.675,81.10368873612082
+Rule-based,battery,X-wing mini,227,True,,rule,42.275000000000006,315.4444656814516
+Rule-based,battery,Tractor,228,True,,rule,22.3,84.4136057676688
+Rule-based,battery,X-wing mini,230,True,,rule,42.825,314.41360642714403
+Rule-based,fault,Tractor,201,True,,rule,23.625,85.73124552077167
+Rule-based,fault,X-wing mini,203,True,,rule,52.5,346.7143517308626
+Rule-based,fault,Tractor,204,True,,rule,24.925,87.67379858837826
+Rule-based,fault,X-wing mini,206,True,,rule,45.85,329.48688851730117
+Rule-based,fault,Tractor,207,True,,rule,26.400000000000002,89.97836690629438
+Rule-based,fault,X-wing mini,209,True,,rule,41.175000000000004,312.73900922367085
+Rule-based,fault,Tractor,210,True,,rule,23.950000000000003,89.03341578674814
+Rule-based,fault,X-wing mini,212,True,,rule,43.725,326.01781615748615
+Rule-based,fault,Tractor,213,True,,rule,21.1,84.71426361903502
+Rule-based,fault,X-wing mini,215,True,,rule,46.675000000000004,323.52370577450245
+Rule-based,fault,Tractor,216,True,,rule,22.450000000000003,85.0796427125513
+Rule-based,fault,X-wing mini,218,True,,rule,41.45,315.0647526236572
+Rule-based,fault,Tractor,219,True,,rule,31.475,97.25030075538326
+Rule-based,fault,X-wing mini,221,True,,rule,44.425000000000004,322.77781556811664
+Rule-based,fault,Tractor,222,True,,rule,23.6,88.43734564128981
+Rule-based,fault,X-wing mini,224,True,,rule,46.300000000000004,330.2114845176974
+Rule-based,fault,Tractor,225,True,,rule,22.35,87.10873406095185
+Rule-based,fault,X-wing mini,227,True,,rule,46.1,326.7155404391927
+Rule-based,fault,Tractor,228,True,,rule,23.75,88.38004581957297
+Rule-based,fault,X-wing mini,230,True,,rule,41.925000000000004,313.31142184680243
+Rule-based,zone,Tractor,201,False,,rule,,
+Rule-based,zone,X-wing mini,203,False,,rule,,
+Rule-based,zone,Tractor,204,False,,rule,,
+Rule-based,zone,X-wing mini,206,False,,rule,,
+Rule-based,zone,Tractor,207,False,,rule,,
+Rule-based,zone,X-wing mini,209,True,,rule,199.22500000000002,664.1530707980835
+Rule-based,zone,Tractor,210,False,,rule,,
+Rule-based,zone,X-wing mini,212,False,,rule,,
+Rule-based,zone,Tractor,213,False,,rule,,
+Rule-based,zone,X-wing mini,215,True,,rule,149.725,623.9201583558726
+Rule-based,zone,Tractor,216,False,,rule,,
+Rule-based,zone,X-wing mini,218,False,,rule,,
+Rule-based,zone,Tractor,219,False,,rule,,
+Rule-based,zone,X-wing mini,221,False,,rule,,
+Rule-based,zone,Tractor,222,False,,rule,,
+Rule-based,zone,X-wing mini,224,False,,rule,,
+Rule-based,zone,Tractor,225,False,,rule,,
+Rule-based,zone,X-wing mini,227,False,,rule,,
+Rule-based,zone,Tractor,228,False,,rule,,
+Rule-based,zone,X-wing mini,230,False,,rule,,
+Rule-based,all3,X-wing mini,202,False,,rule,,
+Rule-based,all3,Tractor,203,False,,rule,,
+Rule-based,all3,X-wing mini,205,True,,rule,203.10000000000002,706.6715866892463
+Rule-based,all3,Tractor,206,False,,rule,,
+Rule-based,all3,X-wing mini,208,False,,rule,,
+Rule-based,all3,Tractor,209,True,,rule,133.425,339.5436315395982
+Rule-based,all3,X-wing mini,211,False,,rule,,
+Rule-based,all3,Tractor,212,False,,rule,,
+Rule-based,all3,X-wing mini,214,False,,rule,,
+Rule-based,all3,Tractor,215,False,,rule,,
+Rule-based,all3,X-wing mini,217,False,,rule,,
+Rule-based,all3,Tractor,218,False,,rule,,
+Rule-based,all3,X-wing mini,220,False,,rule,,
+Rule-based,all3,Tractor,221,False,,rule,,
+Rule-based,all3,X-wing mini,223,False,,rule,,
+Rule-based,all3,Tractor,224,False,,rule,,
+Rule-based,all3,X-wing mini,226,True,,rule,208.70000000000002,677.1349466029401
+Rule-based,all3,Tractor,227,True,,rule,183.10000000000002,262.51611184342136
+Rule-based,all3,X-wing mini,229,False,,rule,,
+Rule-based,all3,Tractor,230,True,,rule,183.15,266.9570686655316
+Rule-based,battery,X-wing mini,202,True,,rule,41.925000000000004,313.6736409680884
+Rule-based,battery,Tractor,203,True,,rule,22.900000000000002,84.47233768207013
+Rule-based,battery,X-wing mini,205,True,,rule,43.225,317.5903655439064
+Rule-based,battery,Tractor,206,True,,rule,21.650000000000002,81.59741826017608
+Rule-based,battery,X-wing mini,208,True,,rule,43.875,320.7536426646728
+Rule-based,battery,Tractor,209,True,,rule,21.525000000000002,82.1000104274491
+Rule-based,battery,X-wing mini,211,True,,rule,44.425000000000004,322.0048691368832
+Rule-based,battery,Tractor,212,True,,rule,20.25,83.35105542511198
+Rule-based,battery,X-wing mini,214,True,,rule,44.300000000000004,327.05710792785004
+Rule-based,battery,Tractor,215,True,,rule,21.625,82.53368445593264
+Rule-based,battery,X-wing mini,217,True,,rule,43.35,319.170192394918
+Rule-based,battery,Tractor,218,True,,rule,22.950000000000003,85.23639716738026
+Rule-based,battery,X-wing mini,220,True,,rule,41.85,314.4095873097706
+Rule-based,battery,Tractor,221,True,,rule,23.3,85.35375545142402
+Rule-based,battery,X-wing mini,223,True,,rule,42.275000000000006,315.0151691538385
+Rule-based,battery,Tractor,224,True,,rule,22.825000000000003,82.29330762289875
+Rule-based,battery,X-wing mini,226,True,,rule,45.425000000000004,326.734480612929
+Rule-based,battery,Tractor,227,True,,rule,23.875,87.47591702398594
+Rule-based,battery,X-wing mini,229,True,,rule,43.400000000000006,316.57530678582305
+Rule-based,battery,Tractor,230,True,,rule,21.55,83.03799385059011
+Surrogate only,all3,X-wing mini,201,True,,surr,203.875,726.251232596162
+Surrogate only,all3,Tractor,202,False,,surr,,
+Surrogate only,all3,X-wing mini,204,False,,surr,,
+Surrogate only,all3,Tractor,205,False,,surr,,
+Surrogate only,all3,X-wing mini,207,True,,surr,461.70000000000005,1323.153632438008
+Surrogate only,all3,Tractor,208,False,,surr,,
+Surrogate only,all3,X-wing mini,210,False,,surr,,
+Surrogate only,all3,Tractor,211,False,,surr,,
+Surrogate only,all3,X-wing mini,213,True,,surr,409.20000000000005,1159.252891912842
+Surrogate only,all3,Tractor,214,False,,surr,,
+Surrogate only,all3,X-wing mini,216,False,,surr,,
+Surrogate only,all3,Tractor,217,False,,surr,,
+Surrogate only,all3,X-wing mini,219,False,,surr,,
+Surrogate only,all3,Tractor,220,False,,surr,,
+Surrogate only,all3,X-wing mini,222,False,,surr,,
+Surrogate only,all3,Tractor,223,False,,surr,,
+Surrogate only,all3,X-wing mini,225,False,,surr,,
+Surrogate only,all3,Tractor,226,False,,surr,,
+Surrogate only,all3,X-wing mini,228,False,,surr,,
+Surrogate only,all3,Tractor,229,False,,surr,,
+Surrogate only,battery,X-wing mini,201,True,,surr,45.1,326.81250049988574
+Surrogate only,battery,Tractor,202,True,,surr,22.05,85.35408587279964
+Surrogate only,battery,X-wing mini,204,True,,surr,41.25,306.99546390956425
+Surrogate only,battery,Tractor,205,True,,surr,20.475,82.16148595314405
+Surrogate only,battery,X-wing mini,207,True,,surr,42.650000000000006,316.4315767680742
+Surrogate only,battery,Tractor,208,True,,surr,22.625,80.85721001642915
+Surrogate only,battery,X-wing mini,210,True,,surr,44.35,317.07414895318465
+Surrogate only,battery,Tractor,211,True,,surr,22.175,79.70867891496248
+Surrogate only,battery,X-wing mini,213,True,,surr,41.0,310.5595359854493
+Surrogate only,battery,Tractor,214,True,,surr,22.650000000000002,80.56006745880015
+Surrogate only,battery,X-wing mini,216,True,,surr,44.475,323.14693281504
+Surrogate only,battery,Tractor,217,True,,surr,23.3,82.6546022269917
+Surrogate only,battery,X-wing mini,219,True,,surr,40.175000000000004,303.0855873625667
+Surrogate only,battery,Tractor,220,True,,surr,23.825000000000003,87.45058342835269
+Surrogate only,battery,X-wing mini,222,True,,surr,41.35,309.69972099174873
+Surrogate only,battery,Tractor,223,True,,surr,25.125,86.68890013552219
+Surrogate only,battery,X-wing mini,225,True,,surr,43.425000000000004,318.8093941816356
+Surrogate only,battery,Tractor,226,True,,surr,21.400000000000002,77.95930877949671
+Surrogate only,battery,X-wing mini,228,True,,surr,45.525000000000006,326.145352815637
+Surrogate only,battery,Tractor,229,True,,surr,23.125,85.36186642798252
+Surrogate only,fault,X-wing mini,202,True,,surr,43.35,320.00503705960244
+Surrogate only,fault,Tractor,203,True,,surr,20.85,84.47908008202286
+Surrogate only,fault,X-wing mini,205,True,,surr,43.825,324.0626546535369
+Surrogate only,fault,Tractor,206,True,,surr,22.950000000000003,86.00637811817259
+Surrogate only,fault,X-wing mini,208,True,,surr,43.575,322.57631437103083
+Surrogate only,fault,Tractor,209,True,,surr,24.5,90.98984937062735
+Surrogate only,fault,X-wing mini,211,True,,surr,41.975,317.3560273319317
+Surrogate only,fault,Tractor,212,True,,surr,24.650000000000002,89.36810434445006
+Surrogate only,fault,X-wing mini,214,True,,surr,42.800000000000004,320.15064301517117
+Surrogate only,fault,Tractor,215,True,,surr,23.150000000000002,87.15789838745783
+Surrogate only,fault,X-wing mini,217,True,,surr,46.575,333.10379646475224
+Surrogate only,fault,Tractor,218,True,,surr,23.0,86.65877137062081
+Surrogate only,fault,X-wing mini,220,True,,surr,44.550000000000004,321.6093320665322
+Surrogate only,fault,Tractor,221,True,,surr,23.3,88.23484232770215
+Surrogate only,fault,X-wing mini,223,True,,surr,41.550000000000004,310.81827588300104
+Surrogate only,fault,Tractor,224,True,,surr,24.650000000000002,89.36810434445006
+Surrogate only,fault,X-wing mini,226,True,,surr,42.325,318.7412130117264
+Surrogate only,fault,Tractor,227,True,,surr,21.650000000000002,83.41304454118796
+Surrogate only,fault,X-wing mini,229,True,,surr,46.6,327.5986243027223
+Surrogate only,fault,Tractor,230,True,,surr,21.75,83.95984200561563
+Surrogate only,zone,X-wing mini,202,False,,surr,,
+Surrogate only,zone,Tractor,203,False,,surr,,
+Surrogate only,zone,X-wing mini,205,True,,surr,203.15,665.5720123681298
+Surrogate only,zone,Tractor,206,False,,surr,,
+Surrogate only,zone,X-wing mini,208,False,,surr,,
+Surrogate only,zone,Tractor,209,True,,surr,128.85,312.1897315934433
+Surrogate only,zone,X-wing mini,211,False,,surr,,
+Surrogate only,zone,Tractor,212,False,,surr,,
+Surrogate only,zone,X-wing mini,214,True,,surr,206.22500000000002,722.2403071727159
+Surrogate only,zone,Tractor,215,False,,surr,,
+Surrogate only,zone,X-wing mini,217,True,,surr,202.45000000000002,749.2010244619532
+Surrogate only,zone,Tractor,218,False,,surr,,
+Surrogate only,zone,X-wing mini,220,False,,surr,,
+Surrogate only,zone,Tractor,221,False,,surr,,
+Surrogate only,zone,X-wing mini,223,False,,surr,,
+Surrogate only,zone,Tractor,224,False,,surr,,
+Surrogate only,zone,X-wing mini,226,True,,surr,205.95000000000002,645.6190671815706
+Surrogate only,zone,Tractor,227,True,,surr,183.10000000000002,237.8335234014436
+Surrogate only,zone,X-wing mini,229,False,,surr,,
+Surrogate only,zone,Tractor,230,True,,surr,183.15,243.00497765027603
+Surrogate only,fault,X-wing mini,201,True,,surr,43.1,319.2741528624022
+Surrogate only,fault,Tractor,202,True,,surr,24.650000000000002,89.36810434445006
+Surrogate only,fault,X-wing mini,204,True,,surr,45.075,322.4775225286337
+Surrogate only,fault,Tractor,205,True,,surr,22.35,87.10873406095185
+Surrogate only,fault,X-wing mini,207,True,,surr,42.2,317.2644004069613
+Surrogate only,fault,Tractor,208,True,,surr,21.075000000000003,85.40623768638079
+Surrogate only,fault,X-wing mini,210,True,,surr,42.85,316.8552466568091
+Surrogate only,fault,Tractor,211,True,,surr,20.725,83.49623052046168
+Surrogate only,fault,X-wing mini,213,True,,surr,42.025000000000006,311.9304978207764
+Surrogate only,fault,Tractor,214,True,,surr,22.150000000000002,84.57557346867539
+Surrogate only,fault,X-wing mini,216,True,,surr,43.425000000000004,320.5236231155952
+Surrogate only,fault,Tractor,217,True,,surr,22.025000000000002,84.17371380450207
+Surrogate only,fault,X-wing mini,219,True,,surr,41.025000000000006,311.70994906390644
+Surrogate only,fault,Tractor,220,True,,surr,23.025000000000002,86.21913341684626
+Surrogate only,fault,X-wing mini,222,True,,surr,42.725,317.18523794977824
+Surrogate only,fault,Tractor,223,True,,surr,23.375,85.76851268405714
+Surrogate only,fault,X-wing mini,225,True,,surr,44.025000000000006,321.9950776753672
+Surrogate only,fault,Tractor,226,True,,surr,23.3,86.18588455970591
+Surrogate only,fault,X-wing mini,228,True,,surr,44.375,323.0904285012001
+Surrogate only,fault,Tractor,229,True,,surr,21.1,84.7603386757438
+Surrogate only,zone,X-wing mini,201,True,,surr,202.55,704.0857411095909
+Surrogate only,zone,Tractor,202,False,,surr,,
+Surrogate only,zone,X-wing mini,204,True,,surr,198.57500000000002,660.0152573439103
+Surrogate only,zone,Tractor,205,False,,surr,,
+Surrogate only,zone,X-wing mini,207,True,,surr,200.3,737.9227503040386
+Surrogate only,zone,Tractor,208,False,,surr,,
+Surrogate only,zone,X-wing mini,210,False,,surr,,
+Surrogate only,zone,Tractor,211,False,,surr,,
+Surrogate only,zone,X-wing mini,213,True,,surr,205.75,715.8504052693984
+Surrogate only,zone,Tractor,214,False,,surr,,
+Surrogate only,zone,X-wing mini,216,False,,surr,,
+Surrogate only,zone,Tractor,217,False,,surr,,
+Surrogate only,zone,X-wing mini,219,True,,surr,205.55,642.6399973101163
+Surrogate only,zone,Tractor,220,False,,surr,,
+Surrogate only,zone,X-wing mini,222,True,,surr,205.70000000000002,716.9944956539471
+Surrogate only,zone,Tractor,223,False,,surr,,
+Surrogate only,zone,X-wing mini,225,True,,surr,206.32500000000002,797.6455672392042
+Surrogate only,zone,Tractor,226,False,,surr,,
+Surrogate only,zone,X-wing mini,228,True,,surr,203.32500000000002,672.7001696197296
+Surrogate only,zone,Tractor,229,False,,surr,,
+Surrogate only,all3,Tractor,201,False,,surr,,
+Surrogate only,all3,X-wing mini,203,False,,surr,,
+Surrogate only,all3,Tractor,204,False,,surr,,
+Surrogate only,all3,X-wing mini,206,False,,surr,,
+Surrogate only,all3,Tractor,207,False,,surr,,
+Surrogate only,all3,X-wing mini,209,False,,surr,,
+Surrogate only,all3,Tractor,210,False,,surr,,
+Surrogate only,all3,X-wing mini,212,False,,surr,,
+Surrogate only,all3,Tractor,213,False,,surr,,
+Surrogate only,all3,X-wing mini,215,True,,surr,506.55,1438.1472385672857
+Surrogate only,all3,Tractor,216,False,,surr,,
+Surrogate only,all3,X-wing mini,218,False,,surr,,
+Surrogate only,all3,Tractor,219,False,,surr,,
+Surrogate only,all3,X-wing mini,221,False,,surr,,
+Surrogate only,all3,Tractor,222,False,,surr,,
+Surrogate only,all3,X-wing mini,224,False,,surr,,
+Surrogate only,all3,Tractor,225,False,,surr,,
+Surrogate only,all3,X-wing mini,227,False,,surr,,
+Surrogate only,all3,Tractor,228,False,,surr,,
+Surrogate only,all3,X-wing mini,230,False,,surr,,
+Surrogate only,battery,Tractor,201,True,,surr,22.875,80.04456537557297
+Surrogate only,battery,X-wing mini,203,True,,surr,42.650000000000006,322.3273192881323
+Surrogate only,battery,Tractor,204,True,,surr,20.450000000000003,81.42747115605383
+Surrogate only,battery,X-wing mini,206,True,,surr,41.825,308.78210897156436
+Surrogate only,battery,Tractor,207,True,,surr,20.55,76.73364713392445
+Surrogate only,battery,X-wing mini,209,True,,surr,43.275000000000006,318.7368695076053
+Surrogate only,battery,Tractor,210,True,,surr,21.425,82.86729887418059
+Surrogate only,battery,X-wing mini,212,True,,surr,41.550000000000004,308.8123371263932
+Surrogate only,battery,Tractor,213,True,,surr,23.400000000000002,88.78617527669729
+Surrogate only,battery,X-wing mini,215,True,,surr,45.975,320.3404705129613
+Surrogate only,battery,Tractor,216,True,,surr,23.425,80.66811993434186
+Surrogate only,battery,X-wing mini,218,True,,surr,43.525000000000006,318.78296154629066
+Surrogate only,battery,Tractor,219,True,,surr,19.725,81.2634309361895
+Surrogate only,battery,X-wing mini,221,True,,surr,44.725,323.1043779303077
+Surrogate only,battery,Tractor,222,True,,surr,21.225,84.56686385882182
+Surrogate only,battery,X-wing mini,224,True,,surr,45.175000000000004,317.71625034606967
+Surrogate only,battery,Tractor,225,True,,surr,20.675,81.10368873612082
+Surrogate only,battery,X-wing mini,227,True,,surr,42.275000000000006,315.4444656814516
+Surrogate only,battery,Tractor,228,True,,surr,22.225,80.10367759752447
+Surrogate only,battery,X-wing mini,230,True,,surr,42.825,314.41360642714403
+Surrogate only,fault,Tractor,201,True,,surr,23.625,85.73124552077167
+Surrogate only,fault,X-wing mini,203,True,,surr,52.5,346.7143517308626
+Surrogate only,fault,Tractor,204,True,,surr,24.925,87.67379858837826
+Surrogate only,fault,X-wing mini,206,True,,surr,45.85,329.48688851730117
+Surrogate only,fault,Tractor,207,True,,surr,26.400000000000002,89.97836690629438
+Surrogate only,fault,X-wing mini,209,True,,surr,41.175000000000004,312.73900922367085
+Surrogate only,fault,Tractor,210,True,,surr,23.950000000000003,89.03341578674814
+Surrogate only,fault,X-wing mini,212,True,,surr,43.725,326.01781615748615
+Surrogate only,fault,Tractor,213,True,,surr,21.1,84.71426361903502
+Surrogate only,fault,X-wing mini,215,True,,surr,46.675000000000004,323.52370577450245
+Surrogate only,fault,Tractor,216,True,,surr,22.450000000000003,85.0796427125513
+Surrogate only,fault,X-wing mini,218,True,,surr,41.45,315.0647526236572
+Surrogate only,fault,Tractor,219,True,,surr,31.475,97.25030075538326
+Surrogate only,fault,X-wing mini,221,True,,surr,44.425000000000004,322.77781556811664
+Surrogate only,fault,Tractor,222,True,,surr,23.6,88.43734564128981
+Surrogate only,fault,X-wing mini,224,True,,surr,46.300000000000004,330.2114845176974
+Surrogate only,fault,Tractor,225,True,,surr,22.35,87.10873406095185
+Surrogate only,fault,X-wing mini,227,True,,surr,46.1,326.7155404391927
+Surrogate only,fault,Tractor,228,True,,surr,23.75,88.38004581957297
+Surrogate only,fault,X-wing mini,230,True,,surr,41.925000000000004,313.31142184680243
+Surrogate only,zone,Tractor,201,False,,surr,,
+Surrogate only,zone,X-wing mini,203,False,,surr,,
+Surrogate only,zone,Tractor,204,False,,surr,,
+Surrogate only,zone,X-wing mini,206,False,,surr,,
+Surrogate only,zone,Tractor,207,False,,surr,,
+Surrogate only,zone,X-wing mini,209,True,,surr,199.22500000000002,664.1530707980835
+Surrogate only,zone,Tractor,210,False,,surr,,
+Surrogate only,zone,X-wing mini,212,False,,surr,,
+Surrogate only,zone,Tractor,213,False,,surr,,
+Surrogate only,zone,X-wing mini,215,True,,surr,149.725,623.9201583558726
+Surrogate only,zone,Tractor,216,False,,surr,,
+Surrogate only,zone,X-wing mini,218,False,,surr,,
+Surrogate only,zone,Tractor,219,False,,surr,,
+Surrogate only,zone,X-wing mini,221,False,,surr,,
+Surrogate only,zone,Tractor,222,False,,surr,,
+Surrogate only,zone,X-wing mini,224,False,,surr,,
+Surrogate only,zone,Tractor,225,False,,surr,,
+Surrogate only,zone,X-wing mini,227,False,,surr,,
+Surrogate only,zone,Tractor,228,False,,surr,,
+Surrogate only,zone,X-wing mini,230,False,,surr,,
+Surrogate only,all3,X-wing mini,202,False,,surr,,
+Surrogate only,all3,Tractor,203,False,,surr,,
+Surrogate only,all3,X-wing mini,205,False,,surr,,
+Surrogate only,all3,Tractor,206,False,,surr,,
+Surrogate only,all3,X-wing mini,208,False,,surr,,
+Surrogate only,all3,Tractor,209,True,,surr,133.425,339.5436315395982
+Surrogate only,all3,X-wing mini,211,False,,surr,,
+Surrogate only,all3,Tractor,212,False,,surr,,
+Surrogate only,all3,X-wing mini,214,False,,surr,,
+Surrogate only,all3,Tractor,215,False,,surr,,
+Surrogate only,all3,X-wing mini,217,False,,surr,,
+Surrogate only,all3,Tractor,218,False,,surr,,
+Surrogate only,all3,X-wing mini,220,False,,surr,,
+Surrogate only,all3,Tractor,221,False,,surr,,
+Surrogate only,all3,X-wing mini,223,False,,surr,,
+Surrogate only,all3,Tractor,224,False,,surr,,
+Surrogate only,all3,X-wing mini,226,False,,surr,,
+Surrogate only,all3,Tractor,227,False,,surr,,
+Surrogate only,all3,X-wing mini,229,False,,surr,,
+Surrogate only,all3,Tractor,230,False,,surr,,
+Surrogate only,battery,X-wing mini,202,True,,surr,41.925000000000004,313.6736409680884
+Surrogate only,battery,Tractor,203,True,,surr,24.475,85.43381168642405
+Surrogate only,battery,X-wing mini,205,True,,surr,43.225,317.5903655439064
+Surrogate only,battery,Tractor,206,True,,surr,21.875,80.33755183713754
+Surrogate only,battery,X-wing mini,208,True,,surr,43.875,320.7536426646728
+Surrogate only,battery,Tractor,209,True,,surr,22.675,80.36721781011235
+Surrogate only,battery,X-wing mini,211,True,,surr,44.425000000000004,322.0048691368832
+Surrogate only,battery,Tractor,212,True,,surr,20.25,83.35105542511198
+Surrogate only,battery,X-wing mini,214,True,,surr,46.300000000000004,325.246131143346
+Surrogate only,battery,Tractor,215,True,,surr,21.625,82.53368445593264
+Surrogate only,battery,X-wing mini,217,True,,surr,43.35,319.170192394918
+Surrogate only,battery,Tractor,218,True,,surr,22.950000000000003,85.23639716738026
+Surrogate only,battery,X-wing mini,220,True,,surr,41.85,314.4095873097706
+Surrogate only,battery,Tractor,221,True,,surr,23.35,82.8566150333986
+Surrogate only,battery,X-wing mini,223,True,,surr,42.275000000000006,315.0151691538385
+Surrogate only,battery,Tractor,224,True,,surr,22.825000000000003,82.29330762289875
+Surrogate only,battery,X-wing mini,226,True,,surr,45.425000000000004,326.734480612929
+Surrogate only,battery,Tractor,227,True,,surr,23.875,87.47591702398594
+Surrogate only,battery,X-wing mini,229,True,,surr,43.400000000000006,316.57530678582305
+Surrogate only,battery,Tractor,230,True,,surr,21.55,83.03799385059011
+Surrogate–LLM (v0),zone,Tractor,201,True,0.2825694,fin0,21.425,84.46817885562636
+Surrogate–LLM (v0),zone,Tractor,209,True,0.30112440000000007,fin0,20.575000000000003,76.3487496316941
+Surrogate–LLM (v0),zone,X-wing mini,201,True,0.31199940000000004,fin0,42.1,307.41428492165363
+Surrogate–LLM (v0),zone,X-wing mini,209,True,0.28510940000000007,fin0,43.075,312.03461956781365
+Surrogate–LLM (v0),all3,Tractor,201,False,0.30849400000000005,fin0,,
+Surrogate–LLM (v0),all3,Tractor,209,True,0.2884394,fin0,133.425,340.0893715138055
+Surrogate–LLM (v0),all3,X-wing mini,201,True,0.43017740000000004,fin0,41.475,314.3819238600064
+Surrogate–LLM (v0),all3,X-wing mini,209,False,0.8246338000000002,fin0,,
+Surrogate–LLM (v0),zone,Tractor,202,True,0.3011094,fin0,22.675,84.76959179182103
+Surrogate–LLM (v0),zone,Tractor,210,True,0.3255544,fin0,21.700000000000003,79.81248362622534
+Surrogate–LLM (v0),zone,X-wing mini,202,True,0.4068474,fin0,40.85,306.2219371790435
+Surrogate–LLM (v0),zone,X-wing mini,210,True,0.39683240000000003,fin0,45.650000000000006,327.9875395051689
+Surrogate–LLM (v0),all3,Tractor,202,True,0.36932240000000005,fin0,25.950000000000003,100.22267883020788
+Surrogate–LLM (v0),all3,Tractor,210,True,0.3945524,fin0,25.575000000000003,92.27213406430016
+Surrogate–LLM (v0),all3,X-wing mini,202,True,0.2952594,fin0,40.375,311.13633412282286
+Surrogate–LLM (v0),all3,X-wing mini,210,True,0.31169440000000004,fin0,47.975,340.5194194214482
+Surrogate–LLM (v0),zone,Tractor,203,True,0.3779524,fin0,24.25,86.40663500067939
+Surrogate–LLM (v0),zone,Tractor,211,True,0.2855844,fin0,24.150000000000002,86.41099601794393
+Surrogate–LLM (v0),zone,X-wing mini,203,True,0.3116544,fin0,41.675000000000004,305.0510040161832
+Surrogate–LLM (v0),zone,X-wing mini,211,False,0.4153374,fin0,,
+Surrogate–LLM (v0),all3,Tractor,203,True,0.30945940000000005,fin0,24.700000000000003,95.85016700515723
+Surrogate–LLM (v0),all3,Tractor,211,True,0.6185438000000001,fin0,24.275000000000002,94.85628220815582
+Surrogate–LLM (v0),all3,X-wing mini,203,True,0.39891240000000006,fin0,41.85,320.62367383243924
+Surrogate–LLM (v0),all3,X-wing mini,211,False,0.6437688000000001,fin0,,
+Surrogate–LLM (v0),zone,Tractor,204,False,0.2715744,fin0,,
+Surrogate–LLM (v0),zone,Tractor,212,False,0.3178844,fin0,,
+Surrogate–LLM (v0),zone,X-wing mini,204,True,0.2958794,fin0,43.075,312.03461956781365
+Surrogate–LLM (v0),zone,X-wing mini,212,False,0.30253440000000004,fin0,,
+Surrogate–LLM (v0),all3,Tractor,204,False,0.9350348000000002,fin0,,
+Surrogate–LLM (v0),all3,Tractor,212,True,1.0157312,fin0,24.450000000000003,87.7633467052513
+Surrogate–LLM (v0),all3,X-wing mini,204,True,0.30184440000000007,fin0,43.95,331.75634159810767
+Surrogate–LLM (v0),all3,X-wing mini,212,False,0.6662188,fin0,,
+Surrogate–LLM (v0),zone,Tractor,205,True,0.31292440000000005,fin0,24.75,88.63990256814301
+Surrogate–LLM (v0),zone,Tractor,213,True,0.2830994,fin0,23.575000000000003,85.66030036192531
+Surrogate–LLM (v0),zone,X-wing mini,205,True,0.31981940000000003,fin0,41.45,310.760718186769
+Surrogate–LLM (v0),zone,X-wing mini,213,True,0.30666940000000004,fin0,44.35,316.5693400931793
+Surrogate–LLM (v0),all3,Tractor,205,True,0.7181418,fin0,24.775000000000002,95.36428008678197
+Surrogate–LLM (v0),all3,Tractor,213,True,0.5759538000000001,fin0,24.375,93.91531720137134
+Surrogate–LLM (v0),all3,X-wing mini,205,True,0.6446638,fin0,41.400000000000006,321.1506072777083
+Surrogate–LLM (v0),all3,X-wing mini,213,True,0.30022440000000006,fin0,43.325,326.5603518809904
+Surrogate–LLM (v0),zone,Tractor,206,True,0.3121644,fin0,21.475,79.9586216176499
+Surrogate–LLM (v0),zone,Tractor,214,True,0.29833940000000003,fin0,21.175,77.42105295034833
+Surrogate–LLM (v0),zone,X-wing mini,206,True,0.4011424,fin0,44.45,324.25413125732075
+Surrogate–LLM (v0),zone,X-wing mini,214,True,0.3171144,fin0,43.075,312.03034800625977
+Surrogate–LLM (v0),all3,Tractor,206,False,0.24682320000000005,fin0,,
+Surrogate–LLM (v0),all3,Tractor,214,True,0.6122438000000001,fin0,31.35,98.03192129288482
+Surrogate–LLM (v0),all3,X-wing mini,206,True,0.3847724,fin0,40.95,316.3281832643718
+Surrogate–LLM (v0),all3,X-wing mini,214,True,0.6430788000000001,fin0,46.5,330.9846724488619
+Surrogate–LLM (v0),zone,Tractor,207,True,0.39703240000000006,fin0,21.175,77.42105295034833
+Surrogate–LLM (v0),zone,Tractor,215,True,0.3183444,fin0,20.0,77.88280450414386
+Surrogate–LLM (v0),zone,X-wing mini,207,True,0.2392344,fin0,198.05,735.761556069923
+Surrogate–LLM (v0),zone,X-wing mini,215,True,0.28833440000000005,fin0,43.550000000000004,320.41110503809574
+Surrogate–LLM (v0),all3,Tractor,207,True,0.3035744,fin0,24.075000000000003,88.21793527833171
+Surrogate–LLM (v0),all3,Tractor,215,True,0.7610268,fin0,21.950000000000003,84.89963714425514
+Surrogate–LLM (v0),all3,X-wing mini,207,True,0.2993894,fin0,44.975,330.1808706521745
+Surrogate–LLM (v0),all3,X-wing mini,215,True,0.30325440000000004,fin0,43.0,329.4418689565978
+Surrogate–LLM (v0),zone,Tractor,208,True,0.34396240000000006,fin0,24.275000000000002,86.06842277289388
+Surrogate–LLM (v0),zone,Tractor,216,True,0.3055794,fin0,21.175,77.42105295034833
+Surrogate–LLM (v0),zone,X-wing mini,208,True,0.3025394,fin0,41.300000000000004,303.7251935922322
+Surrogate–LLM (v0),zone,X-wing mini,216,True,0.29955440000000005,fin0,44.6,317.2418270257892
+Surrogate–LLM (v0),all3,Tractor,208,True,0.31820440000000005,fin0,25.450000000000003,99.47778261202191
+Surrogate–LLM (v0),all3,Tractor,216,True,0.30096940000000005,fin0,25.125,90.80283540679693
+Surrogate–LLM (v0),all3,X-wing mini,208,True,0.29270440000000003,fin0,45.375,330.80210511538087
+Surrogate–LLM (v0),all3,X-wing mini,216,True,0.3020244,fin0,43.85,322.69575917626804
+Surrogate–LLM (v0),battery,X-wing mini,201,True,0.0,pg0,45.1,326.81250049988574
+Surrogate–LLM (v0),battery,X-wing mini,203,True,0.0,pg0,42.650000000000006,322.3273192881323
+Surrogate–LLM (v0),battery,X-wing mini,205,True,0.0,pg0,43.225,317.5903655439064
+Surrogate–LLM (v0),battery,X-wing mini,207,True,0.0,pg0,42.650000000000006,316.4315767680742
+Surrogate–LLM (v0),battery,X-wing mini,209,True,0.0,pg0,43.275000000000006,318.7368695076053
+Surrogate–LLM (v0),battery,X-wing mini,211,True,0.0,pg0,44.425000000000004,322.0048691368832
+Surrogate–LLM (v0),battery,X-wing mini,213,True,0.0,pg0,41.0,310.5595359854493
+Surrogate–LLM (v0),battery,X-wing mini,215,True,0.0,pg0,45.975,320.3404705129613
+Surrogate–LLM (v0),all3,X-wing mini,217,True,0.714253,pg0,41.650000000000006,320.55722143074695
+Surrogate–LLM (v0),all3,X-wing mini,218,True,0.2717956,pg0,46.625,331.7999463215716
+Surrogate–LLM (v0),all3,X-wing mini,219,True,0.27577660000000004,pg0,42.5,322.0338349168107
+Surrogate–LLM (v0),all3,X-wing mini,220,True,0.28235160000000004,pg0,46.35,340.05283253536896
+Surrogate–LLM (v0),all3,X-wing mini,221,True,0.37296860000000004,pg0,43.275000000000006,316.2507734432785
+Surrogate–LLM (v0),all3,X-wing mini,222,True,0.667181,pg0,46.725,334.98528026106646
+Surrogate–LLM (v0),all3,X-wing mini,223,True,0.29077400000000003,pg0,44.975,325.8177566748873
+Surrogate–LLM (v0),all3,X-wing mini,224,False,0.6927700000000001,pg0,,
+Surrogate–LLM (v0),all3,X-wing mini,225,True,0.676145,pg0,43.0,325.9061322919885
+Surrogate–LLM (v0),all3,X-wing mini,226,True,0.2721466,pg0,44.525000000000006,325.3629324126496
+Surrogate–LLM (v0),all3,X-wing mini,227,True,0.24558480000000005,pg0,43.6,324.9347210431639
+Surrogate–LLM (v0),all3,X-wing mini,228,True,0.3675336,pg0,44.25,327.4514355533412
+Surrogate–LLM (v0),all3,X-wing mini,229,True,0.6188250000000001,pg0,42.650000000000006,319.22928273748386
+Surrogate–LLM (v0),all3,X-wing mini,230,False,0.5619550000000001,pg0,,
+Surrogate–LLM (v0),fault,X-wing mini,201,True,0.0,pg0,43.1,319.2741528624022
+Surrogate–LLM (v0),fault,X-wing mini,203,True,0.0,pg0,52.5,346.7143517308626
+Surrogate–LLM (v0),fault,X-wing mini,205,True,0.0,pg0,43.825,324.0626546535369
+Surrogate–LLM (v0),fault,X-wing mini,207,True,0.0,pg0,42.2,317.2644004069613
+Surrogate–LLM (v0),fault,X-wing mini,209,True,0.0,pg0,41.175000000000004,312.73900922367085
+Surrogate–LLM (v0),fault,X-wing mini,211,True,0.0,pg0,41.975,317.3560273319317
+Surrogate–LLM (v0),fault,X-wing mini,213,True,0.0,pg0,42.025000000000006,311.9304978207764
+Surrogate–LLM (v0),fault,X-wing mini,215,True,0.0,pg0,46.675000000000004,323.52370577450245
+Surrogate–LLM (v0),battery,X-wing mini,217,True,0.0,pg0,43.35,319.170192394918
+Surrogate–LLM (v0),battery,X-wing mini,218,True,0.0,pg0,43.525000000000006,318.78296154629066
+Surrogate–LLM (v0),battery,X-wing mini,219,True,0.0,pg0,40.175000000000004,303.0855873625667
+Surrogate–LLM (v0),battery,X-wing mini,220,True,0.0,pg0,41.85,314.4095873097706
+Surrogate–LLM (v0),battery,X-wing mini,221,True,0.0,pg0,44.725,323.1043779303077
+Surrogate–LLM (v0),battery,X-wing mini,222,True,0.0,pg0,41.35,309.69972099174873
+Surrogate–LLM (v0),battery,X-wing mini,223,True,0.0,pg0,42.275000000000006,315.0151691538385
+Surrogate–LLM (v0),battery,X-wing mini,224,True,0.0,pg0,45.175000000000004,317.71625034606967
+Surrogate–LLM (v0),battery,X-wing mini,225,True,0.0,pg0,43.425000000000004,318.8093941816356
+Surrogate–LLM (v0),battery,X-wing mini,226,True,0.0,pg0,45.425000000000004,326.734480612929
+Surrogate–LLM (v0),battery,X-wing mini,227,True,0.0,pg0,42.275000000000006,315.4444656814516
+Surrogate–LLM (v0),battery,X-wing mini,228,True,0.0,pg0,45.525000000000006,326.145352815637
+Surrogate–LLM (v0),battery,X-wing mini,229,True,0.0,pg0,43.400000000000006,316.57530678582305
+Surrogate–LLM (v0),battery,X-wing mini,230,True,0.0,pg0,42.825,314.41360642714403
+Surrogate–LLM (v0),battery,Tractor,201,True,0.0,pg0,22.875,80.04456537557297
+Surrogate–LLM (v0),battery,Tractor,203,True,0.0,pg0,24.475,85.43381168642405
+Surrogate–LLM (v0),battery,Tractor,205,True,0.0,pg0,20.475,82.16148595314405
+Surrogate–LLM (v0),battery,Tractor,207,True,0.0,pg0,20.55,76.73364713392445
+Surrogate–LLM (v0),battery,Tractor,209,True,0.0,pg0,22.675,80.36721781011235
+Surrogate–LLM (v0),battery,Tractor,211,True,0.0,pg0,22.175,79.70867891496248
+Surrogate–LLM (v0),battery,Tractor,213,True,0.0,pg0,23.400000000000002,88.78617527669729
+Surrogate–LLM (v0),battery,Tractor,215,True,0.0,pg0,21.625,82.53368445593264
+Surrogate–LLM (v0),fault,X-wing mini,217,True,0.0,pg0,46.575,333.10379646475224
+Surrogate–LLM (v0),fault,X-wing mini,218,True,0.0,pg0,41.45,315.0647526236572
+Surrogate–LLM (v0),fault,X-wing mini,219,True,0.0,pg0,41.025000000000006,311.70994906390644
+Surrogate–LLM (v0),fault,X-wing mini,220,True,0.0,pg0,44.550000000000004,321.6093320665322
+Surrogate–LLM (v0),fault,X-wing mini,221,True,0.0,pg0,44.425000000000004,322.77781556811664
+Surrogate–LLM (v0),fault,X-wing mini,222,True,0.0,pg0,42.725,317.18523794977824
+Surrogate–LLM (v0),fault,X-wing mini,223,True,0.0,pg0,41.550000000000004,310.81827588300104
+Surrogate–LLM (v0),fault,X-wing mini,224,True,0.0,pg0,46.300000000000004,330.2114845176974
+Surrogate–LLM (v0),fault,X-wing mini,225,True,0.0,pg0,44.025000000000006,321.9950776753672
+Surrogate–LLM (v0),fault,X-wing mini,226,True,0.0,pg0,42.325,318.7412130117264
+Surrogate–LLM (v0),fault,X-wing mini,227,True,0.0,pg0,46.1,326.7155404391927
+Surrogate–LLM (v0),fault,X-wing mini,228,True,0.0,pg0,44.375,323.0904285012001
+Surrogate–LLM (v0),fault,X-wing mini,229,True,0.0,pg0,46.6,327.5986243027223
+Surrogate–LLM (v0),fault,X-wing mini,230,True,0.0,pg0,41.925000000000004,313.31142184680243
+Surrogate–LLM (v0),fault,Tractor,201,True,0.0,pg0,23.625,85.73124552077167
+Surrogate–LLM (v0),fault,Tractor,203,True,0.0,pg0,20.85,84.47908008202286
+Surrogate–LLM (v0),fault,Tractor,205,True,0.0,pg0,22.35,87.10873406095185
+Surrogate–LLM (v0),fault,Tractor,207,True,0.0,pg0,26.400000000000002,89.97836690629438
+Surrogate–LLM (v0),fault,Tractor,209,True,0.0,pg0,24.5,90.98984937062735
+Surrogate–LLM (v0),fault,Tractor,211,True,0.0,pg0,20.725,83.49623052046168
+Surrogate–LLM (v0),fault,Tractor,213,True,0.0,pg0,21.1,84.71426361903502
+Surrogate–LLM (v0),fault,Tractor,215,True,0.0,pg0,23.150000000000002,87.15789838745783
+Surrogate–LLM (v0),zone,X-wing mini,217,True,0.2706194,pg0,198.35000000000002,736.4084450014692
+Surrogate–LLM (v0),zone,X-wing mini,218,True,0.27775940000000005,pg0,42.550000000000004,312.8761787523005
+Surrogate–LLM (v0),zone,X-wing mini,219,True,0.27811440000000004,pg0,44.800000000000004,318.48133435083025
+Surrogate–LLM (v0),zone,X-wing mini,220,True,0.37258240000000004,pg0,46.2,329.90274415716704
+Surrogate–LLM (v0),zone,X-wing mini,221,True,0.2851444,pg0,42.550000000000004,313.04258561670997
+Surrogate–LLM (v0),zone,X-wing mini,222,True,0.30234940000000005,pg0,202.75,698.7212140727843
+Surrogate–LLM (v0),zone,X-wing mini,223,True,0.26646440000000005,pg0,42.550000000000004,312.9302276788092
+Surrogate–LLM (v0),zone,X-wing mini,224,False,0.35773740000000004,pg0,,
+Surrogate–LLM (v0),zone,X-wing mini,225,True,0.2947094,pg0,47.275000000000006,333.0567485729181
+Surrogate–LLM (v0),zone,X-wing mini,226,True,0.4061174,pg0,46.125,327.19933084940106
+Surrogate–LLM (v0),zone,X-wing mini,227,False,0.2849844,pg0,,
+Surrogate–LLM (v0),zone,X-wing mini,228,True,0.4073474,pg0,41.925000000000004,309.16452231040927
+Surrogate–LLM (v0),zone,X-wing mini,229,False,0.26857440000000005,pg0,,
+Surrogate–LLM (v0),zone,X-wing mini,230,False,0.27766440000000003,pg0,,
+Surrogate–LLM (v0),battery,X-wing mini,202,True,0.0,pg0,41.925000000000004,313.6736409680884
+Surrogate–LLM (v0),battery,X-wing mini,204,True,0.0,pg0,41.25,306.99546390956425
+Surrogate–LLM (v0),battery,X-wing mini,206,True,0.0,pg0,41.825,308.78210897156436
+Surrogate–LLM (v0),battery,X-wing mini,208,True,0.0,pg0,43.875,320.7536426646728
+Surrogate–LLM (v0),battery,X-wing mini,210,True,0.0,pg0,44.35,317.07414895318465
+Surrogate–LLM (v0),battery,X-wing mini,212,True,0.0,pg0,41.550000000000004,308.8123371263932
+Surrogate–LLM (v0),battery,X-wing mini,214,True,0.0,pg0,46.300000000000004,325.246131143346
+Surrogate–LLM (v0),battery,X-wing mini,216,True,0.0,pg0,44.475,323.14693281504
+Surrogate–LLM (v0),all3,Tractor,217,True,0.5290876,pg0,26.525000000000002,99.89202263871752
+Surrogate–LLM (v0),all3,Tractor,218,True,0.3640912,pg0,25.0,95.02660181459112
+Surrogate–LLM (v0),all3,Tractor,219,True,0.252944,pg0,23.675,92.30197183945536
+Surrogate–LLM (v0),all3,Tractor,220,True,0.388882,pg0,22.175,88.19268266194771
+Surrogate–LLM (v0),all3,Tractor,221,True,0.26481400000000005,pg0,26.225,96.37048994827569
+Surrogate–LLM (v0),all3,Tractor,222,True,0.2647332,pg0,24.85,94.41016981490885
+Surrogate–LLM (v0),all3,Tractor,223,False,0.27726400000000007,pg0,,
+Surrogate–LLM (v0),all3,Tractor,224,False,0.5588276000000001,pg0,,
+Surrogate–LLM (v0),all3,Tractor,225,True,0.305404,pg0,27.150000000000002,100.38724263842488
+Surrogate–LLM (v0),all3,Tractor,226,True,0.37700200000000006,pg0,26.200000000000003,95.06663290681819
+Surrogate–LLM (v0),all3,Tractor,227,True,0.27438900000000005,pg0,23.25,88.23866870154365
+Surrogate–LLM (v0),all3,Tractor,228,True,0.28202900000000003,pg0,28.700000000000003,96.53860325752974
+Surrogate–LLM (v0),all3,Tractor,229,False,0.27498900000000004,pg0,,
+Surrogate–LLM (v0),all3,Tractor,230,False,0.7408514,pg0,,
+Surrogate–LLM (v0),fault,X-wing mini,202,True,0.0,pg0,43.35,320.00503705960244
+Surrogate–LLM (v0),fault,X-wing mini,204,True,0.0,pg0,45.075,322.4775225286337
+Surrogate–LLM (v0),fault,X-wing mini,206,True,0.0,pg0,45.85,329.48688851730117
+Surrogate–LLM (v0),fault,X-wing mini,208,True,0.0,pg0,43.575,322.57631437103083
+Surrogate–LLM (v0),fault,X-wing mini,210,True,0.0,pg0,42.85,316.8552466568091
+Surrogate–LLM (v0),fault,X-wing mini,212,True,0.0,pg0,43.725,326.01781615748615
+Surrogate–LLM (v0),fault,X-wing mini,214,True,0.0,pg0,42.800000000000004,320.15064301517117
+Surrogate–LLM (v0),fault,X-wing mini,216,True,0.0,pg0,43.425000000000004,320.5236231155952
+Surrogate–LLM (v0),battery,Tractor,217,True,0.0,pg0,23.3,82.6546022269917
+Surrogate–LLM (v0),battery,Tractor,218,True,0.0,pg0,22.950000000000003,85.23639716738026
+Surrogate–LLM (v0),battery,Tractor,219,True,0.0,pg0,19.725,81.2634309361895
+Surrogate–LLM (v0),battery,Tractor,220,True,0.0,pg0,23.825000000000003,87.45058342835269
+Surrogate–LLM (v0),battery,Tractor,221,True,0.0,pg0,23.35,82.8566150333986
+Surrogate–LLM (v0),battery,Tractor,222,True,0.0,pg0,21.225,84.56686385882182
+Surrogate–LLM (v0),battery,Tractor,223,True,0.0,pg0,25.125,86.68890013552219
+Surrogate–LLM (v0),battery,Tractor,224,True,0.0,pg0,22.825000000000003,82.29330762289875
+Surrogate–LLM (v0),battery,Tractor,225,True,0.0,pg0,20.675,81.10368873612082
+Surrogate–LLM (v0),battery,Tractor,226,True,0.0,pg0,21.400000000000002,77.95930877949671
+Surrogate–LLM (v0),battery,Tractor,227,True,0.0,pg0,23.875,87.47591702398594
+Surrogate–LLM (v0),battery,Tractor,228,True,0.0,pg0,22.225,80.10367759752447
+Surrogate–LLM (v0),battery,Tractor,229,True,0.0,pg0,23.125,85.36186642798252
+Surrogate–LLM (v0),battery,Tractor,230,True,0.0,pg0,21.55,83.03799385059011
+Surrogate–LLM (v0),battery,Tractor,202,True,0.0,pg0,22.05,85.35408587279964
+Surrogate–LLM (v0),battery,Tractor,204,True,0.0,pg0,20.450000000000003,81.42747115605383
+Surrogate–LLM (v0),battery,Tractor,206,True,0.0,pg0,21.875,80.33755183713754
+Surrogate–LLM (v0),battery,Tractor,208,True,0.0,pg0,22.625,80.85721001642915
+Surrogate–LLM (v0),battery,Tractor,210,True,0.0,pg0,21.425,82.86729887418059
+Surrogate–LLM (v0),battery,Tractor,212,True,0.0,pg0,20.25,83.35105542511198
+Surrogate–LLM (v0),battery,Tractor,214,True,0.0,pg0,22.650000000000002,80.56006745880015
+Surrogate–LLM (v0),battery,Tractor,216,True,0.0,pg0,23.425,80.66811993434186
+Surrogate–LLM (v0),fault,Tractor,217,True,0.0,pg0,22.025000000000002,84.17371380450207
+Surrogate–LLM (v0),fault,Tractor,218,True,0.0,pg0,23.0,86.65877137062081
+Surrogate–LLM (v0),fault,Tractor,219,True,0.0,pg0,31.475,97.25030075538326
+Surrogate–LLM (v0),fault,Tractor,220,True,0.0,pg0,23.025000000000002,86.21913341684626
+Surrogate–LLM (v0),fault,Tractor,221,True,0.0,pg0,23.3,88.23484232770215
+Surrogate–LLM (v0),fault,Tractor,222,True,0.0,pg0,23.6,88.43734564128981
+Surrogate–LLM (v0),fault,Tractor,223,True,0.0,pg0,23.375,85.76851268405714
+Surrogate–LLM (v0),fault,Tractor,224,True,0.0,pg0,24.650000000000002,89.36810434445006
+Surrogate–LLM (v0),fault,Tractor,225,True,0.0,pg0,22.35,87.10873406095185
+Surrogate–LLM (v0),fault,Tractor,226,True,0.0,pg0,23.3,86.18588455970591
+Surrogate–LLM (v0),fault,Tractor,227,True,0.0,pg0,21.650000000000002,83.41304454118796
+Surrogate–LLM (v0),fault,Tractor,228,True,0.0,pg0,23.75,88.38004581957297
+Surrogate–LLM (v0),fault,Tractor,229,True,0.0,pg0,21.1,84.7603386757438
+Surrogate–LLM (v0),fault,Tractor,230,True,0.0,pg0,21.75,83.95984200561563
+Surrogate–LLM (v0),fault,Tractor,202,True,0.0,pg0,24.650000000000002,89.36810434445006
+Surrogate–LLM (v0),fault,Tractor,204,True,0.0,pg0,24.925,87.67379858837826
+Surrogate–LLM (v0),fault,Tractor,206,True,0.0,pg0,22.950000000000003,86.00637811817259
+Surrogate–LLM (v0),fault,Tractor,208,True,0.0,pg0,21.075000000000003,85.40623768638079
+Surrogate–LLM (v0),fault,Tractor,210,True,0.0,pg0,23.950000000000003,89.03341578674814
+Surrogate–LLM (v0),fault,Tractor,212,True,0.0,pg0,24.650000000000002,89.36810434445006
+Surrogate–LLM (v0),fault,Tractor,214,True,0.0,pg0,22.150000000000002,84.57557346867539
+Surrogate–LLM (v0),fault,Tractor,216,True,0.0,pg0,22.450000000000003,85.0796427125513
+Surrogate–LLM (v0),zone,Tractor,217,True,0.40364800000000006,pg0,23.650000000000002,88.08203767478388
+Surrogate–LLM (v0),zone,Tractor,218,True,0.28765940000000007,pg0,25.475,94.17665797991376
+Surrogate–LLM (v0),zone,Tractor,219,True,0.26808940000000003,pg0,20.05,76.29044020029501
+Surrogate–LLM (v0),zone,Tractor,220,True,0.42942240000000004,pg0,21.175,77.42105295034833
+Surrogate–LLM (v0),zone,Tractor,221,True,0.41343240000000003,pg0,21.525000000000002,82.74577376470324
+Surrogate–LLM (v0),zone,Tractor,222,True,0.30262940000000005,pg0,22.075000000000003,81.23956638585229
+Surrogate–LLM (v0),zone,Tractor,223,True,0.30958440000000004,pg0,21.425,84.46797349799503
+Surrogate–LLM (v0),zone,Tractor,224,True,0.3913624,pg0,25.35,94.51567110571465
+Surrogate–LLM (v0),zone,Tractor,225,True,0.40027240000000003,pg0,28.25,91.89877766353293
+Surrogate–LLM (v0),zone,Tractor,226,True,0.26773440000000004,pg0,24.275000000000002,86.05805994382699
+Surrogate–LLM (v0),zone,Tractor,227,True,0.41042740000000005,pg0,182.60000000000002,237.33129058874218
+Surrogate–LLM (v0),zone,Tractor,228,True,0.3793074000000001,pg0,21.175,77.42105295034833
+Surrogate–LLM (v0),zone,Tractor,229,True,0.30675940000000007,pg0,26.025000000000002,89.8461702158432
+Surrogate–LLM (v0),zone,Tractor,230,True,0.3027344,pg0,183.3,243.02114054268924
+Surrogate–LLM (v1),zone,Tractor,201,True,0.0,fin1,23.450000000000003,86.4784537692844
+Surrogate–LLM (v1),zone,Tractor,209,True,0.0,fin1,19.950000000000003,76.14470220089478
+Surrogate–LLM (v1),zone,X-wing mini,201,True,0.0,fin1,42.7,308.5677689441913
+Surrogate–LLM (v1),zone,X-wing mini,209,True,0.0,fin1,44.125,323.98340128468703
+Surrogate–LLM (v1),all3,Tractor,201,True,0.30369940000000006,fin1,27.400000000000002,97.27917218511313
+Surrogate–LLM (v1),all3,Tractor,209,True,0.3248944000000001,fin1,22.400000000000002,84.0660647651143
+Surrogate–LLM (v1),all3,X-wing mini,201,True,0.39918240000000005,fin1,46.25,324.3850068924078
+Surrogate–LLM (v1),all3,X-wing mini,209,True,0.48364240000000003,fin1,44.075,326.92465086109496
+Surrogate–LLM (v1),zone,Tractor,202,True,0.0,fin1,25.775000000000002,86.86007273685921
+Surrogate–LLM (v1),zone,Tractor,210,True,0.0,fin1,19.35,74.97530493661773
+Surrogate–LLM (v1),zone,X-wing mini,202,True,0.0,fin1,41.35,308.1651665993593
+Surrogate–LLM (v1),zone,X-wing mini,210,True,0.0,fin1,45.650000000000006,324.188926972607
+Surrogate–LLM (v1),all3,Tractor,202,False,0.35556940000000004,fin1,,
+Surrogate–LLM (v1),all3,Tractor,210,True,0.3159194,fin1,25.400000000000002,89.268914556481
+Surrogate–LLM (v1),all3,X-wing mini,202,True,0.39656440000000004,fin1,41.0,320.14705774967075
+Surrogate–LLM (v1),all3,X-wing mini,210,True,0.0,fin1,46.025000000000006,332.989944736211
+Surrogate–LLM (v1),zone,Tractor,203,True,0.0,fin1,25.775000000000002,86.86007273685921
+Surrogate–LLM (v1),zone,Tractor,211,True,0.0,fin1,25.775000000000002,86.86007273685921
+Surrogate–LLM (v1),zone,X-wing mini,203,True,0.0,fin1,42.1,316.15076352472465
+Surrogate–LLM (v1),zone,X-wing mini,211,True,0.0,fin1,41.95,308.6099102125478
+Surrogate–LLM (v1),all3,Tractor,203,True,0.3607194000000001,fin1,29.3,102.83202818313383
+Surrogate–LLM (v1),all3,Tractor,211,True,0.31444940000000005,fin1,26.55,97.50770877057307
+Surrogate–LLM (v1),all3,X-wing mini,203,True,0.3865944,fin1,41.175000000000004,314.9778406184073
+Surrogate–LLM (v1),all3,X-wing mini,211,True,0.31980440000000004,fin1,43.0,326.80034474979254
+Surrogate–LLM (v1),zone,Tractor,204,True,0.0,fin1,23.175,84.52920125701912
+Surrogate–LLM (v1),zone,Tractor,212,True,0.0,fin1,19.35,74.97530493661773
+Surrogate–LLM (v1),zone,X-wing mini,204,True,0.0,fin1,44.875,320.4394832140998
+Surrogate–LLM (v1),zone,X-wing mini,212,True,0.0,fin1,45.050000000000004,324.5867421922632
+Surrogate–LLM (v1),all3,Tractor,204,True,0.0,fin1,25.825000000000003,94.63189596189045
+Surrogate–LLM (v1),all3,Tractor,212,False,0.6928168000000001,fin1,,
+Surrogate–LLM (v1),all3,X-wing mini,204,True,0.0,fin1,44.975,329.96107914495684
+Surrogate–LLM (v1),all3,X-wing mini,212,False,0.2598344,fin1,,
+Surrogate–LLM (v1),zone,Tractor,205,True,0.0,fin1,24.925,87.28953103546012
+Surrogate–LLM (v1),zone,Tractor,213,True,0.0,fin1,23.8,84.8812289023153
+Surrogate–LLM (v1),zone,X-wing mini,205,True,0.0,fin1,41.7,312.99116676349104
+Surrogate–LLM (v1),zone,X-wing mini,213,True,0.0,fin1,43.400000000000006,316.755836312198
+Surrogate–LLM (v1),all3,Tractor,205,True,0.28944440000000005,fin1,25.225,95.94665970061831
+Surrogate–LLM (v1),all3,Tractor,213,False,0.7743618000000001,fin1,,
+Surrogate–LLM (v1),all3,X-wing mini,205,True,0.32093940000000004,fin1,42.525000000000006,326.44525826516116
+Surrogate–LLM (v1),all3,X-wing mini,213,True,0.43404240000000005,fin1,41.675000000000004,322.0834784385295
+Surrogate–LLM (v1),zone,Tractor,206,True,0.0,fin1,21.075000000000003,79.19825139221936
+Surrogate–LLM (v1),zone,Tractor,214,True,0.3270294,fin1,21.175,77.42105295034833
+Surrogate–LLM (v1),zone,X-wing mini,206,True,0.0,fin1,46.625,328.1658675140809
+Surrogate–LLM (v1),zone,X-wing mini,214,True,0.0,fin1,43.75,314.4111163627832
+Surrogate–LLM (v1),all3,Tractor,206,False,0.4697624000000001,fin1,,
+Surrogate–LLM (v1),all3,Tractor,214,True,0.6035038,fin1,31.35,98.03192129288482
+Surrogate–LLM (v1),all3,X-wing mini,206,False,0.31527440000000007,fin1,,
+Surrogate–LLM (v1),all3,X-wing mini,214,True,0.3044894,fin1,46.675000000000004,343.82637350447334
+Surrogate–LLM (v1),zone,Tractor,207,True,0.0,fin1,21.950000000000003,81.71721125834235
+Surrogate–LLM (v1),zone,Tractor,215,True,0.0,fin1,20.900000000000002,78.66252942827482
+Surrogate–LLM (v1),zone,X-wing mini,207,True,0.0,fin1,43.825,314.93942692172124
+Surrogate–LLM (v1),zone,X-wing mini,215,True,0.0,fin1,45.025000000000006,318.55737512145186
+Surrogate–LLM (v1),all3,Tractor,207,True,0.46575740000000004,fin1,30.950000000000003,102.51214179570432
+Surrogate–LLM (v1),all3,Tractor,215,True,0.30322940000000004,fin1,21.450000000000003,84.68214425540694
+Surrogate–LLM (v1),all3,X-wing mini,207,True,0.33167440000000004,fin1,461.05,1250.0417106067273
+Surrogate–LLM (v1),all3,X-wing mini,215,True,0.28687440000000003,fin1,43.775000000000006,329.93120797860837
+Surrogate–LLM (v1),zone,Tractor,208,True,0.2938894,fin1,24.275000000000002,86.06842277289388
+Surrogate–LLM (v1),zone,Tractor,216,True,0.31520440000000005,fin1,21.175,77.42105295034833
+Surrogate–LLM (v1),zone,X-wing mini,208,True,0.0,fin1,41.150000000000006,311.14414622411147
+Surrogate–LLM (v1),zone,X-wing mini,216,True,0.0,fin1,45.925000000000004,325.01291146358045
+Surrogate–LLM (v1),all3,Tractor,208,False,0.6037938,fin1,,
+Surrogate–LLM (v1),all3,Tractor,216,True,0.7030038000000001,fin1,25.3,90.67394052949085
+Surrogate–LLM (v1),all3,X-wing mini,208,True,0.35881440000000003,fin1,46.025000000000006,337.42947469573596
+Surrogate–LLM (v1),all3,X-wing mini,216,False,0.5216324,fin1,,
+Surrogate–LLM (v1),battery,X-wing mini,201,True,0.0,pg1,45.1,326.81250049988574
+Surrogate–LLM (v1),battery,X-wing mini,203,True,0.0,pg1,42.650000000000006,322.3273192881323
+Surrogate–LLM (v1),battery,X-wing mini,205,True,0.0,pg1,43.225,317.5903655439064
+Surrogate–LLM (v1),battery,X-wing mini,207,True,0.0,pg1,42.650000000000006,316.4315767680742
+Surrogate–LLM (v1),battery,X-wing mini,209,True,0.0,pg1,43.275000000000006,318.7368695076053
+Surrogate–LLM (v1),battery,X-wing mini,211,True,0.0,pg1,44.425000000000004,322.0048691368832
+Surrogate–LLM (v1),battery,X-wing mini,213,True,0.0,pg1,41.0,310.5595359854493
+Surrogate–LLM (v1),battery,X-wing mini,215,True,0.0,pg1,45.975,320.3404705129613
+Surrogate–LLM (v1),all3,X-wing mini,217,True,0.3292644,pg1,41.550000000000004,319.2453230462731
+Surrogate–LLM (v1),all3,X-wing mini,218,True,0.31954940000000004,pg1,45.375,326.3459167002858
+Surrogate–LLM (v1),all3,X-wing mini,219,False,0.4023744,pg1,,
+Surrogate–LLM (v1),all3,X-wing mini,220,True,0.5042324000000001,pg1,44.275000000000006,330.63639898722903
+Surrogate–LLM (v1),all3,X-wing mini,221,True,0.3113444,pg1,42.025000000000006,311.0838801814991
+Surrogate–LLM (v1),all3,X-wing mini,222,True,0.3124944,pg1,45.775000000000006,334.4826610340161
+Surrogate–LLM (v1),all3,X-wing mini,223,True,0.3215894,pg1,48.300000000000004,343.5118408901082
+Surrogate–LLM (v1),all3,X-wing mini,224,True,0.30006940000000004,pg1,44.225,326.0673775677201
+Surrogate–LLM (v1),all3,X-wing mini,225,True,0.38988940000000005,pg1,44.875,337.34155354850566
+Surrogate–LLM (v1),all3,X-wing mini,226,True,0.6827888000000001,pg1,43.425000000000004,321.7302216563167
+Surrogate–LLM (v1),all3,X-wing mini,227,True,0.0,pg1,46.225,334.9029373846059
+Surrogate–LLM (v1),all3,X-wing mini,228,True,0.4239144000000001,pg1,42.900000000000006,324.3672182105586
+Surrogate–LLM (v1),all3,X-wing mini,229,True,0.0,pg1,44.2,326.08626402052084
+Surrogate–LLM (v1),all3,X-wing mini,230,True,0.3334494,pg1,42.300000000000004,319.6875428573245
+Surrogate–LLM (v1),fault,X-wing mini,201,True,0.0,pg1,43.1,319.2741528624022
+Surrogate–LLM (v1),fault,X-wing mini,203,True,0.0,pg1,52.5,346.7143517308626
+Surrogate–LLM (v1),fault,X-wing mini,205,True,0.0,pg1,43.825,324.0626546535369
+Surrogate–LLM (v1),fault,X-wing mini,207,True,0.0,pg1,42.2,317.2644004069613
+Surrogate–LLM (v1),fault,X-wing mini,209,True,0.0,pg1,41.175000000000004,312.73900922367085
+Surrogate–LLM (v1),fault,X-wing mini,211,True,0.0,pg1,41.975,317.3560273319317
+Surrogate–LLM (v1),fault,X-wing mini,213,True,0.0,pg1,42.025000000000006,311.9304978207764
+Surrogate–LLM (v1),fault,X-wing mini,215,True,0.0,pg1,46.675000000000004,323.52370577450245
+Surrogate–LLM (v1),battery,X-wing mini,217,True,0.0,pg1,43.35,319.170192394918
+Surrogate–LLM (v1),battery,X-wing mini,218,True,0.0,pg1,43.525000000000006,318.78296154629066
+Surrogate–LLM (v1),battery,X-wing mini,219,True,0.0,pg1,40.175000000000004,303.0855873625667
+Surrogate–LLM (v1),battery,X-wing mini,220,True,0.0,pg1,41.85,314.4095873097706
+Surrogate–LLM (v1),battery,X-wing mini,221,True,0.0,pg1,44.725,323.1043779303077
+Surrogate–LLM (v1),battery,X-wing mini,222,True,0.0,pg1,41.35,309.69972099174873
+Surrogate–LLM (v1),battery,X-wing mini,223,True,0.0,pg1,42.275000000000006,315.0151691538385
+Surrogate–LLM (v1),battery,X-wing mini,224,True,0.0,pg1,45.175000000000004,317.71625034606967
+Surrogate–LLM (v1),battery,X-wing mini,225,True,0.0,pg1,43.425000000000004,318.8093941816356
+Surrogate–LLM (v1),battery,X-wing mini,226,True,0.0,pg1,45.425000000000004,326.734480612929
+Surrogate–LLM (v1),battery,X-wing mini,227,True,0.0,pg1,42.275000000000006,315.4444656814516
+Surrogate–LLM (v1),battery,X-wing mini,228,True,0.0,pg1,45.525000000000006,326.145352815637
+Surrogate–LLM (v1),battery,X-wing mini,229,True,0.0,pg1,43.400000000000006,316.57530678582305
+Surrogate–LLM (v1),battery,X-wing mini,230,True,0.0,pg1,42.825,314.41360642714403
+Surrogate–LLM (v1),battery,Tractor,201,True,0.0,pg1,22.875,80.04456537557297
+Surrogate–LLM (v1),battery,Tractor,203,True,0.0,pg1,22.900000000000002,84.47233768207013
+Surrogate–LLM (v1),battery,Tractor,205,True,0.0,pg1,20.475,82.16148595314405
+Surrogate–LLM (v1),battery,Tractor,207,True,0.0,pg1,20.55,76.73364713392445
+Surrogate–LLM (v1),battery,Tractor,209,True,0.0,pg1,22.675,80.36721781011235
+Surrogate–LLM (v1),battery,Tractor,211,True,0.0,pg1,22.175,79.70867891496248
+Surrogate–LLM (v1),battery,Tractor,213,True,0.0,pg1,23.400000000000002,88.78617527669729
+Surrogate–LLM (v1),battery,Tractor,215,True,0.0,pg1,21.625,82.53368445593264
+Surrogate–LLM (v1),fault,X-wing mini,217,True,0.0,pg1,46.575,333.10379646475224
+Surrogate–LLM (v1),fault,X-wing mini,218,True,0.0,pg1,41.45,315.0647526236572
+Surrogate–LLM (v1),fault,X-wing mini,219,True,0.0,pg1,41.025000000000006,311.70994906390644
+Surrogate–LLM (v1),fault,X-wing mini,220,True,0.0,pg1,44.550000000000004,321.6093320665322
+Surrogate–LLM (v1),fault,X-wing mini,221,True,0.0,pg1,44.425000000000004,322.77781556811664
+Surrogate–LLM (v1),fault,X-wing mini,222,True,0.0,pg1,42.725,317.18523794977824
+Surrogate–LLM (v1),fault,X-wing mini,223,True,0.0,pg1,41.550000000000004,310.81827588300104
+Surrogate–LLM (v1),fault,X-wing mini,224,True,0.0,pg1,46.300000000000004,330.2114845176974
+Surrogate–LLM (v1),fault,X-wing mini,225,True,0.0,pg1,44.025000000000006,321.9950776753672
+Surrogate–LLM (v1),fault,X-wing mini,226,True,0.0,pg1,42.325,318.7412130117264
+Surrogate–LLM (v1),fault,X-wing mini,227,True,0.0,pg1,46.1,326.7155404391927
+Surrogate–LLM (v1),fault,X-wing mini,228,True,0.0,pg1,44.375,323.0904285012001
+Surrogate–LLM (v1),fault,X-wing mini,229,True,0.0,pg1,46.6,327.5986243027223
+Surrogate–LLM (v1),fault,X-wing mini,230,True,0.0,pg1,41.925000000000004,313.31142184680243
+Surrogate–LLM (v1),fault,Tractor,201,True,0.0,pg1,23.625,85.73124552077167
+Surrogate–LLM (v1),fault,Tractor,203,True,0.0,pg1,20.85,84.47908008202286
+Surrogate–LLM (v1),fault,Tractor,205,True,0.0,pg1,22.35,87.10873406095185
+Surrogate–LLM (v1),fault,Tractor,207,True,0.0,pg1,26.400000000000002,89.97836690629438
+Surrogate–LLM (v1),fault,Tractor,209,True,0.0,pg1,24.5,90.98984937062735
+Surrogate–LLM (v1),fault,Tractor,211,True,0.0,pg1,20.725,83.49623052046168
+Surrogate–LLM (v1),fault,Tractor,213,True,0.0,pg1,21.1,84.71426361903502
+Surrogate–LLM (v1),fault,Tractor,215,True,0.0,pg1,23.150000000000002,87.15789838745783
+Surrogate–LLM (v1),zone,X-wing mini,217,True,0.0,pg1,43.5,317.687702791429
+Surrogate–LLM (v1),zone,X-wing mini,218,True,0.0,pg1,45.225,326.8226424932281
+Surrogate–LLM (v1),zone,X-wing mini,219,True,0.0,pg1,44.525000000000006,334.9094400401129
+Surrogate–LLM (v1),zone,X-wing mini,220,True,0.0,pg1,44.975,322.4160798171258
+Surrogate–LLM (v1),zone,X-wing mini,221,True,0.0,pg1,42.725,309.9217611571171
+Surrogate–LLM (v1),zone,X-wing mini,222,True,0.0,pg1,41.5,310.7805311816531
+Surrogate–LLM (v1),zone,X-wing mini,223,True,0.0,pg1,45.275000000000006,327.85331127200885
+Surrogate–LLM (v1),zone,X-wing mini,224,True,0.0,pg1,45.800000000000004,326.61797958675265
+Surrogate–LLM (v1),zone,X-wing mini,225,True,0.0,pg1,42.95,318.05111421365154
+Surrogate–LLM (v1),zone,X-wing mini,226,True,0.0,pg1,43.575,317.3445803767044
+Surrogate–LLM (v1),zone,X-wing mini,227,True,0.0,pg1,43.025000000000006,313.24709757096946
+Surrogate–LLM (v1),zone,X-wing mini,228,True,0.0,pg1,41.6,311.49358129290914
+Surrogate–LLM (v1),zone,X-wing mini,229,True,0.0,pg1,41.275000000000006,310.15800776263336
+Surrogate–LLM (v1),zone,X-wing mini,230,True,0.0,pg1,42.775000000000006,318.4818331287189
+Surrogate–LLM (v1),battery,X-wing mini,202,True,0.0,pg1,41.925000000000004,313.6736409680884
+Surrogate–LLM (v1),battery,X-wing mini,204,True,0.0,pg1,41.25,306.99546390956425
+Surrogate–LLM (v1),battery,X-wing mini,206,True,0.0,pg1,41.825,308.78210897156436
+Surrogate–LLM (v1),battery,X-wing mini,208,True,0.0,pg1,43.875,320.7536426646728
+Surrogate–LLM (v1),battery,X-wing mini,210,True,0.0,pg1,44.35,317.07414895318465
+Surrogate–LLM (v1),battery,X-wing mini,212,True,0.0,pg1,41.550000000000004,308.8123371263932
+Surrogate–LLM (v1),battery,X-wing mini,214,True,0.0,pg1,46.300000000000004,325.246131143346
+Surrogate–LLM (v1),battery,X-wing mini,216,True,0.0,pg1,44.475,323.14693281504
+Surrogate–LLM (v1),all3,Tractor,217,True,0.4192424,pg1,36.95,122.85625171518952
+Surrogate–LLM (v1),all3,Tractor,218,True,0.30814440000000004,pg1,24.6,97.59296838013385
+Surrogate–LLM (v1),all3,Tractor,219,True,0.3831194,pg1,23.0,89.85671299841349
+Surrogate–LLM (v1),all3,Tractor,220,True,0.3803744,pg1,23.85,89.29964895570043
+Surrogate–LLM (v1),all3,Tractor,221,True,0.0,pg1,25.225,93.29173091069022
+Surrogate–LLM (v1),all3,Tractor,222,True,0.30983440000000007,pg1,24.425,98.8388086719689
+Surrogate–LLM (v1),all3,Tractor,223,False,0.32156440000000003,pg1,,
+Surrogate–LLM (v1),all3,Tractor,224,False,0.7272918,pg1,,
+Surrogate–LLM (v1),all3,Tractor,225,False,0.2966744,pg1,,
+Surrogate–LLM (v1),all3,Tractor,226,True,0.6844718000000001,pg1,26.200000000000003,93.16125438126132
+Surrogate–LLM (v1),all3,Tractor,227,True,0.0,pg1,22.950000000000003,88.60823973080461
+Surrogate–LLM (v1),all3,Tractor,228,True,0.43776940000000003,pg1,28.075000000000003,98.13797509612938
+Surrogate–LLM (v1),all3,Tractor,229,True,0.0,pg1,23.150000000000002,87.13282283824712
+Surrogate–LLM (v1),all3,Tractor,230,True,0.3562844,pg1,24.05,90.76980379839166
+Surrogate–LLM (v1),fault,X-wing mini,202,True,0.0,pg1,43.35,320.00503705960244
+Surrogate–LLM (v1),fault,X-wing mini,204,True,0.0,pg1,45.075,322.4775225286337
+Surrogate–LLM (v1),fault,X-wing mini,206,True,0.0,pg1,45.85,329.48688851730117
+Surrogate–LLM (v1),fault,X-wing mini,208,True,0.0,pg1,43.575,322.57631437103083
+Surrogate–LLM (v1),fault,X-wing mini,210,True,0.0,pg1,42.85,316.8552466568091
+Surrogate–LLM (v1),fault,X-wing mini,212,True,0.0,pg1,43.725,326.01781615748615
+Surrogate–LLM (v1),fault,X-wing mini,214,True,0.0,pg1,42.800000000000004,320.15064301517117
+Surrogate–LLM (v1),fault,X-wing mini,216,True,0.0,pg1,43.425000000000004,320.5236231155952
+Surrogate–LLM (v1),battery,Tractor,217,True,0.0,pg1,21.975,82.45766179823768
+Surrogate–LLM (v1),battery,Tractor,218,True,0.0,pg1,22.950000000000003,85.23639716738026
+Surrogate–LLM (v1),battery,Tractor,219,True,0.0,pg1,19.725,81.2634309361895
+Surrogate–LLM (v1),battery,Tractor,220,True,0.0,pg1,23.825000000000003,87.45058342835269
+Surrogate–LLM (v1),battery,Tractor,221,True,0.0,pg1,23.35,82.8566150333986
+Surrogate–LLM (v1),battery,Tractor,222,True,0.0,pg1,21.225,84.56686385882182
+Surrogate–LLM (v1),battery,Tractor,223,True,0.0,pg1,25.125,86.68890013552219
+Surrogate–LLM (v1),battery,Tractor,224,True,0.0,pg1,22.825000000000003,82.29330762289875
+Surrogate–LLM (v1),battery,Tractor,225,True,0.0,pg1,21.1,77.19379069358604
+Surrogate–LLM (v1),battery,Tractor,226,True,0.0,pg1,21.400000000000002,77.95930877949671
+Surrogate–LLM (v1),battery,Tractor,227,True,0.0,pg1,23.875,87.47591702398594
+Surrogate–LLM (v1),battery,Tractor,228,True,0.0,pg1,22.225,80.10367759752447
+Surrogate–LLM (v1),battery,Tractor,229,True,0.0,pg1,23.125,85.36186642798252
+Surrogate–LLM (v1),battery,Tractor,230,True,0.0,pg1,21.55,83.03799385059011
+Surrogate–LLM (v1),battery,Tractor,202,True,0.0,pg1,22.05,85.35408587279964
+Surrogate–LLM (v1),battery,Tractor,204,True,0.0,pg1,20.450000000000003,81.42747115605383
+Surrogate–LLM (v1),battery,Tractor,206,True,0.0,pg1,21.875,80.33755183713754
+Surrogate–LLM (v1),battery,Tractor,208,True,0.0,pg1,22.375,84.40360107817997
+Surrogate–LLM (v1),battery,Tractor,210,True,0.0,pg1,21.425,82.86729887418059
+Surrogate–LLM (v1),battery,Tractor,212,True,0.0,pg1,20.25,83.35105542511198
+Surrogate–LLM (v1),battery,Tractor,214,True,0.0,pg1,22.650000000000002,80.56006745880015
+Surrogate–LLM (v1),battery,Tractor,216,True,0.0,pg1,23.425,80.66811993434186
+Surrogate–LLM (v1),fault,Tractor,217,True,0.0,pg1,22.025000000000002,84.17371380450207
+Surrogate–LLM (v1),fault,Tractor,218,True,0.0,pg1,23.0,86.65877137062081
+Surrogate–LLM (v1),fault,Tractor,219,True,0.0,pg1,31.475,97.25030075538326
+Surrogate–LLM (v1),fault,Tractor,220,True,0.0,pg1,23.025000000000002,86.21913341684626
+Surrogate–LLM (v1),fault,Tractor,221,True,0.0,pg1,23.3,88.23484232770215
+Surrogate–LLM (v1),fault,Tractor,222,True,0.0,pg1,23.6,88.43734564128981
+Surrogate–LLM (v1),fault,Tractor,223,True,0.0,pg1,23.375,85.76851268405714
+Surrogate–LLM (v1),fault,Tractor,224,True,0.0,pg1,24.650000000000002,89.36810434445006
+Surrogate–LLM (v1),fault,Tractor,225,True,0.0,pg1,22.35,87.10873406095185
+Surrogate–LLM (v1),fault,Tractor,226,True,0.0,pg1,23.3,86.18588455970591
+Surrogate–LLM (v1),fault,Tractor,227,True,0.0,pg1,21.650000000000002,83.41304454118796
+Surrogate–LLM (v1),fault,Tractor,228,True,0.0,pg1,23.75,88.38004581957297
+Surrogate–LLM (v1),fault,Tractor,229,True,0.0,pg1,21.1,84.7603386757438
+Surrogate–LLM (v1),fault,Tractor,230,True,0.0,pg1,21.75,83.95984200561563
+Surrogate–LLM (v1),fault,Tractor,202,True,0.0,pg1,24.650000000000002,89.36810434445006
+Surrogate–LLM (v1),fault,Tractor,204,True,0.0,pg1,24.925,87.67379858837826
+Surrogate–LLM (v1),fault,Tractor,206,True,0.0,pg1,22.950000000000003,86.00637811817259
+Surrogate–LLM (v1),fault,Tractor,208,True,0.0,pg1,21.075000000000003,85.40623768638079
+Surrogate–LLM (v1),fault,Tractor,210,True,0.0,pg1,23.950000000000003,89.03341578674814
+Surrogate–LLM (v1),fault,Tractor,212,True,0.0,pg1,24.650000000000002,89.36810434445006
+Surrogate–LLM (v1),fault,Tractor,214,True,0.0,pg1,22.150000000000002,84.57557346867539
+Surrogate–LLM (v1),fault,Tractor,216,True,0.0,pg1,22.450000000000003,85.0796427125513
+Surrogate–LLM (v1),zone,Tractor,217,True,0.0,pg1,27.5,101.02265648691953
+Surrogate–LLM (v1),zone,Tractor,218,True,0.0,pg1,20.775000000000002,79.04521461186661
+Surrogate–LLM (v1),zone,Tractor,219,True,0.0,pg1,21.5,79.95119611964441
+Surrogate–LLM (v1),zone,Tractor,220,True,0.0,pg1,22.85,84.75479353811852
+Surrogate–LLM (v1),zone,Tractor,221,True,0.0,pg1,24.275000000000002,85.1592053662426
+Surrogate–LLM (v1),zone,Tractor,222,True,0.0,pg1,20.775000000000002,79.04521461186661
+Surrogate–LLM (v1),zone,Tractor,223,True,0.0,pg1,22.200000000000003,85.46964489077784
+Surrogate–LLM (v1),zone,Tractor,224,True,0.0,pg1,20.775000000000002,79.04521461186661
+Surrogate–LLM (v1),zone,Tractor,225,True,0.0,pg1,22.375,82.72871360035957
+Surrogate–LLM (v1),zone,Tractor,226,True,0.27617440000000004,pg1,24.275000000000002,86.05805994382699
+Surrogate–LLM (v1),zone,Tractor,227,True,0.0,pg1,20.925,79.63732800391838
+Surrogate–LLM (v1),zone,Tractor,228,True,0.0,pg1,22.825000000000003,83.94602483464085
+Surrogate–LLM (v1),zone,Tractor,229,True,0.0,pg1,21.75,81.05445603480018
+Surrogate–LLM (v1),zone,Tractor,230,True,0.0,pg1,20.6,78.04090712308444

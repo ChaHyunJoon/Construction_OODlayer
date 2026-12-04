@@ -1,0 +1,26 @@
+This repository builds on ConstructionBots.jl
+  https://github.com/sisl/ConstructionBots.jl
+  Copyright (c) 2021 Kyle Brown and contributors, MIT License.
+
+The following files originate from ConstructionBots.jl and were modified for this work
+(failure injection, battery/energy model, recovery hooks, run-time instrumentation):
+
+  src/ConstructionBots.jl
+  src/construction_schedule.jl
+  src/demo_utils.jl
+  src/essential_tg_coponents.jl
+  src/full_demo.jl
+  src/graph_plotting.jl
+  src/graph_utils_essentials.jl
+  src/hierarchical_geom_essentials.jl
+  src/potential_fields.jl
+  src/project_params.jl
+  src/render_tools.jl
+  src/route_planning.jl
+  src/rvo_interface.jl
+  src/tangent_bug.jl
+  src/task_assignment.jl
+  Project.toml
+  LDraw_files/tractor.mpd, LDraw_files/30051-1 - X-wing Fighter - Mini.mpd (unmodified)
+
+Everything else is new in this repository.

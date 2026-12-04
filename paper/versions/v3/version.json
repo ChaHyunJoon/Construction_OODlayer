@@ -1,0 +1,191 @@
+{
+ "schema": "recovery-v3-version/1",
+ "name": "v3",
+ "parent": {
+  "name": "v2",
+  "path": "results/recovery-v3/loop-llm-20261008T1900/loop/versions/v2/version.json",
+  "sha256": "9ca16614d5719420f0ecdeeae30aaf754c89e43e7374fa7c4849012ae990c68c",
+  "handoff_thresholds": {
+   "noop_sufficient": 0.5961538461538461,
+   "out_of_range": 2.7862799179510422
+  }
+ },
+ "formats": {
+  "observation": [
+   "recovery-observation/1 (zone list empty)",
+   "recovery-observation/2"
+  ],
+  "plan": "recovery-plan/1",
+  "tool": "recovery-tool/1",
+  "interpreter": "1"
+ },
+ "evaluator": {
+  "representation": "P1",
+  "feature_version": "P1/1",
+  "feature_names": [
+   "harm",
+   "work_at_risk",
+   "resource_loss",
+   "recovery_capacity",
+   "progress",
+   "slack",
+   "fo_soc",
+   "fo_faulted",
+   "fo_pending",
+   "z_n_zones",
+   "z_blocked_goal_frac",
+   "z_disconnected_goal_frac",
+   "z_downstream_stalled_frac",
+   "z_required_blocked_frac",
+   "z_completion_blocked",
+   "z_robots_in_zone_frac",
+   "z_blocked_sites_movable_frac",
+   "z_pending_recoveries",
+   "pl_battery_swaps",
+   "pl_robot_replacements",
+   "pl_site_moves",
+   "pl_other_ops",
+   "pl_errands",
+   "pl_steps",
+   "pl_wait_steps",
+   "pl_targets_focus",
+   "pl_actor_dist",
+   "pl_same_target_pending",
+   "pl_move_over_radius_max",
+   "pl_goals_freed",
+   "pl_blocked_after",
+   "pl_downstream_freed",
+   "pl_completion_blocked_after"
+  ],
+  "feature_names_sha256": "4eac4a8bcccbd4889b5309d7f39d1640242e9b1bded4def16d22a8555ee88e7f",
+  "n_features": 33,
+  "variant": "abs",
+  "hyperparameters": {
+   "max_depth": 3,
+   "max_iter": 200,
+   "learning_rate": 0.05,
+   "min_samples_leaf": 5,
+   "l2_regularization": 1.0,
+   "early_stopping": false,
+   "random_state": 0
+  },
+  "head_loss": {
+   "Ts": "absolute_error",
+   "Es": "squared_error",
+   "Uf": "squared_error",
+   "Tf": "squared_error"
+  },
+  "cold_heads": [],
+  "train_prediction_sha256": "a443aa971b41d93acfebc0c7ccf986182dd5880f7427223569d6693179c3b7cd"
+ },
+ "train": {
+  "files": [
+   {
+    "path": "results/recovery-v3/day4-20261007T1326/train_pool.jsonl",
+    "sha256": "390a7d1ec9ed2c8c7032cc6dddd244472edea4843adda3f7a43fabd78cc55b32"
+   },
+   {
+    "path": "results/recovery-v3/loop-llm-20261008T1900/loop/cycles/c0/train_rows.jsonl",
+    "sha256": "88243f36dcf537589a9768932b71d3e4f461e06154589a73ee47d1a6156618ec"
+   },
+   {
+    "path": "results/recovery-v3/loop-llm-20261008T1900/loop/labels/l0/train_rows.jsonl",
+    "sha256": "498c028aeffe78342257463087235e615410e8639e1321ab1bfec2df76f1a647"
+   },
+   {
+    "path": "results/recovery-v3/loop-llm-20261008T1900/loop/cycles/c7/train_rows.jsonl",
+    "sha256": "02f2dd3d8b0647691c0ab307d764f2b2f4f750f42e8e0451c2299da99290e554"
+   }
+  ],
+  "rows": 558,
+  "states": 203,
+  "observation_and_plan_files": 754,
+  "observation_and_plan_files_sha256": "0a421f8c5656bb8a1ddbf8b80de7a791b84453efac28c682ac2b479f7d27a076",
+  "rows_by_family": {
+   "battery|tractor": 88,
+   "battery|xwing": 32,
+   "fault|tractor": 22,
+   "fault|xwing": 8,
+   "label|all3|tractor": 58,
+   "label|all3|xwing": 38,
+   "label|zone|tractor": 24,
+   "panel|zone|tractor": 120,
+   "panel|zone|xwing": 120,
+   "train|battery|tractor": 36,
+   "train|battery|xwing": 12
+  },
+  "rows_with_observation_1": 198,
+  "note": "observation/1 rows have no zone: their zone features are the no-zone values (0); rows without a plan file carry the reference tool filled on that observation (features_v3.fill_from_observation)"
+ },
+ "completion_probability": {
+  "method": "isotonic (y in [0,1], clip)",
+  "fitted_on": "training rows, 5-fold state-level out-of-fold p (fold shuffle seed 0)"
+ },
+ "selection": {
+  "rule": "deadband_Jbar_v3",
+  "delta_p": 0.0
+ },
+ "objective": {
+  "objective_hash": "489268e6659e5ae9",
+  "resource_variant_hash": "d6a78fe26bc62ffc",
+  "c_swap_judgement": 1.0,
+  "c_robot_replace": 6.0
+ },
+ "handoff_thresholds": {
+  "noop_sufficient": {
+   "threshold": 0.4626865671641791,
+   "rule": "pass iff calibrated p(NOOP) > threshold; threshold = max calibrated CV p(NOOP) over training states whose NOOP did not complete",
+   "train_2x2": {
+    "pass&complete": 71,
+    "pass&incomplete": 0,
+    "fail&complete": 32,
+    "fail&incomplete": 160
+   },
+   "train_levels": [
+    0.044444,
+    0.057692,
+    0.3,
+    0.462687,
+    0.942308,
+    0.958974,
+    1.0
+   ]
+  },
+  "out_of_range": {
+   "threshold": 2.8168661577522043,
+   "nan_weight": 3.0,
+   "rule": "row is out of range iff distance to nearest training row > threshold; z-scored features (training mean/sd, constant features sd=1), unmeasured -> 0 plus an indicator column weighted nan_weight; threshold = max leave-one-state-out nearest distance in the training pool",
+   "train_loo_quantiles": [
+    0.30817958493776837,
+    1.1304664236321258,
+    2.2804989252815733,
+    2.8168661577522043
+   ]
+  }
+ },
+ "tools": [
+  {
+   "name": "relocate_blocked_navigation_sites",
+   "artifact": "749810a28eaba1f6",
+   "path": "results/recovery-v3/loop-llm-20261008T1900/loop/library/tools/749810a28eaba1f6.json",
+   "sha256": "5023de8af3020f4d08cfe5570edccfe4426d79b59840a945b95d037ea1f09e56"
+  }
+ ],
+ "code_sha256": {
+  "src/decision/recovery/evaluator.py": "95c5bb016ac54be7b2f46be3dd1d74d5b789ca103ef4b6c4272afb5030430d4f",
+  "src/decision/recovery/selector.py": "59093ea22b86d8ad9bca53e2e74826ec65f190bcb6753f5b8596544aee3db008",
+  "src/decision/recovery/features.py": "fc5f235f3678ccfb57d58d5b3b715d424af3d7da59ec1158a42e49d865c89fbb",
+  "src/decision/recovery/diff_evaluator.py": "64fde5a7d58e8cf11711dc6e12223e61f71085fa45650622dacf0ec044739abe",
+  "src/decision/recovery/objective_resource.json": "e39783a10c817b0781f9e45c5d871ee7436d727483cbc493bf32922a5b5bb12a",
+  "src/decision/core/objective.json": "980a4f20467185fd913d8534d91f8c06ca3abe029e5f8c09df3676ff9d616cad",
+  "tools/recovery/eval_validation.py": "488ea1b864d8d992c96f398681708f33608d94b8d5cfb35b51978bb69ec50313",
+  "tools/recovery/eval_day4.py": "9506af5b98e198d0038a466d81c3586d3d751a8b4652ef533cf3328bf617e1db",
+  "src/decision/core/features_agnostic.py": "d8f2adfbded055af7700d964d76ec9512df5faf9d393d6abafeaad0e46070588",
+  "src/decision/recovery/features_v3.py": "826fb676f19a12cb4c2441ce97532329a29e206d57ddb914035bc4c10a90180c",
+  "tools/recovery/v3_version.py": "a3e08fac268bff80a4b614f0ff151252d22f5218fbd92119c3dfefd868fed0ac",
+  "src/decision/recovery/tools/swap_battery_reference.json": "5efed8a42511b38b5065eb7dceb2ee4fbcad0ae4965c94d984cbe245a02fb404",
+  "src/decision/recovery/tools/replace_robot_reference.json": "f710831302513b865fe8dbf5a78fd47691862e337c9bbe9cf81f1dc0d6ef97dc",
+  "src/decision/recovery/plan.jl": "09dfafd746bfedf3046d3f6b09d1545426ba0fdb1b5482c706dd3910835191f1",
+  "src/decision/recovery/site_placement.jl": "c49e3fc76b2cf09d69ceb55eb0c35f59e9c60cba8255651a6468e535ed79413c"
+ }
+}

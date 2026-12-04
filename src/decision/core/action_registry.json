@@ -1,0 +1,56 @@
+{
+  "_doc": [
+    "행동 어휘의 단일 진실원.",
+    "",
+    "2026-08-20 축소: 9팔 -> 4팔. 사건 종류당 개입 팔 하나 + NOOP.",
+    "  Deprioritize  제거 — 어떤 사건에도 고유하게 안 붙었고 제안 338회 대비 선택 0회.",
+    "                이 하니스의 배터리 사건은 '저하'가 아니라 '정지'(SoC 0)라 멈춘 로봇의",
+    "                우선순위를 낮춰봐야 아무것도 안 풀린다. degraded-but-alive 상태가 없다.",
+    "  ReformTeam    제거 — 대응하던 ReformTruth 가 외생 실패 사건이 아니었다. 발화 조건이",
+    "                `no_progress % REFORM_INTERVAL == 0` 이라는 순수 카운터 modulo 이고,",
+    "                엔진 docstring 이 스스로 'SECOND-ORDER OOD of a spare hand-off' 라고",
+    "                적는다 = Replace 의 후속 결과. 교착 해소는 명목 레인의 재계획으로 내렸다",
+    "                (replace_robot.jl 의 네 unwedging 루틴이 이미 그 일을 한다).",
+    "  ForbidZone / ForbidAgent+ReformTeam / Deprioritize+ForbidWindow  제거 (구 3/5/6).",
+    "",
+    "id 를 0..3 으로 재번호했다. spec 2026-08-19 §2.4 는 재번호를 철회했었는데, 그 근거는",
+    "'구세대 파일의 macro 3 행이 새 레지스트리에서 에러 없이 재해석된다' 였다. 2026-08-20 에",
+    "구세대 산출물을 전부 폐기하면서 그 전제가 사라졌다. 대신 도장(vocab)이 유일한 방어선이므로",
+    "**소비처에 require_vocab 을 반드시 배선할 것** — 지금 도장은 write-only 다.",
+    "",
+    "cost 는 gen_oracle_dataset.jl MACRO_COST / e1_analyze.MACRO_COST / features_agnostic.MACRO_COST",
+    "와 **같은 값이어야 한다**. 여기 값은 구 레지스트리에서 그대로 옮겼다(이름-비용 쌍 불변).",
+    "kinds = 그 팔이 전제조건상 말이 되는 사건 종류(상태를 아는 호출자가 준 valid 가 언제나 우선).",
+    "사건 종류는 셋뿐이다: fault / battery / zone. 'reform' 은 더 이상 decision epoch 가 아니다.",
+    "",
+    "2026-08-24 축소: 4팔 -> 3팔. RelocateBuild(구 id 2) 삭제 — zone 사건을 LLM 결정 레인에서",
+    "뺐다(spec 2026-08-24 §5.1). SwapBattery 가 3 -> 2 로 재번호됐다. v3-4arms 세대 파일의",
+    "macro=2 행은 새 어휘에서 SwapBattery 로 **조용히** 읽히므로, 그 세대 산출물은 반드시",
+    "폐기하거나 도장 검사(require_vocab)를 통과시켜야 한다 — Task 3 이 그 배선이다.",
+    "그래서 오늘의 사건 종류는 둘뿐이다: fault / battery (윗줄의 '셋뿐이다' 는 구세대 진술)."
+  ],
+  "vocab": "v4-3arms",
+  "macros": {
+    "0": {
+      "name": "NOOP",
+      "cost": 0.0,
+      "kinds": ["fault", "battery"],
+      "mechanism": "do nothing. No graph is edited, no resource is spent, no time is lost.",
+      "when_to_use": "Best when the disruption is absorbed by slack or spares and intervening would waste a scarce resource."
+    },
+    "1": {
+      "name": "Replace",
+      "cost": 1.0,
+      "kinds": ["fault", "battery"],
+      "mechanism": "swap the affected robot for a spare BODY from the depot pool. Edits the SCHEDULE GRAPH: a new node takes the same node id and the assignment edges are re-hung (replace_robot.jl). Consumes one spare robot from the depot, which is a scarce resource. Measured: +13.3 sim s per event, energy/closed +228%.",
+      "when_to_use": "Best on a real fault, or on a depleted battery when no cheaper repair applies."
+    },
+    "2": {
+      "name": "SwapBattery",
+      "cost": 0.2,
+      "kinds": ["battery"],
+      "mechanism": "a spare robot is BORROWED from the nearest depot and physically drives the battery to the affected robot; the swap applies on arrival, then the courier returns and recharges. The schedule graph is NOT edited. The robot keeps its body and identity. No depot spare is consumed -- the cost is travel time plus a line stop while the swap is pending. Measured: +4.1 sim s per event, energy/closed +25%.",
+      "when_to_use": "Cheaper than Replace when the body is sound and only charge is missing."
+    }
+  }
+}

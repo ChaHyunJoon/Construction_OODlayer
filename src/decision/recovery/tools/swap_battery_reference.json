@@ -1,0 +1,21 @@
+{
+ "schema": "recovery-tool/1",
+ "name": "swap_battery_reference",
+ "surface": "composite",
+ "doc": "가장 가까운 한가한 예비 로봇이 대상에게 가서 배터리를 갈아 준다. 사람이 쓴 기준 복구(tools/fixtures/b4_ref_battery.jl)를 옮겨 적은 것.",
+ "select": [
+  {"bind": "target", "from": "focus"},
+  {"bind": "courier", "from": "spares", "where": [{"field": "busy", "eq": false}],
+   "order": [{"dist_to": "target"}, {"field": "id"}], "nth": 1}
+ ],
+ "requirements": [{"pred": "not_faulted", "args": ["target"]}],
+ "changes": [],
+ "errands": [
+  {"actor": "courier", "budget_steps": 9000, "steps": [
+   {"kind": "goto", "target": {"robot": "target"}, "max_steps": 3000},
+   {"kind": "wait", "until": {"pred": "in_reach", "args": ["courier", "target"]}, "max_steps": 3000},
+   {"kind": "act", "guard": null, "ops": [{"op": "swap_battery", "args": ["courier", "target"]}], "max_steps": 600}
+  ]}
+ ],
+ "capability": {"ops": "1", "predicates": "1", "points": "1", "select": "1"}
+}

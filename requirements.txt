@@ -1,0 +1,22 @@
+# Python environment for the surrogate, the LLM service and the analysis scripts.
+# Install into ./.venv (the simulator calls .venv/bin/python). RVO2 is built separately, see README.
+
+# surrogate: pinned, they decide the reported numbers
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy>=1.26,<2.5
+
+scipy>=1.15.1
+matplotlib>=3.10.0
+psutil>=6.1.1
+
+# LLM service. dspy is pinned: the service uses private dspy APIs that change between minor versions.
+dspy==3.3.0
+openai>=2.48.0
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+
+# building sisl/Python-RVO2
+setuptools
+Cython<3

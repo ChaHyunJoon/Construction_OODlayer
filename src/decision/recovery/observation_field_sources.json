@@ -1,0 +1,165 @@
+{
+ "_doc": [
+  "recovery-observation/1 의 각 필드가 엔진의 어디서 오는지, 그리고 J(완주·시간·에너지) 또는 전이에 왜 닿는지.",
+  "status: measured = 엔진 view 를 그대로 읽는다 / derived = 읽은 값의 계산 / missing = 아직 못 읽는다(null + coverage).",
+  "계획 §4 의 목록 중 여기 없는 것은 미구현이다 — 읽을 수 있다고 확인한 것만 적는다."
+ ],
+ "schema": "recovery-observation/1",
+ "writer": "src/decision/recovery/observation.jl observe_recovery(env, context)",
+ "hook": "tools/monitor/render_demo.jl, RECOVERY_OBS=1, 사건 효과가 반영된 뒤·복구 집행 전, <out>/obs/decision_<k>.json",
+ "fields": {
+  "tasks[].{id,operation,closed,active,owners}": {
+   "status": "measured",
+   "source": "CB.basis_vertices / basis_node / env.cache.closed_set·active_set / CB._responsible_robots",
+   "why": "남은 작업과 그 담당이 완주 여부와 남은 시간을 정한다"
+  },
+  "edges": {
+   "status": "measured",
+   "source": "CB.basis_edges",
+   "why": "선행 관계가 어떤 작업이 막히는지를 정한다(전이)"
+  },
+  "resources[].{position,soc,faulted,banned,role,stage,errand}": {
+   "status": "measured",
+   "source": "CB.robots(env)",
+   "why": "soc·faulted 는 로봇이 멈추는지를, role·stage 는 지금 누가 일하는지를 정한다"
+  },
+  "resources[].pending_work": {
+   "status": "measured",
+   "source": "CB.pending_work(env, id)",
+   "why": "그 로봇이 멈추면 잃는 작업량"
+  },
+  "resources[].spare_batteries": {
+   "status": "measured",
+   "source": "CB.spare_batteries(id), 예비 로봇만(그 외 null)",
+   "why": "배터리 교체가 가능한지의 재고 전제"
+  },
+  "sites": {
+   "status": "measured",
+   "source": "CB.assemblies(env)",
+   "why": "조립 위치·시작 여부(이번 수집의 후보는 쓰지 않는다)"
+  },
+  "nav_relations": {
+   "status": "measured",
+   "source": "CB.nav_goals(env)",
+   "why": "작업의 이동 목표(구역 차단 판단의 입력)"
+  },
+  "zones": {
+   "status": "measured",
+   "source": "CB.zones(env)",
+   "why": "통행 금지 구역은 목표를 막아 완주를 막는다"
+  },
+  "global.{closed,total,active_tasks,fleet_count,usable_fleet,spare_count}": {
+   "status": "derived",
+   "source": "CB.progress + 위 resources 의 개수",
+   "why": "진행도와 남은 병렬성"
+  },
+  "global.{blocked_goals,completion_blocked}": {
+   "status": "derived",
+   "source": "CB.zone_blockage(env; check_paths=false)",
+   "why": "구역에 덮인 목표 수. 경로 차단은 재지 않는다(coverage.path_blockage)"
+  },
+  "clock.energy_so_far_J": {
+   "status": "measured",
+   "source": "CB.battery_report().total_energy_J",
+   "why": "J 의 에너지 항 중 이미 쓴 몫"
+  },
+  "clock.sim_time": {
+   "status": "missing",
+   "source": "호출자가 context 로 주지 않는다",
+   "why": "J 의 시간 항 중 이미 쓴 몫 — 지금은 결정 기록의 사건 step 으로 대신 읽는다"
+  },
+  "focus": {
+   "status": "measured",
+   "source": "사건이 맞힌 로봇 id (truth.robot)",
+   "why": "후보 계획이 손대는 자원. Replace 의 전제(그 로봇이 faulted)를 읽는 데 쓴다"
+  },
+  "completion_requirements": {
+   "status": "missing",
+   "why": "필수 sink 와 보조 노드의 구분을 아직 안 읽는다"
+  },
+  "pending_execution": {
+   "status": "missing",
+   "why": "errand 는 status 문자열만 읽는다(단계·기한 없음)"
+  },
+  "metadata.{event,seed,decision_index}": {
+   "status": "measured",
+   "source": "호출자",
+   "why": "감사용. 학습 입력에서 제외한다"
+  }
+ },
+ "f1": {
+  "g_soc_min / g_soc_mean": "fleet 충전량 분포 — 곧 멈출 로봇이 있는가",
+  "g_soc_depletion_weighted_work": "sum((1-soc)*pending)/sum(pending) — 남은 작업이 방전된 로봇에 얼마나 몰려 있는가",
+  "g_faulted_frac / g_work_on_faulted": "고장난 로봇의 비율과 그 로봇들이 쥔 남은 작업의 몫 — 그대로 두면 못 끝나는 양",
+  "g_usable_frac": "쓸 수 있는 fleet 비율(병렬성)",
+  "g_spare_robots / g_spare_batteries": "복구에 쓸 예비 자원",
+  "g_active_per_fleet / g_pending_per_fleet / g_pending_max_share": "작업 부하와 그 쏠림",
+  "g_remaining_frac": "남은 작업 비율(남은 시간의 규모)",
+  "g_energy_so_far_ref": "이미 쓴 에너지 / E_ref",
+  "g_blocked_goals": "구역에 덮인 목표 수(없으면 0, 못 쟀으면 nan)"
+ },
+ "f2": {
+  "_doc": "F2 = F1 + 대상(focus)·공급 로봇 중심 관계 (features.f2_focus). focus 는 사건 이름이 아니라 후보 계획이 손대려는 자원이다. *_est 는 추정값이고 가정은 features.F2_EST(version f2-est/1)에 있다.",
+  "f2_soc": {
+   "source": "resources[focus].soc",
+   "status": "measured",
+   "why": "전이: 정지 문턱 아래면 그 로봇과 그 팀이 멈춘다(완주 여부). 감속 구간이면 그 로봇이 낀 작업이 느려진다(시간)."
+  },
+  "f2_faulted": {
+   "source": "resources[focus].faulted",
+   "status": "measured",
+   "why": "전이: 고장난 로봇이 쥔 작업은 그대로 두면 안 닫힌다(완주 여부). Replace 의 상태 전제이기도 하다."
+  },
+  "f2_pending": {
+   "source": "resources[focus].pending_work",
+   "status": "measured",
+   "why": "대상이 아직 시작 안 한 배정 수 — 느려지거나 멈춘 로봇이 끼칠 지연의 크기(시간)."
+  },
+  "f2_owned_open / f2_owned_active": {
+   "source": "tasks[closed=false, focus in owners] 의 수 / 그중 active",
+   "status": "derived",
+   "why": "대상이 책임진 열린 작업 전체(진행 중 포함). pending_work 는 진행 중인 것을 안 센다."
+  },
+  "f2_team_max": {
+   "source": "대상의 열린 작업 중 owners 수의 최댓값",
+   "status": "derived",
+   "why": "전이: 팀 운반은 가장 느린 로봇 속도로 움직인다 — 대상 하나의 감속이 팀 전체 시간으로 번진다."
+  },
+  "f2_downstream / f2_downstream_frac": {
+   "source": "edges 를 따라 대상의 열린 작업에서 내려가는 열린 후손 작업 수 / 열린 작업 전체 대비",
+   "status": "derived",
+   "why": "그 로봇이 멈추거나 늦으면 같이 막히는 양(완주 여부·시간). 필수 종료 작업 구분은 관측에 없어 쓰지 않았다."
+  },
+  "f2_drain_per_task_est": {
+   "source": "대상을 뺀 fleet 의 (soc0 - soc) 합 / 그들이 닫은 작업 수",
+   "status": "estimated (f2-est/1: soc0=1.0 가정)",
+   "why": "남은 작업에 들 충전량의 단가(에너지·정지 위험)."
+  },
+  "f2_charge_margin_est": {
+   "source": "f2_soc - stall_soc - f2_owned_open * f2_drain_per_task_est",
+   "status": "estimated (f2-est/1: stall_soc=0.05 가정)",
+   "why": "남은 작업을 정지 문턱 전에 끝낼 수 있는가(완주 여부)."
+  },
+  "f2_speed_factor_est / f2_slow_exposure_est": {
+   "source": "엔진의 감속 곡선(stall 0.05, hi 0.5, min 0.35)을 f2_soc 에 적용한 값 / (1 - 그 값) * f2_owned_open",
+   "status": "estimated (f2-est/1: 감속 설정이 관측에 없어 엔진 기본값을 가정)",
+   "why": "전이: 대상의 속도 배율과 그 배율로 치러야 할 작업량(시간). 선택 규칙이 아니라 평가기 입력이다."
+  },
+  "f2_supplier_dist / f2_supplier_stock / f2_usable_spares": {
+   "source": "role=spare 이고 고장·금지 아닌 자원 중 대상에 가장 가까운 것까지의 직선거리, 그 자원의 spare_batteries, 그런 자원의 수",
+   "status": "derived (직선거리: 경로 차단은 미측정이라 안 쓴다)",
+   "why": "복구가 도착하기까지의 시간과 복구 자원이 남아 있는가(시간·집행 가능성). 엔진은 대상 위치에서 가장 가까운 창고를 고른다."
+  },
+  "f2_stage_*": {
+   "source": "resources[focus].stage (approach·carrying·waiting·forming·depositing 의 one-hot)",
+   "status": "measured",
+   "why": "전이: 운반 중이면 팀과 짐이 같이 묶여 있다 — 같은 충전량이라도 지연이 번지는 범위가 다르다."
+  },
+  "coverage_gaps": [
+   "completion_requirements(필수 종료 작업 구분) 미지원 — 그 정보에 기대는 특징은 만들지 않았다",
+   "path_blockage 미측정 — 거리는 직선거리다",
+   "sim_time 없음 — 남은 시간을 직접 읽는 특징은 없다",
+   "감속·정지 설정이 관측에 없다 — F2_EST 상수로 가정했다"
+  ]
+ }
+}

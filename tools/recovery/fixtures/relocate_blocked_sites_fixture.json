@@ -1,0 +1,19 @@
+{
+ "schema": "recovery-tool/1",
+ "name": "relocate_blocked_sites_fixture",
+ "surface": "atomic",
+ "doc": "배선 시험용 픽스처. 구역에 막힌 목표의 현장을 전부 구역 밖 가까운 자리로 옮긴다. 사람이 쓴 구역 기준 해법(tools/fixtures/b4_ref_zone.jl)을 옮겨 적은 것이다. 등록하지 않고 학습 자료로도 쓰지 않는다 — 쓰면 구역이 OOD 가 아니게 된다.",
+ "select": [
+  {"bind": "blocked", "from": "nav_goals", "where": [{"field": "status", "in": ["engulfed", "disconnected"]}], "all": true},
+  {"bind": "sites", "from": "sites", "where": [{"field": "id", "in_refs": "blocked.site"}, {"field": "movable", "eq": true}],
+   "all": true, "require_all_of": "blocked.site"}
+ ],
+ "place": {
+  "moves": {"grounder": "site_placement/1", "sites": "sites", "pattern": "ring", "step_site_radii": 0.1, "ring_points": 24,
+            "max_rings": 300, "nested": "same_offset", "objective": "first_fit", "take": 1}
+ },
+ "requirements": [],
+ "changes": [{"op": "set_site", "args": ["each:moves.site", "each:moves.position"]}],
+ "errands": [],
+ "capability": {"ops": "1", "predicates": "1", "points": "1", "select": "2", "grounders": {"site_placement": "1"}}
+}

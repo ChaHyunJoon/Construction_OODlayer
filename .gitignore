@@ -1,0 +1,17 @@
+# experiment outputs and the unpacked training data (experiments/setup_data.py)
+results/
+runs/
+# Python
+.venv
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+# simulator scratch output
+tools/monitor/anim/
+tools/monitor/streams/
+tools/monitor/monitor_stream.jsonl
+tools/monitor/visualization.html
+LDraw_files/_render_workers/
+*.log
+.DS_Store
